@@ -20,7 +20,8 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 - **Validated benchmarks:** `single_puncture` (Schwarzschild stability), `B2_eq` (equal‑mass binary black hole merger), `gauge_wave` (CCZ4 code validation)
 - **Production‑grade components:** CCZ4 core, GRMHD Valencia formulation, HLLD+CT, tabulated EOS, horizon finder, Python analysis tools.
 
-## 📚 Quick links
+
+# 📚 Quick links
 ## 📖 Guides & Documentation
 
 [Installation Guide](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) – Step-by-step setup for Linux & Windows (WSL2).
@@ -43,14 +44,14 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 
 [Security Policy](https://github.com/LiranOG/Granite/blob/main/.github/SECURITY.md) – Reporting vulnerabilities.
 
-## Getting started
+# Getting started
 
 1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) (Linux / WSL2 only).  
 2. Run the health check: `python3 scripts/health_check.py`  
 3. Launch the single‑puncture benchmark: `python3 scripts/run_granite.py run --benchmark single_puncture` You can also run the simulation on Diagnostics Mode: `python3 scripts/sim_tracker.py build/bin/granite_main benchmarks/single_puncture/params.yaml`
 4. Explore the `dev_benchmark.py` And `sim_tracker.py` live dashboard for constraint monitoring, NaN forensics, and phase classification.
 
-## Contributing
+# Contributing
 
 GRANITE is a community‑oriented project. We welcome code contributions, physics validation, bug reports, and documentation improvements.  
 Please read our [**Contributing Guidelines**](https://github.com/LiranOG/Granite/blob/main/.github/CONTRIBUTING.md) and [**Code of Conduct**](https://github.com/LiranOG/Granite/blob/main/.github/CODE_OF_CONDUCT.md) before submitting pull requests.
