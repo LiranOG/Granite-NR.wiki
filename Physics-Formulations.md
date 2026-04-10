@@ -1,6 +1,6 @@
 # ⚛️ Physics Formulations
 
-**GRANITE v0.6.5** | [← AScientific Context](Scientific-Context)  | [Gravitational Wave Extraction →](Gravitational-Wave-Extraction)
+**GRANITE v0.6.5** | [← Parameter Reference](Parameter-Reference)  | [Scientific Context →](Scientific-Context)
 
 > Complete governing equations with references. For implementation details see `docs/DEVELOPER_GUIDE.md §5`.
 
