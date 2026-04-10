@@ -1,6 +1,6 @@
 # 👨‍💻 Developer Guide
 
-**GRANITE v0.6.5** | [← Home](Home)
+**GRANITE v0.6.5** | [← CHANGELOG Summary](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary) | [Documentation Index & Master Reference →](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference)
 
 > Condensed developer reference. For the full 52 KB guide see `docs/DEVELOPER_GUIDE.md`.
 
