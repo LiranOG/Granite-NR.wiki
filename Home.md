@@ -31,19 +31,19 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 | Install GRANITE | [Installation Guide](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) |
 | Understand the engine architecture | [Architecture Overview](https://github.com/LiranOG/Granite/wiki/Architecture-Overview) |
 | Configure a simulation | [Parameter Reference](https://github.com/LiranOG/Granite/wiki/Parameter-Reference) |
-| Debug a failing simulation | [Simulation Health & Debugging](Simulation-Health-and-Debugging) |-
+| Debug a failing simulation | [Simulation Health & Debugging](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging) |
 | Understand the physics equations | [Physics Formulations](https://github.com/LiranOG/Granite/wiki/Physics-Formulations) |
 | See benchmark results | [Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation) |
 | Deploy on HPC | [HPC Deployment](https://github.com/LiranOG/Granite/wiki/HPC-Deployment) |
 | Contribute code | [Developer Guide](https://github.com/LiranOG/Granite/wiki/Developer-Guide) |
-| See what bugs have been fixed | [Known Fixed Bugs](Known-Fixed-Bugs) |-
-| Understand initial data options | [Initial Data](Initial-Data) |-
-| Learn about AMR design | [AMR Design](AMR-Design) |-
+| See what bugs have been fixed | [Known Fixed Bugs](https://github.com/LiranOG/Granite/wiki/Known-Fixed-Bugs) |
+| Understand initial data options | [Initial Data](https://github.com/LiranOG/Granite/wiki/Initial-Data) |
+| Learn about AMR design | [AMR Design](https://github.com/LiranOG/Granite/wiki/AMR-Design) |
 | Understand GW extraction | [GW Extraction](https://github.com/LiranOG/Granite/wiki/Gravitational-Wave-Extraction) |
 | See what's coming next | [Roadmap](https://github.com/LiranOG/Granite/wiki/Roadmap) |
 | Get answers to common questions | [FAQ](https://github.com/LiranOG/Granite/wiki/FAQ) |
 | See the scientific context | [Scientific Context](https://github.com/LiranOG/Granite/wiki/Scientific-Context) |
-| Navigate all documents | [Documentation Index](Documentation-Index) |-
+| Navigate all documents | [Documentation Index](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference) |
 | Version history | [CHANGELOG Summary](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary) |
 
 ---
