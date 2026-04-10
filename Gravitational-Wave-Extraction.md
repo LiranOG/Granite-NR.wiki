@@ -82,6 +82,6 @@ GW extraction infrastructure is implemented in `src/diagnostics/psi4_extraction.
 
 ---
 
-*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](Benchmarks-and-Validation)*
+*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation)*
 
 ---
