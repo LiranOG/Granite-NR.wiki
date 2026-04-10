@@ -138,6 +138,6 @@ singularity run --bind /scratch/$USER:/output granite.sif \
 
 ---
 
-*See also: [Benchmarks & Validation](Benchmarks-and-Validation) | [Developer Guide](Developer-Guide)*
+*See also: [Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation) | [Developer Guide](Developer-Guide)*
 
 ---
