@@ -1,5 +1,8 @@
 # 📚 GRANITE — Documentation Index & Master Reference
 
+**GRANITE v0.6.5** | [← Developer Guide](https://github.com/LiranOG/Granite/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite/wiki/FAQ)
+
+
 > **Version:** v0.6.5 | **Last updated:** April 10, 2026  
 > **Purpose:** Exhaustive, per-document inventory of every file in the GRANITE repository. This page is the single authoritative entry point for all documentation, code references, and engineering records. Every document is listed with its full scope, key sections, known gaps, and cross-references.
 
