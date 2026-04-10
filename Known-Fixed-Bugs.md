@@ -270,6 +270,6 @@ The `alpha_center` diagnostic reads the lapse from AMR level 0 (the coarsest gri
 
 ---
 
-*See also: [Simulation Health & Debugging](Simulation-Health-and-Debugging) | [CHANGELOG](https://github.com/LiranOG/Granite/blob/main/CHANGELOG.md) | [Parameter Reference](Parameter-Reference)*
+*See also: [Simulation Health & Debugging](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging) | [CHANGELOG](https://github.com/LiranOG/Granite/blob/main/CHANGELOG.md) | [Parameter Reference](Parameter-Reference)*
 
 ---
