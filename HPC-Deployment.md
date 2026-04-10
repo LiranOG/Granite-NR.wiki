@@ -21,7 +21,7 @@ Verifies: Release build flags (-O3 -march=native), OMP thread count, available R
 | Configuration | AMR Levels | RAM (estimated) |
 |---|---|---|
 | 64³, 4 levels (desktop) | 4 | ~0.5 GB |
-| 128³, 4 levels (desktop) | 4 | ~2 GB |
+| 128³, 4 levels (desktop) | 4 | ~4-6 GB |
 | 256³, 6 levels (workstation) | 6 | ~16 GB |
 | 512³, 8 levels (cluster) | 8 | ~128 GB |
 | B5_star, 12 levels | 12 | ~2 TB |
