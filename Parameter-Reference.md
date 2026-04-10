@@ -1,6 +1,6 @@
 # ⚙️ Parameter Reference
 
-**GRANITE v0.6.5** | [← Architecture Overview](Architecture-Overview) | [Physics Formulations →](Physics-Formulations)
+**GRANITE v0.6.5** | [← Known Fixed Bugs](https://github.com/LiranOG/Granite/wiki/Known-Fixed-Bugs) | [Physics Formulations →](Physics-Formulations)
 
 > Complete reference for every parameter in `params.yaml`. Each parameter includes type, default value, physical units, valid range, and warnings where applicable.  
 > **This is the single most important page for avoiding simulation failures.**
