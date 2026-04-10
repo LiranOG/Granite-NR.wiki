@@ -1,6 +1,6 @@
 # 📡 Gravitational Wave Extraction
 
-**GRANITE v0.6.5** | [← Scientific Context](Scientific-Context) | [Physics Formulations →](Physics-Formulations)
+**GRANITE v0.6.5** | [← FAQ](https://github.com/LiranOG/Granite/wiki/FAQ) | [HPC Deployment →](https://github.com/LiranOG/Granite/wiki/HPC-Deployment)
 
 ---
 
