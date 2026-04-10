@@ -1,6 +1,6 @@
 # 🏗️ Architecture Overview
 
-**GRANITE v0.6.5** | [← Scientific Context](Scientific-Context) | [Physics Formulations →](Physics-Formulations)
+**GRANITE v0.6.5** | [← Home](Home) | [Parameter Reference →](Parameter-Reference)
 
 > This page documents every layer of the GRANITE engine — from the top-level data flow through each subsystem's internal design, memory layout, and coupling interfaces. Implementation details reference the source directly.
 
