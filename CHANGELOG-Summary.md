@@ -1,6 +1,7 @@
 # 📋 CHANGELOG Summary
 
-**GRANITE v0.6.5** | [Full CHANGELOG →](https://github.com/LiranOG/Granite/blob/main/CHANGELOG.md)
+**GRANITE v0.6.5** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite/wiki/Developer-Guide) 
+
 
 > High-level version history. For granular bug fix details see the [full CHANGELOG](https://github.com/LiranOG/Granite/blob/main/CHANGELOG.md) and [Known Fixed Bugs](Known-Fixed-Bugs).
 
