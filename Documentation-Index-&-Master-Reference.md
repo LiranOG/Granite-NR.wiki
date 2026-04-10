@@ -77,11 +77,11 @@ This page is structured as a **per-file encyclopedia**. For every document in th
 - **Known gaps** — content that is absent, outdated, or requires update
 - **Cross-references** — other documents that cover related material
 
-If you are a **new contributor**, start with [§3.1 README.md](#31-readmemd) → [§4.8 INSTALL.md](#48-installmd) → [§4.1 DEVELOPER_GUIDE.md](#41-developer_guidemd).
+If you are a **new contributor**, start with [§3.1 README.md](https://github.com/LiranOG/Granite/blob/main/README.md) → [§4.8 INSTALL.md](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) → [§4.1 DEVELOPER_GUIDE.md](https://github.com/LiranOG/Granite/blob/main/docs/DEVELOPER_GUIDE.md).
 
-If you are a **physicist evaluating GRANITE**, start with [§4.3 SCIENCE.md](#43-sciencemd) → [§4.2 BENCHMARKS.md](#42-benchmarksmd) → [§4.4 COMPARISON.md](#44-comparisonmd).
+If you are a **physicist evaluating GRANITE**, start with [§4.3 SCIENCE.md](https://github.com/LiranOG/Granite/blob/main/docs/SCIENCE.md) → [§4.2 BENCHMARKS.md](https://github.com/LiranOG/Granite/blob/main/docs/BENCHMARKS.md) → [§4.4 COMPARISON.md](https://github.com/LiranOG/Granite/blob/main/docs/COMPARISON.md).
 
-If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook.md](#46-diagnostic_handbookmd) and [§4.1 DEVELOPER_GUIDE.md §21](#41-developer_guidemd).
+If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook.md](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging) and [§4.1 DEVELOPER_GUIDE.md §21](https://github.com/LiranOG/Granite/blob/main/docs/DEVELOPER_GUIDE.md).
 
 ---
 
