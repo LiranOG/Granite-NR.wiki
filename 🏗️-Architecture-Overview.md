@@ -8,16 +8,16 @@
 
 ## Table of Contents
 
-1. [High-Level System Diagram](https://github.com/LiranOG/Granite/wiki/_new#1-high-level-system-diagram)
-2. [Data Flow: From YAML to Waveform](https://github.com/LiranOG/Granite/wiki/_new#2-data-flow-from-yaml-to-waveform)
-3. [Core Data Structure: GridBlock](https://github.com/LiranOG/Granite/wiki/_new#3-core-data-structure-gridblock)
-4. [The CCZ4 ↔ GRMHD Interface: GRMetric3](https://github.com/LiranOG/Granite/wiki/_new#4-the-ccz4--grmhd-interface-grmetric3)
-5. [CCZ4 Variable Layout — 22 Variables](https://github.com/LiranOG/Granite/wiki/_new#5-ccz4-variable-layout--22-variables)
-6. [GRMHD Variable Layout — 9 Variables](https://github.com/LiranOG/Granite/wiki/_new#6-grmhd-variable-layout--9-variables)
-7. [Subsystem Coupling Map](https://github.com/LiranOG/Granite/wiki/_new#7-subsystem-coupling-map)
-8. [The RK3 Time Loop — Step by Step](https://github.com/LiranOG/Granite/wiki/_new#8-the-rk3-time-loop--step-by-step)
-9. [Memory Architecture](https://github.com/LiranOG/Granite/wiki/_new#9-memory-architecture)
-10. [Namespace Structure](https://github.com/LiranOG/Granite/wiki/_new#10-namespace-structure)
+1. [High-Level System Diagram](#1-high-level-system-diagram)
+2. [Data Flow: From YAML to Waveform](#2-data-flow-from-yaml-to-waveform)
+3. [Core Data Structure: GridBlock](#3-core-data-structure-gridblock)
+4. [The CCZ4 ↔ GRMHD Interface: GRMetric3](#4-the-ccz4--grmhd-interface-grmetric3)
+5. [CCZ4 Variable Layout — 22 Variables](#5-ccz4-variable-layout--22-variables)
+6. [GRMHD Variable Layout — 9 Variables](#6-grmhd-variable-layout--9-variables)
+7. [Subsystem Coupling Map](#7-subsystem-coupling-map)
+8. [The RK3 Time Loop — Step by Step](#8-the-rk3-time-loop--step-by-step)
+9. [Memory Architecture](#9-memory-architecture)
+10. [Namespace Structure](#10-namespace-structure)
 
 ---
 
