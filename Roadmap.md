@@ -59,7 +59,7 @@ v1.0:   Flagship production (~12 levels, ~2 TB RAM, ~5×10⁶ CPU-hours)
 
 ## Known Limitations (v0.6.5)
 
-Full table: see [Simulation Health & Debugging: Known Diagnostic Limitations](Simulation-Health-and-Debugging#9-known-diagnostic-limitations)
+Full table: see [Simulation Health & Debugging: Known Diagnostic Limitations](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging#9-known-diagnostic-limitations)
 
 | Limitation | v Version Fix |
 |---|---|
