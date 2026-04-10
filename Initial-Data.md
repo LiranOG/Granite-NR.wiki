@@ -1,6 +1,7 @@
 # 🔢 Initial Data
 
-**GRANITE v0.6.5** | [← Architecture Overview](Architecture-Overview)
+**GRANITE v0.6.5** | [← HPC Deployment](https://github.com/LiranOG/Granite/wiki/HPC-Deployment) | [Known Fixed Bugs →](https://github.com/LiranOG/Granite/wiki/Known-Fixed-Bugs)
+
 
 > Reference for all initial data types: physics background, YAML configuration, and known limitations.
 
