@@ -1,6 +1,7 @@
 # 🐛 Known Fixed Bugs
 
-**GRANITE v0.6.5** | [← Simulation Health](Simulation-Health-and-Debugging)
+**GRANITE v0.6.5** | [← Initial Data](https://github.com/LiranOG/Granite/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite/wiki/Parameter-Reference)
+
 
 > Authoritative record of all confirmed fixed bugs. **Never re-introduce any item on this list.**  
 > Cross-referenced with CHANGELOG.md for full technical details.
