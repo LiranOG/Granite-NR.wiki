@@ -1,6 +1,6 @@
 # ⚛️ Physics Formulations
 
-**GRANITE v0.6.5** | [← Architecture Overview](🏗️ Architecture Overview)
+**GRANITE v0.6.5** | [← Architecture Overview](Architecture Overview)
 
 > Complete governing equations with references. For implementation details see `docs/DEVELOPER_GUIDE.md §5`.
 
