@@ -1,6 +1,6 @@
 # ⚙️ Parameter Reference
 
-**GRANITE v0.6.5** | [← Home](Home) | [Architecture Overview](Architecture-Overview)
+**GRANITE v0.6.5** | [← Home](Home) | [Architecture Overview](Architecture-Overview) | [Physics Formulations →](Physics-Formulations)
 
 > Complete reference for every parameter in `params.yaml`. Each parameter includes type, default value, physical units, valid range, and warnings where applicable.  
 > **This is the single most important page for avoiding simulation failures.**
