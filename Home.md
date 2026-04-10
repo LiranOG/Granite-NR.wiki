@@ -22,27 +22,31 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 
 
 # 📚 Quick links
-## 📖 Guides & Documentation
+---
 
-[Installation Guide](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) – Step-by-step setup for Linux & Windows (WSL2).
+## 📖 Documentation — Start Here
 
-[Deployment & Performance](https://github.com/LiranOG/Granite/blob/main/docs/DEPLOYMENT_AND_PERFORMANCE.md) – HPC scaling, parallelization, and optimization.
+| If you want to... | Go to |
+|---|---|
+| Install GRANITE | [Installation Guide](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) |
+| Understand the engine architecture | [Architecture Overview](https://github.com/LiranOG/Granite/wiki/Architecture-Overview) |
+| Configure a simulation | [Parameter Reference](https://github.com/LiranOG/Granite/wiki/Parameter-Reference) |
+| Debug a failing simulation | [Simulation Health & Debugging](Simulation-Health-and-Debugging) |-
+| Understand the physics equations | [Physics Formulations](https://github.com/LiranOG/Granite/wiki/Physics-Formulations) |
+| See benchmark results | [Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation) |
+| Deploy on HPC | [HPC Deployment](https://github.com/LiranOG/Granite/wiki/HPC-Deployment) |
+| Contribute code | [Developer Guide](https://github.com/LiranOG/Granite/wiki/Developer-Guide) |
+| See what bugs have been fixed | [Known Fixed Bugs](Known-Fixed-Bugs) |-
+| Understand initial data options | [Initial Data](Initial-Data) |-
+| Learn about AMR design | [AMR Design](AMR-Design) |-
+| Understand GW extraction | [GW Extraction](https://github.com/LiranOG/Granite/wiki/Gravitational-Wave-Extraction) |
+| See what's coming next | [Roadmap](https://github.com/LiranOG/Granite/wiki/Roadmap) |
+| Get answers to common questions | [FAQ](https://github.com/LiranOG/Granite/wiki/FAQ) |
+| See the scientific context | [Scientific Context](https://github.com/LiranOG/Granite/wiki/Scientific-Context) |
+| Navigate all documents | [Documentation Index](Documentation-Index) |-
+| Version history | [CHANGELOG Summary](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary) |
 
-[Diagnostic Handbook](https://github.com/LiranOG/Granite/blob/main/docs/diagnostic_handbook.md) – Interpreting simulation telemetry and NaN forensics.
-
-[Technical Encyclopedia](https://github.com/LiranOG/Granite/blob/main/docs/v0.6.5_master_dictionary.md) – Exhaustive technical reference and command dictionary.
-
-## 🔬 Benchmarks & Visualization
-
-[Validation & Test Catalog](https://github.com/LiranOG/Granite/blob/main/benchmarks/validation_tests.yaml) – Full configuration of convergence tests and SXS comparisons.
-
-[Visualization Tools](https://github.com/LiranOG/Granite/blob/main/viz/README.md) – Guide for plotting and analyzing GRANITE outputs.
-
-## 🛡️ Community & Guidelines
-
-[Contributing Guidelines](https://github.com/LiranOG/Granite/blob/main/.github/CONTRIBUTING.md) – How to submit code, bug reports, and features.
-
-[Security Policy](https://github.com/LiranOG/Granite/blob/main/.github/SECURITY.md) – Reporting vulnerabilities.
+---
 
 # Getting started
 
@@ -51,13 +55,37 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 3. Launch the single‑puncture benchmark: `python3 scripts/run_granite.py run --benchmark single_puncture` You can also run the simulation on Diagnostics Mode: `python3 scripts/sim_tracker.py build/bin/granite_main benchmarks/single_puncture/params.yaml`
 4. Explore the `dev_benchmark.py` And `sim_tracker.py` live dashboard for constraint monitoring, NaN forensics, and phase classification.
 
-# Contributing
+Follow these steps for a Quick Start:
 
-GRANITE is a community‑oriented project. We welcome code contributions, physics validation, bug reports, and documentation improvements.  
-Please read our [**Contributing Guidelines**](https://github.com/LiranOG/Granite/blob/main/.github/CONTRIBUTING.md) and [**Code of Conduct**](https://github.com/LiranOG/Granite/blob/main/.github/CODE_OF_CONDUCT.md) before submitting pull requests.
+## 🚀 Quick Start
 
-For academic collaborations, supercomputer deployments, or joint publications, open an issue with the `[partnership]` tag or contact the maintainers directly.
+```bash
+git clone https://github.com/LiranOG/Granite.git && cd Granite
+
+# Install dependencies (Ubuntu/WSL2)
+sudo apt update && sudo apt install -y build-essential cmake libhdf5-dev libopenmpi-dev libyaml-cpp-dev
+
+# Build
+python3 scripts/run_granite.py build --release
+
+# Pre-flight check
+python3 scripts/health_check.py
+
+# Run single-puncture benchmark
+python3 scripts/run_granite.py run --benchmark single_puncture
+
+# Run BBH benchmark (~99 min)
+python3 scripts/run_granite.py run --benchmark B2_eq
+```
+---
+
+## 🤝 Contributing & Partnership
+
+GRANITE welcomes contributions from the scientific and open-source communities. See [Developer Guide](https://github.com/LiranOG/Granite/blob/main/docs/DEVELOPER_GUIDE.md) and [`.github/CONTRIBUTING.md`](https://github.com/LiranOG/Granite/blob/main/.github/CONTRIBUTING.md).
+
+For institutional partnership, HPC allocations, or academic collaboration: open a GitHub Issue tagged `[partnership]`.
 
 ---
 
-*“Simulate the unimaginable.”*
+*"Simulate the unimaginable."*  
+*GRANITE v0.6.5 — April 10, 2026 — LiranOG*
