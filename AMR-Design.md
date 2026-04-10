@@ -110,4 +110,4 @@ This prevents duplicate cells and eliminates the MPI deadlock that occurred befo
 
 ---
 
-*See also: [Architecture Overview](Architecture-Overview) | [Parameter Reference](Parameter-Reference) | [Simulation Health & Debugging](Simulation-Health-and-Debugging)*
+*See also: [Architecture Overview](Architecture-Overview) | [Parameter Reference](Parameter-Reference) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging)*
