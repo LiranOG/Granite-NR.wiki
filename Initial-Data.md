@@ -131,6 +131,6 @@ This was fixed as bug "TOV" — never revert this conversion.
 
 ---
 
-*See also: [Parameter Reference](Parameter-Reference) | [Benchmarks & Validation](Benchmarks-and-Validation)*
+*See also: [Parameter Reference](Parameter-Reference) | [Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation)*
 
 ---
