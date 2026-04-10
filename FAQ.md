@@ -1,6 +1,6 @@
 # ❓ Frequently Asked Questions
 
-**GRANITE v0.6.5** | [← Home](Home)
+**GRANITE v0.6.5** | [← Documentation Index & Master Reference](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference) | [Gravitational Wave Extraction →](https://github.com/LiranOG/Granite/wiki/Gravitational-Wave-Extraction)
 
 ---
 
