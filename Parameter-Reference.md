@@ -695,4 +695,4 @@ The following combinations are **confirmed to produce incorrect results** and mu
 
 ---
 
-*See also: [Architecture Overview](Architecture-Overview) | [Simulation Health & Debugging](Simulation-Health-and-Debugging) | [Known Fixed Bugs](Known-Fixed-Bugs)*
+*See also: [Architecture Overview](Architecture-Overview) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging) | [Known Fixed Bugs](Known-Fixed-Bugs)*
