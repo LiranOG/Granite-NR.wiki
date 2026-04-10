@@ -1,6 +1,6 @@
 # 🩺 Simulation Health & Debugging
 
-**GRANITE v0.6.5** | [← Parameter Reference](Parameter-Reference) | [Known Fixed Bugs →](Known-Fixed-Bugs)
+**GRANITE v0.6.5** | [← Scientific Context](https://github.com/LiranOG/Granite/wiki/Scientific-Context)
 
 > **This page replaces and corrects the outdated `docs/diagnostic_handbook.md`.**  
 > All thresholds and descriptions reflect actual v0.6.5 production run behavior.
