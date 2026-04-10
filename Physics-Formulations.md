@@ -178,6 +178,6 @@ U^(n+1) = (1/3) U^n + (2/3) [U^(2) + Δt L(U^(2))]
 
 ---
 
-*See also: [Architecture Overview](Architecture-Overview) | [Benchmarks & Validation](Benchmarks-and-Validation) | [Scientific Context](Scientific-Context)*
+*See also: [Architecture Overview](Architecture-Overview) | [Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation) | [Scientific Context](Scientific-Context)*
 
 ---
