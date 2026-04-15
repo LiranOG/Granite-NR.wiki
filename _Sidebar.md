@@ -23,6 +23,7 @@
 - [📊 Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation)
 - [🗂️ AMR Design](AMR-Design)
 - [🖥️ HPC Deployment](HPC-Deployment)
+- [🌀 VORTEX — Numerical Relativity N-Body Engine](https://github.com/LiranOG/Granite/wiki/VORTEX-%E2%80%90-Numerical-Relativity-N%E2%80%90Body-Engine)
 
 ---
 
