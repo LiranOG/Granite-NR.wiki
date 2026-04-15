@@ -45,7 +45,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 | See the scientific context | [Scientific Context](https://github.com/LiranOG/Granite/wiki/Scientific-Context) |
 | Navigate all documents | [Documentation Index](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference) |
 | Version history | [CHANGELOG Summary](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary) |
-| VORTEX N-Body Interactive WebGL Sim | [VORTEX Engine](https://github.com/LiranOG/Granite/wiki/VORTEX-%E2%80%90-Numerical-Relativity-N%E2%80%90Body-Engine) |
+| Explore the interactive WebGL N-body simulator | [VORTEX Engine](VORTEX-Engine) |
 
 ---
 
