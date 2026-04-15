@@ -23,7 +23,7 @@
 - [📊 Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation)
 - [🗂️ AMR Design](AMR-Design)
 - [🖥️ HPC Deployment](HPC-Deployment)
-- [🌀 VORTEX Engine](VORTEX-Engine)
+- [🌀 VORTEX Engine](https://github.com/LiranOG/Granite/wiki/VORTEX-Simulator)
 
 ---
 
