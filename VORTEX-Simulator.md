@@ -1,4 +1,4 @@
-# 🌀 VORTEX — Numerical Relativity N-Body Engine
+### 🌀 VORTEX Simulator
 
 **VORTEX ETERNITY** | v0.6.7 (Gold Master) | April 15, 2026  
 **Location:** [`viz/vortex_eternity/`](https://github.com/LiranOG/Granite/tree/main/viz/vortex_eternity)
