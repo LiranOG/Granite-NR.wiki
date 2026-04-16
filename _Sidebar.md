@@ -1,5 +1,10 @@
+<div align="center">
+
 ## 🌌 GRANITE Wiki
+
 **v0.6.7** · [Repository](https://github.com/LiranOG/Granite) · [Issues](https://github.com/LiranOG/Granite/issues)
+
+</div>
 
 ---
 
@@ -42,3 +47,5 @@
 ---
 
 > *"Simulate the unimaginable."*
+
+---
