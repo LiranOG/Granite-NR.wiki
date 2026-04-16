@@ -1,5 +1,5 @@
 ## 🌌 GRANITE Wiki
-**v0.6.5** · [Repository](https://github.com/LiranOG/Granite) · [Issues](https://github.com/LiranOG/Granite/issues)
+**v0.6.7** · [Repository](https://github.com/LiranOG/Granite) · [Issues](https://github.com/LiranOG/Granite/issues)
 
 ---
 
