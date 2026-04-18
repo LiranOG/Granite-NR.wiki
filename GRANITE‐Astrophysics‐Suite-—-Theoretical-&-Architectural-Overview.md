@@ -1,4 +1,4 @@
-# GRANITE-Astrophysics-Suite — The Definitive Theoretical & Architectural Overview
+# 🗂 GRANITE-Astrophysics-Suite — The Definitive Theoretical & Architectural Overview
 
 <div align="center">
 
