@@ -43,6 +43,7 @@
 ### 📚 Reference
 - [❓ FAQ](FAQ)
 - [📚 Documentation Index](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference)
+- [🗂 The GRANITE Archive: Theoretical & Historical Foundation](#-granite-astrophysics-suite--the-definitive-theoretical--architectural-overview)
 
 ---
 
