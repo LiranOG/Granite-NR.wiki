@@ -310,7 +310,6 @@ A monotonically decaying Hamiltonian constraint through 500 M of binary black ho
 **Founder & Lead Architect: LiranOG**
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--8035--1308-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-8035-1308)
-[![GitHub](https://img.shields.io/badge/Engine-github.com%2FLiranOG%2FGranite-181717?logo=github)](https://github.com/LiranOG/Granite)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19502265.svg)](https://doi.org/10.5281/zenodo.19502265)
 
 *"Let's simulate the universe — together."*
