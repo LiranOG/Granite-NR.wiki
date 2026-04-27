@@ -46,6 +46,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 | Navigate all documents | [Documentation Index](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference) |
 | Version history | [CHANGELOG Summary](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary) |
 | Explore the interactive WebGL N-body simulator | [VORTEX Engine](https://github.com/LiranOG/Granite/wiki/VORTEX-Simulator) |
+| Learn about the Architecture History of GRANITE & VORTEX | [Theoretical & Architectural Overview](https://github.com/LiranOG/Granite/wiki/GRANITE%E2%80%90Astrophysics%E2%80%90Suite-%E2%80%94-Theoretical-&-Architectural-Overview#-granite-astrophysics-suite--the-definitive-theoretical--architectural-overview) |
 
 ---
 
