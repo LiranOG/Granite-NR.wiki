@@ -13,9 +13,9 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 - **Post‑processing suite** – Ψ₄ gravitational‑wave extraction, spin‑weighted spherical harmonics, recoil velocity, Blandford–Znajek jet power, and EM light curves.
 - **HPC ready** – MPI + OpenMP + HDF5 parallel I/O. GPU backends (CUDA/HIP) are on the roadmap.
 
-## Current status
+## Current status (Lastest Stable Release)
 
-- **Latest stable release:** v0.6.5 (“The Stability Update”)
+- **Latest stable release:** v0.6.5 
 - **Test suite:** 92 unit tests, 100% pass rate (GoogleTest)
 - **Validated benchmarks:** `single_puncture` (Schwarzschild stability), `B2_eq` (equal‑mass binary black hole merger), `gauge_wave` (CCZ4 code validation)
 - **Production‑grade components:** CCZ4 core, GRMHD Valencia formulation, HLLD+CT, tabulated EOS, horizon finder, Python analysis tools.
