@@ -52,10 +52,10 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 
 # Getting started
 
-1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) (Linux / WSL2 only).  
+1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite/blob/main/docs/getting_started/Installation.md) (Linux / WSL2 only).  
 2. Run the health check: `python3 scripts/health_check.py`  
-3. Launch the single‑puncture benchmark: `python3 scripts/run_granite.py run --benchmark single_puncture` You can also run the simulation on Diagnostics Mode: `python3 scripts/sim_tracker.py build/bin/granite_main benchmarks/single_puncture/params.yaml`
-4. Explore the `dev_benchmark.py` And `sim_tracker.py` live dashboard for constraint monitoring, NaN forensics, and phase classification.
+3. Launch the single‑puncture benchmark: `python3 scripts/run_granite.py run --benchmark single_puncture`  
+4. Explore the live dashboard: `python3 scripts/run_granite.py dev` — integrated build → run → `granite_analysis` telemetry pipeline with constraint monitoring, NaN forensics, and phase classification.
 
 Follow these steps for a Quick Start:
 
@@ -83,7 +83,7 @@ python3 scripts/run_granite.py run --benchmark B2_eq
 
 ## 🤝 Contributing & Partnership
 
-GRANITE welcomes contributions from the scientific and open-source communities. See [Developer Guide](https://github.com/LiranOG/Granite/blob/main/docs/DEVELOPER_GUIDE.md) and [`.github/CONTRIBUTING.md`](https://github.com/LiranOG/Granite/blob/main/.github/CONTRIBUTING.md).
+GRANITE welcomes contributions from the scientific and open-source communities. See [Developer Guide](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md) and [`.github/CONTRIBUTING.md`](https://github.com/LiranOG/Granite/blob/main/.github/CONTRIBUTING.md).
 
 For institutional partnership, HPC allocations, or academic collaboration: open a GitHub Issue tagged `[partnership]`.
 
