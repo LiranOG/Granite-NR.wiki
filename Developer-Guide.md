@@ -39,7 +39,8 @@ python3 scripts/run_granite.py format  # LLVM clang-format, 100-char limit
 ```
 [ ] Full test suite passes: python3 scripts/run_granite.py build --tests
 [ ] health_check.py passes
-[ ] dev_benchmark.py passes in < 5 minutes
+[ ] Dev pipeline passes in < 5 minutes: python3 scripts/run_granite.py dev
+[ ] granite_analysis package works: python3 -m granite_analysis.cli.dev_benchmark --help
 [ ] CHANGELOG.md updated under ## [Unreleased]
 [ ] New physics: paper citation in comment (Author Year, Journal Vol, Page)
 [ ] No ko_sigma > 0.1 in any YAML or code
