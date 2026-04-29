@@ -164,7 +164,7 @@ A NaN (Not-a-Number per IEEE 754) propagates through arithmetic: NaN + anything 
 
 ### 5.2 The "Clean Summary Paradox"
 
-The `sim_tracker.py` 8-layer stability guard can catch NaN events that bypass the C++ summary. However, the inverse is also possible: a crash so catastrophic that the engine terminates before the tracker flushes the NaN event to the summary. 
+The `granite_analysis.cli.sim_tracker` 8-layer stability guard can catch NaN events that bypass the C++ summary. However, the inverse is also possible: a crash so catastrophic that the engine terminates before the tracker flushes the NaN event to the summary. 
 
 **Rule: Always inspect the step log, not just the summary.**
 
