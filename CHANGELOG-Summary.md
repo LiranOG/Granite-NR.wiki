@@ -11,39 +11,39 @@
 
 **Focus:** Complete architectural overhaul of the Python analysis layer and post-release hardening.
 
-- ✅ **`granite_analysis` package overhaul:** Monolithic `scripts/sim_tracker.py` and `scripts/dev_benchmark.py` decomposed into a 4-layer typed Python package: `core/models.py` (13 frozen dataclasses), `core/parsers.py` (12 compiled regex patterns), `core/runners.py` (shared telemetry loop), `cli/` (thin argparse entry points). PEP 517 installable via `pip install -e .[dev]`.
-- ✅ Old scripts permanently removed: `scripts/sim_tracker.py`, `scripts/dev_benchmark.py`, `scripts/dev_stability_test.py`
-- ✅ C++ engine version banner corrected from `"0.6.5"` to `"0.6.7"` in `src/main.cpp`
-- ✅ CLI exit hardening: raw `FileNotFoundError` tracebacks replaced with clean `sys.exit()` messages
-- ✅ `run_granite.py docs` subcommand: Sphinx HTML build with `--open` flag
-- ✅ `python/requirements.txt`: flat dependency manifest for CI/Docker environments
-- ✅ 25 broken relative links fixed across `README.md` and all `docs/` files
-- ✅ Quick Start Guide rewritten for `granite_analysis` package, new Step 7 (HPC/SLURM)
-- ✅ Wiki Documentation Index synced to v0.6.7.2
+- **`granite_analysis` package overhaul:** Monolithic `scripts/sim_tracker.py` and `scripts/dev_benchmark.py` decomposed into a 4-layer typed Python package: `core/models.py` (13 frozen dataclasses), `core/parsers.py` (12 compiled regex patterns), `core/runners.py` (shared telemetry loop), `cli/` (thin argparse entry points). PEP 517 installable via `pip install -e .[dev]`.
+- Old scripts permanently removed: `scripts/sim_tracker.py`, `scripts/dev_benchmark.py`, `scripts/dev_stability_test.py`
+- C++ engine version banner corrected from `"0.6.5"` to `"0.6.7"` in `src/main.cpp`
+- CLI exit hardening: raw `FileNotFoundError` tracebacks replaced with clean `sys.exit()` messages
+- `run_granite.py docs` subcommand: Sphinx HTML build with `--open` flag
+- `python/requirements.txt`: flat dependency manifest for CI/Docker environments
+- 25 broken relative links fixed across `README.md` and all `docs/` files
+- Quick Start Guide rewritten for `granite_analysis` package, new Step 7 (HPC/SLURM)
+- Wiki Documentation Index synced to v0.6.7.2
 
 ## v0.6.7 — The Repository Seal (April 27, 2026)
 
 **Focus:** CI stabilization, identity audit, VORTEX Gold Master, 107-test milestone.
 
-- ✅ C++ smoke tests: 4 new suites (92 → 107 tests) — AMR, horizon finder, M1 radiation, HDF5 roundtrip
-- ✅ VORTEX Gold Master: GW audio sonification, Zen mode, cinematic autopilot, volume controls
-- ✅ Identity purge: "GRANITE Collaboration" → "Liran M. Schwartz" across 37 files
-- ✅ Documentation voice: "We/Our" → "I/The" across 24 passages
-- ✅ Git history recovery after accidental `--force` push (214 commits restored)
-- ✅ `.gitattributes` Linguist override for C++ language dominance
-- ✅ `include/README.md`: C++ header architecture map
+- C++ smoke tests: 4 new suites (92 → 107 tests) — AMR, horizon finder, M1 radiation, HDF5 roundtrip
+- VORTEX Gold Master: GW audio sonification, Zen mode, cinematic autopilot, volume controls
+- Identity purge: "GRANITE Collaboration" → "Liran M. Schwartz" across 37 files
+- Documentation voice: "We/Our" → "I/The" across 24 passages
+- Git history recovery after accidental `--force` push (214 commits restored)
+- `.gitattributes` Linguist override for C++ language dominance
+- `include/README.md`: C++ header architecture map
 
 ## v0.6.5 — The Stability Update (April 7, 2026)
 
 **Focus:** Forensic rescue operation. Master reset of CCZ4 and AMR to the v0.6.0 verified baseline, preserving all P0 memory safety fixes.
 
-- ✅ CCZ4 core reset: removed over-engineered mathematical constraints that destroyed interpolation balance
-- ✅ AMR reset: restored `std::round` in child cell snapping; restored full-domain prolongation
-- ✅ Memory safety: `levels_.reserve()` prevents pointer invalidation during refinement cascade
-- ✅ MICRO_OFFSET: domain phase-shift prevents r=0 division-by-zero for all centered-domain runs
-- ✅ sim_tracker.py: procedural architecture restored; 8-layer stability summary guard
-- ✅ Test count: 92/92 (100% pass rate)
-- ✅ Validated: single_puncture (t=500M, ×84.8 ‖H‖₂ reduction), B2_eq (t=500M, ×61.3 reduction)
+- CCZ4 core reset: removed over-engineered mathematical constraints that destroyed interpolation balance
+- AMR reset: restored `std::round` in child cell snapping; restored full-domain prolongation
+- Memory safety: `levels_.reserve()` prevents pointer invalidation during refinement cascade
+- MICRO_OFFSET: domain phase-shift prevents r=0 division-by-zero for all centered-domain runs
+- sim_tracker.py: procedural architecture restored; 8-layer stability summary guard
+- Test count: 92/92 (100% pass rate)
+- Validated: single_puncture (t=500M, ×84.8 ‖H‖₂ reduction), B2_eq (t=500M, ×61.3 reduction)
 
 ## v0.6.0 — The Puncture Tracking Update (April 4, 2026)
 
