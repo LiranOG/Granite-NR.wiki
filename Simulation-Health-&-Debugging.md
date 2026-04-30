@@ -1,6 +1,6 @@
 # 🩺 Simulation Health & Debugging
 
-**GRANITE v0.6.5** | [← Scientific Context](https://github.com/LiranOG/Granite/wiki/Scientific-Context)
+**GRANITE v0.6.7.2** | [← Scientific Context](https://github.com/LiranOG/Granite/wiki/Scientific-Context)
 
 > **This page replaces and corrects the outdated `docs/diagnostic_handbook.md`.**  
 > All thresholds and descriptions reflect actual v0.6.5 production run behavior.
@@ -41,7 +41,7 @@ Monitor these six quantities at every diagnostic output step:
 ### 2.1 Single Puncture (single_puncture benchmark, 64³)
 
 ```
-GRANITE v0.6.5 — single_puncture benchmark
+GRANITE v0.6.7.2 — single_puncture benchmark
 step=2    t=0.375M  α_center=0.9921  ‖H‖₂=1.083e-02  [OK]  blocks=3  speed=0.017M/s
 step=4    t=0.750M  α_center=0.9844  ‖H‖₂=9.214e-03  [OK]  blocks=4  speed=0.017M/s
 ...
@@ -61,7 +61,7 @@ Stability: STABLE
 ### 2.2 Binary Black Hole Inspiral (B2_eq, 64³, t=500M)
 
 ```
-GRANITE v0.6.5 — B2_eq benchmark (equal-mass BBH)
+GRANITE v0.6.7.2 — B2_eq benchmark (equal-mass BBH)
 step=2    t=3.125M  α_center=0.81207  ‖H‖₂=4.929e-04  [OK]  blocks=3
 step=4    t=6.250M  α_center=0.86547  ‖H‖₂=8.226e-04  [OK]  blocks=4
 step=6    t=9.375M  α_center=0.89896  ‖H‖₂=6.350e-04  [OK]  blocks=4

@@ -1,11 +1,35 @@
 # 📋 CHANGELOG Summary
 
-**GRANITE v0.6.5** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite/wiki/Developer-Guide) 
+**GRANITE v0.6.7.2** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite/wiki/Developer-Guide) 
 
 
 > High-level version history. For granular bug fix details see the [full CHANGELOG](https://github.com/LiranOG/Granite/blob/main/CHANGELOG.md) and [Known Fixed Bugs](Known-Fixed-Bugs).
 
 ---
+
+## v0.6.7.2 — CLI Hardening & Documentation Integrity (April 30, 2026)
+
+**Focus:** Post-release hardening of the `granite_analysis` CLI layer and repository-wide link integrity.
+
+- ✅ C++ engine version banner corrected from `"0.6.5"` to `"0.6.7"` in `src/main.cpp`
+- ✅ CLI exit hardening: raw `FileNotFoundError` tracebacks replaced with clean `sys.exit()` messages in `sim_tracker`, `dev_benchmark`, and `runners.py`
+- ✅ `run_granite.py docs` subcommand: Sphinx HTML build with `--open` flag
+- ✅ `python/requirements.txt`: flat dependency manifest for CI/Docker environments
+- ✅ 25 broken relative links fixed across `README.md` and all `docs/` files
+- ✅ Quick Start Guide rewritten for `granite_analysis` package, new Step 7 (HPC/SLURM)
+- ✅ Wiki Documentation Index synced to v0.6.7.2
+
+## v0.6.7 — The Repository Seal (April 27, 2026)
+
+**Focus:** Architectural overhaul of Python tooling, CI stabilization, identity audit, 107-test milestone.
+
+- ✅ **`granite_analysis` package overhaul:** Monolithic `scripts/sim_tracker.py` and `scripts/dev_benchmark.py` decomposed into a 4-layer typed Python package: `core/models.py` (13 frozen dataclasses), `core/parsers.py` (12 compiled regex patterns), `core/runners.py` (shared telemetry loop), `cli/` (thin argparse entry points). PEP 517 installable via `pip install -e .[dev]`.
+- ✅ Old scripts permanently removed: `scripts/sim_tracker.py`, `scripts/dev_benchmark.py`, `scripts/dev_stability_test.py`
+- ✅ C++ smoke tests: 4 new suites (92 → 107 tests) — AMR, horizon finder, M1 radiation, HDF5 roundtrip
+- ✅ Identity purge: "GRANITE Collaboration" → "Liran M. Schwartz" across 37 files
+- ✅ Documentation voice: "We/Our" → "I/The" across 24 passages
+- ✅ Git history recovery after accidental `--force` push (214 commits restored)
+- ✅ `.gitattributes` Linguist override for C++ language dominance
 
 ## v0.6.5 — The Stability Update (April 7, 2026)
 
@@ -84,6 +108,6 @@
 
 ---
 
-*This summary covers v0.5.0–v0.6.5. For complete technical details including all bug IDs, exact line references, and physics derivations: [Full CHANGELOG on GitHub](https://github.com/LiranOG/Granite/blob/main/CHANGELOG.md)*
+*This summary covers all phases through v0.6.7.2. For complete technical details including all bug IDs, exact line references, and physics derivations: [Full CHANGELOG on GitHub](https://github.com/LiranOG/Granite/blob/main/CHANGELOG.md)*
 
 ---

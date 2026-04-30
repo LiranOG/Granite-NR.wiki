@@ -115,7 +115,7 @@ The primary public face of the GRANITE project. Displayed automatically by GitHu
 #### Cross-References
 - Full benchmark data → `docs/BENCHMARKS.md`
 - Architecture details → `docs/DEVELOPER_GUIDE.md`
-- Installation → `docs/INSTALL.md`
+- Installation → `docs/getting_started/Installation.md`
 - Community files → `.github/`
 
 ---

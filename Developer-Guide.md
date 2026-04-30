@@ -1,8 +1,8 @@
 # 👨‍💻 Developer Guide
 
-**GRANITE v0.6.5** | [← CHANGELOG Summary](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary) | [Documentation Index & Master Reference →](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference)
+**GRANITE v0.6.7.2** | [← CHANGELOG Summary](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary) | [Documentation Index & Master Reference →](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference)
 
-> Condensed developer reference. For the full 52 KB guide see `docs/DEVELOPER_GUIDE.md`.
+> Condensed developer reference. For the full 52 KB guide see [`docs/developer_guide/DEVELOPER_GUIDE.md`](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
 
 ---
 
@@ -109,20 +109,28 @@ TEST(NewFeatureSuite, ConvergenceOrder) {
 tests/
 ├── core/
 │   ├── test_grid.cpp         # GridBlock memory, buffer, MPI neighbor (22 tests)
-│   └── test_types.cpp        # Type sizes, NUM_VARS constants (3 tests)
+│   └── test_types.cpp        # Type sizes, NUM_VARS constants (7 tests)
 ├── spacetime/
-│   ├── test_ccz4_flat.cpp    # Flat spacetime RHS=0, KO, selective advection (7 tests)
-│   └── test_gauge_wave.cpp   # CCZ4 gauge wave convergence (5 tests)
+│   ├── test_ccz4_flat.cpp    # Flat spacetime RHS=0, KO, selective advection (10 tests)
+│   └── test_gauge_wave.cpp   # CCZ4 gauge wave convergence (4 tests)
 ├── initial_data/
-│   ├── test_brill_lindquist.cpp  # BL conformal factor (7 tests)
-│   └── test_polytrope.cpp        # TOV solver: M≈1.4M☉, R≈10km (3 tests)
+│   ├── test_brill_lindquist.cpp  # BL conformal factor (5 tests)
+│   └── test_polytrope.cpp        # TOV solver: M≈1.4M☉, R≈10km (7 tests)
+├── amr/
+│   └── test_amr_basic.cpp   # AMR hierarchy init, subcycling smoke (5 tests)
+├── horizon/
+│   └── test_schwarzschild_horizon.cpp  # AH finder on Schwarzschild (3 tests)
+├── io/
+│   └── test_hdf5_roundtrip.cpp  # HDF5 write+read roundtrip (3 tests)
+├── radiation/
+│   └── test_m1_diffusion.cpp   # M1 diffusion limit, opacity (4 tests)
 └── grmhd/
-    ├── test_grmhd_gr.cpp    # GR-aware HLLE, MP5 accuracy (7 tests)
+    ├── test_grmhd_gr.cpp    # GR-aware HLLE, MP5 accuracy (5 tests)
     ├── test_hlld_ct.cpp     # HLLD + CT ∇·B preservation (7 tests)
     ├── test_ppm.cpp         # PPM reconstruction (5 tests)
     └── test_tabulated_eos.cpp # Nuclear EOS full suite (20 tests)
 
-Total: 92 tests, 100% pass rate (GoogleTest)
+Total: 107 tests across 20 suites, 100% pass rate (GoogleTest)
 ```
 
 ---
@@ -133,7 +141,10 @@ Total: 92 tests, 100% pass rate (GoogleTest)
 # Development cycle
 python3 scripts/run_granite.py build --release   # Production build
 python3 scripts/run_granite.py build --debug     # Debug + ASan/UBSan
-python3 scripts/run_granite.py build --tests     # Build + run all 92 tests
+python3 scripts/run_granite.py build --tests     # Build + run all 107 C++ tests
+python3 scripts/run_granite.py test              # Run Python analysis tests (pytest)
+python3 scripts/run_granite.py docs              # Build Sphinx HTML docs
+python3 scripts/run_granite.py docs --open       # Build + open in browser
 python3 scripts/run_granite.py format            # clang-format all C++
 python3 scripts/run_granite.py clean             # Remove build/
 
@@ -165,8 +176,8 @@ GitHub Actions (`.github/workflows/ci.yml`) runs on every push and PR to `main`:
 1. Install: gcc-12, openmpi-dev, hdf5-parallel, libomp-dev, yaml-cpp
 2. CMake configure with `-DGRANITE_ENABLE_OPENMP=ON`
 3. Build Release target
-4. `ctest --output-on-failure` — must show 92/92 passing
-5. `cppcheck` static analysis — must return exit code 0
+4. `ctest --output-on-failure` — must show **107/107** passing
+5. `cppcheck --error-exitcode=1` static analysis
 
 **All PRs block on CI failure.** No exceptions.
 

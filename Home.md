@@ -15,10 +15,10 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 
 ## Current status (Latest Stable Release)
 
-- **Release:** v0.6.5 
-- **Test suite:** 92 unit tests, 100% pass rate (GoogleTest)
+- **Release:** v0.6.7.2
+- **Test suite:** 107 C++ tests across 20 suites, 100% pass rate (GoogleTest) + Python `pytest` suite
 - **Validated benchmarks:** `single_puncture` (Schwarzschild stability), `B2_eq` (equal‑mass binary black hole merger), `gauge_wave` (CCZ4 code validation)
-- **Production‑grade components:** CCZ4 core, GRMHD Valencia formulation, HLLD+CT, tabulated EOS, horizon finder, Python analysis tools.
+- **Production‑grade components:** CCZ4 core, GRMHD Valencia formulation, HLLD+CT, tabulated EOS, horizon finder, `granite_analysis` CLI package.
 
 
 # 📚 Quick links
@@ -28,7 +28,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 
 | If you want to... | Go to |
 |---|---|
-| Install GRANITE | [Installation Guide](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) |
+| Install GRANITE | [Installation Guide](https://github.com/LiranOG/Granite/blob/main/docs/getting_started/Installation.md) |
 | Understand the engine architecture | [Architecture Overview](https://github.com/LiranOG/Granite/wiki/Architecture-Overview) |
 | Configure a simulation | [Parameter Reference](https://github.com/LiranOG/Granite/wiki/Parameter-Reference) |
 | Debug a failing simulation | [Simulation Health & Debugging](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging) |
@@ -53,11 +53,10 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 # Getting started
 
 1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite/blob/main/docs/getting_started/Installation.md) (Linux / WSL2 only).  
-2. Run the health check: `python3 scripts/health_check.py`  
-3. Launch the single‑puncture benchmark: `python3 scripts/run_granite.py run --benchmark single_puncture`  
-4. Explore the live dashboard: `python3 scripts/run_granite.py dev` — integrated build → run → `granite_analysis` telemetry pipeline with constraint monitoring, NaN forensics, and phase classification.
-
-Follow these steps for a Quick Start:
+2. Install the Python analysis package: `pip install -e .[dev]`  
+3. Run the health check: `python3 scripts/health_check.py`  
+4. Launch the single‑puncture benchmark: `python3 scripts/run_granite.py run --benchmark single_puncture`  
+5. Explore the live dashboard: `python3 scripts/run_granite.py dev` — integrated build → run → `granite_analysis` telemetry pipeline.
 
 ## 🚀 Quick Start
 
@@ -70,14 +69,21 @@ sudo apt update && sudo apt install -y build-essential cmake libhdf5-dev libopen
 # Build
 python3 scripts/run_granite.py build --release
 
+# Install Python analysis package
+pip install -e .[dev]
+
 # Pre-flight check
 python3 scripts/health_check.py
+
+# Run all tests (C++ + Python)
+python3 scripts/run_granite.py build --tests
+python3 -m pytest tests/python -v
 
 # Run single-puncture benchmark
 python3 scripts/run_granite.py run --benchmark single_puncture
 
-# Run BBH benchmark (~99 min)
-python3 scripts/run_granite.py run --benchmark B2_eq
+# Live telemetry pipe
+./build/bin/granite_main benchmarks/B2_eq/params.yaml 2>&1 | python3 -m granite_analysis.cli.sim_tracker
 ```
 ---
 
@@ -90,4 +96,4 @@ For institutional partnership, HPC allocations, or academic collaboration: open 
 ---
 
 *"Simulate the unimaginable."*  
-*GRANITE v0.6.7 — April 27, 2026 — LiranOG*
+*GRANITE v0.6.7.2 — April 30, 2026 — LiranOG*

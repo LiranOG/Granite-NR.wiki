@@ -1,6 +1,6 @@
 # ⚙️ Parameter Reference
 
-**GRANITE v0.6.5** | [← Known Fixed Bugs](https://github.com/LiranOG/Granite/wiki/Known-Fixed-Bugs) | [Physics Formulations →](Physics-Formulations)
+**GRANITE v0.6.7.2** | [← Known Fixed Bugs](https://github.com/LiranOG/Granite/wiki/Known-Fixed-Bugs) | [Physics Formulations →](Physics-Formulations)
 
 > Complete reference for every parameter in `params.yaml`. Each parameter includes type, default value, physical units, valid range, and warnings where applicable.  
 > **This is the single most important page for avoiding simulation failures.**
@@ -50,7 +50,7 @@ All lengths and times are in units of M (total ADM mass). For M = 1 (standard):
 ## 2. Canonical params.yaml Template
 
 ```yaml
-# GRANITE v0.6.5 — Canonical Parameter File
+# GRANITE v0.6.7.2 — Canonical Parameter File
 # See: docs/DEVELOPER_GUIDE.md §18 for full description
 # See: wiki/Parameter-Reference for complete reference
 

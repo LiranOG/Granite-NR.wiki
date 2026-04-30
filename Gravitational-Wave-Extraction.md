@@ -1,6 +1,6 @@
 # 📡 Gravitational Wave Extraction
 
-**GRANITE v0.6.5** | [← FAQ](https://github.com/LiranOG/Granite/wiki/FAQ) | [HPC Deployment →](https://github.com/LiranOG/Granite/wiki/HPC-Deployment)
+**GRANITE v0.6.7.2** | [← FAQ](https://github.com/LiranOG/Granite/wiki/FAQ) | [HPC Deployment →](https://github.com/LiranOG/Granite/wiki/HPC-Deployment)
 
 ---
 

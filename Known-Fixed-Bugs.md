@@ -1,6 +1,6 @@
 # 🐛 Known Fixed Bugs
 
-**GRANITE v0.6.5** | [← Initial Data](https://github.com/LiranOG/Granite/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite/wiki/Parameter-Reference)
+**GRANITE v0.6.7.2** | [← Initial Data](https://github.com/LiranOG/Granite/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite/wiki/Parameter-Reference)
 
 
 > Authoritative record of all confirmed fixed bugs. **Never re-introduce any item on this list.**  
