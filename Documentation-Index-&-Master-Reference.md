@@ -1,9 +1,9 @@
 # 📚 GRANITE — Documentation Index & Master Reference
 
-**GRANITE v0.6.5** | [← Developer Guide](https://github.com/LiranOG/Granite/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite/wiki/FAQ)
+**GRANITE v0.6.7.2** | [← Developer Guide](https://github.com/LiranOG/Granite/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite/wiki/FAQ)
 
 
-> **Version:** v0.6.5 | **Last updated:** April 10, 2026  
+> **Version:** v0.6.7.2 | **Last updated:** April 30, 2026  
 > **Purpose:** Exhaustive, per-document inventory of every file in the GRANITE repository. This page is the single authoritative entry point for all documentation, code references, and engineering records. Every document is listed with its full scope, key sections, known gaps, and cross-references.
 
 ---
@@ -39,11 +39,11 @@ This page is structured as a **per-file encyclopedia**. For every document in th
 - **Known gaps** — content that is absent, outdated, or requires update
 - **Cross-references** — other documents that cover related material
 
-If you are a **new contributor**, start with [§3.1 README.md](https://github.com/LiranOG/Granite/blob/main/README.md) → [§4.8 INSTALL.md](https://github.com/LiranOG/Granite/blob/main/docs/INSTALL.md) → [§4.1 DEVELOPER_GUIDE.md](https://github.com/LiranOG/Granite/blob/main/docs/DEVELOPER_GUIDE.md).
+If you are a **new contributor**, start with [§3.1 README.md](https://github.com/LiranOG/Granite/blob/main/README.md) → [§4.8 Installation.md](https://github.com/LiranOG/Granite/blob/main/docs/getting_started/Installation.md) → [§4.1 DEVELOPER_GUIDE.md](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
 
-If you are a **physicist evaluating GRANITE**, start with [§4.3 SCIENCE.md](https://github.com/LiranOG/Granite/blob/main/docs/SCIENCE.md) → [§4.2 BENCHMARKS.md](https://github.com/LiranOG/Granite/blob/main/docs/BENCHMARKS.md) → [§4.4 COMPARISON.md](https://github.com/LiranOG/Granite/blob/main/docs/COMPARISON.md).
+If you are a **physicist evaluating GRANITE**, start with [§4.3 SCIENCE.md](https://github.com/LiranOG/Granite/blob/main/docs/theory/SCIENCE.md) → [§4.2 BENCHMARKS.md](https://github.com/LiranOG/Granite/blob/main/docs/user_guide/BENCHMARKS.md) → [§4.4 COMPARISON.md](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/COMPARISON.md).
 
-If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook.md](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging) and [§4.1 DEVELOPER_GUIDE.md §21](https://github.com/LiranOG/Granite/blob/main/docs/DEVELOPER_GUIDE.md).
+If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook.md](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging) and [§4.1 DEVELOPER_GUIDE.md §21](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
 
 ---
 
@@ -51,25 +51,26 @@ If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook
 
 | Document | Location | Lines | Audience | Last-Confirmed Accurate |
 |---|---|---|---|---|
-| README | root | ~500 | Everyone | v0.6.5 ✅ |
-| CHANGELOG | root | ~1400 | Developers | v0.6.5 ✅ |
-| CITATION.cff | root | ~20 | Academics | v0.6.5 ✅ |
-| DEVELOPER_GUIDE | docs/ | ~1368 | Developers | v0.6.5 ✅ |
-| BENCHMARKS | docs/ | ~313 | Scientists | v0.6.5 ✅ |
-| SCIENCE | docs/ | ~333 | Scientists | v0.6.5 ✅ |
-| COMPARISON | docs/ | ~200 | Scientists | v0.6.5 ✅ |
-| FAQ | docs/ | ~200 | Everyone | v0.6.5 ✅ |
-| diagnostic_handbook | docs/ | ~133 | Simulators | **Partially outdated** ⚠️ |
-| v0.6.5_master_dictionary | docs/ | ~500 | Developers | v0.6.5 ✅ |
-| INSTALL | docs/ | ~300 | Users | v0.6.5 ✅ |
-| DEPLOYMENT_AND_PERFORMANCE | docs/ | ~200 | HPC admins | v0.6.5 ✅ |
-| CONTRIBUTING | .github/ | ~100 | Contributors | v0.6.5 ✅ |
-| CODE_OF_CONDUCT | .github/ | ~50 | Everyone | v0.6.5 ✅ |
-| SECURITY | .github/ | ~80 | Security researchers | v0.6.5 ✅ |
-| validation_tests.yaml | benchmarks/ | ~200 | CI / validators | v0.6.5 ✅ |
-| sim_tracker.py | scripts/ | ~400 | Simulators | v0.6.5 ✅ |
-| dev_benchmark.py | scripts/ | ~300 | Developers | v0.6.5 ✅ |
-| health_check.py | scripts/ | ~150 | Users | v0.6.5 ✅ |
+| README | root | ~620 | Everyone | v0.6.7.2 ✅ |
+| CHANGELOG | root | ~330 | Developers | v0.6.7.2 ✅ |
+| CITATION.cff | root | ~20 | Academics | v0.6.7 ✅ |
+| DEVELOPER_GUIDE | `docs/developer_guide/` | ~1368 | Developers | v0.6.7 ✅ |
+| BENCHMARKS | `docs/user_guide/` | ~313 | Scientists | v0.6.7 ✅ |
+| SCIENCE | `docs/theory/` | ~333 | Scientists | v0.6.7 ✅ |
+| COMPARISON | `docs/developer_guide/` | ~200 | Scientists | v0.6.7 ✅ |
+| FAQ | `docs/user_guide/` | ~200 | Everyone | v0.6.7 ✅ |
+| diagnostic_handbook | `docs/user_guide/` | ~133 | Simulators | **Partially outdated** ⚠️ |
+| v0.6.5_master_dictionary | `docs/developer_guide/` | ~500 | Developers | v0.6.7 ✅ |
+| Installation | `docs/getting_started/` | ~300 | Users | v0.6.7 ✅ |
+| DEPLOYMENT_AND_PERFORMANCE | `docs/user_guide/` | ~200 | HPC admins | v0.6.7 ✅ |
+| CONTRIBUTING | `.github/` | ~100 | Contributors | v0.6.7 ✅ |
+| CODE_OF_CONDUCT | `.github/` | ~50 | Everyone | v0.6.7 ✅ |
+| SECURITY | `.github/` | ~80 | Security researchers | v0.6.7 ✅ |
+| validation_tests.yaml | `benchmarks/` | ~200 | CI / validators | v0.6.7 ✅ |
+| `granite_analysis.cli.sim_tracker` | `python/granite_analysis/cli/` | ~400 | Simulators | v0.6.7.2 ✅ |
+| `granite_analysis.cli.dev_benchmark` | `python/granite_analysis/cli/` | ~300 | Developers | v0.6.7.2 ✅ |
+| `requirements.txt` | `python/` | ~10 | CI / Docker users | v0.6.7.2 ✅ |
+| `health_check.py` | `scripts/` | ~150 | Users | v0.6.7 ✅ |
 
 ---
 
@@ -257,9 +258,9 @@ The master CMake build system for GRANITE. Controls compilation of all C++ targe
 
 ## 4. `docs/` — Technical Documentation
 
-### 4.1 `docs/DEVELOPER_GUIDE.md`
+### 4.1 `docs/developer_guide/DEVELOPER_GUIDE.md`
 
-**Path:** `docs/DEVELOPER_GUIDE.md`  
+**Path:** `docs/developer_guide/DEVELOPER_GUIDE.md`  
 **Size:** 1368 lines, 52.7 KB | **Audience:** C++ contributors, physics developers, HPC engineers
 
 #### Purpose
@@ -306,9 +307,9 @@ The comprehensive, single-file technical bible for GRANITE. Covers every aspect 
 
 ---
 
-### 4.2 `docs/BENCHMARKS.md`
+### 4.2 `docs/user_guide/BENCHMARKS.md`
 
-**Path:** `docs/BENCHMARKS.md`  
+**Path:** `docs/user_guide/BENCHMARKS.md`  
 **Size:** 313 lines, 10.9 KB | **Audience:** Scientists, institutional partners, reviewers
 
 #### Purpose
@@ -335,14 +336,14 @@ The primary numerical validation document. Contains every production run result 
 
 #### Cross-References
 - Hardware context → `docs/DEPLOYMENT_AND_PERFORMANCE.md`
-- Reproducibility commands → `scripts/run_granite.py`, `scripts/dev_benchmark.py`
+- Reproducibility commands → `scripts/run_granite.py dev`, `python -m granite_analysis.cli.dev_benchmark`
 - Constraint norm interpretation → `docs/diagnostic_handbook.md §4`
 
 ---
 
-### 4.3 `docs/SCIENCE.md`
+### 4.3 `docs/theory/SCIENCE.md`
 
-**Path:** `docs/SCIENCE.md`  
+**Path:** `docs/theory/SCIENCE.md`  
 **Size:** 333 lines, 15.9 KB | **Audience:** Astrophysicists, cosmologists, GW scientists evaluating GRANITE
 
 #### Purpose
@@ -374,9 +375,9 @@ The scientific context and physics justification document. Explains what GRANITE
 
 ---
 
-### 4.4 `docs/COMPARISON.md`
+### 4.4 `docs/developer_guide/COMPARISON.md`
 
-**Path:** `docs/COMPARISON.md`  
+**Path:** `docs/developer_guide/COMPARISON.md`  
 **Size:** ~200 lines | **Audience:** Scientists evaluating whether to use GRANITE vs. existing codes
 
 #### Purpose
@@ -394,9 +395,9 @@ Source-cited, per-feature comparison of GRANITE against Einstein Toolkit, GRChom
 
 ---
 
-### 4.5 `docs/FAQ.md`
+### 4.5 `docs/user_guide/FAQ.md`
 
-**Path:** `docs/FAQ.md`  
+**Path:** `docs/user_guide/FAQ.md`  
 **Size:** ~200 lines | **Audience:** New users, scientists with quick questions
 
 #### Purpose
@@ -414,13 +415,13 @@ Based on the most common issues observed in the development history, the followi
 
 ---
 
-### 4.6 `docs/diagnostic_handbook.md`
+### 4.6 `docs/user_guide/diagnostic_handbook.md`
 
-**Path:** `docs/diagnostic_handbook.md`  
+**Path:** `docs/user_guide/diagnostic_handbook.md`  
 **Size:** 133 lines, 8.32 KB | **Audience:** Researchers running and debugging simulations
 
 #### Purpose
-A guide to interpreting the live simulation telemetry output from `sim_tracker.py` and the C++ engine. Meant to be the "what does this number mean and should I panic?" reference for anyone watching a simulation run.
+A guide to interpreting the live simulation telemetry output from `granite_analysis.cli.sim_tracker` and the C++ engine. Meant to be the "what does this number mean and should I panic?" reference for anyone watching a simulation run.
 
 #### Sections — Complete Inventory
 
@@ -453,7 +454,7 @@ A guide to interpreting the live simulation telemetry output from `sim_tracker.p
 
 4. **Secondary gauge collapse ≠ crash.** When the lapse hits the floor (α → floor) with zero NaN events and active recovery, this is a gauge pathology, not a numerical crash. Simulations should not be stopped in this state. This is a documented principle in the project but absent from the handbook.
 
-5. **Phase labels are time-based, not separation-based.** The phase labels "Early/Mid/Late Inspiral" appear in sim_tracker.py output and are described nowhere in this document. Users may interpret them as physics-based when they are not.
+5. **Phase labels are time-based, not separation-based.** The phase labels "Early/Mid/Late Inspiral" appear in `granite_analysis.cli.sim_tracker` output and are described nowhere in this document. Users may interpret them as physics-based when they are not.
 
 6. **‖H‖₂ thresholds are obsolete.** The document says CRITICAL > 10.0. But production runs show ‖H‖₂ starting at 1e-3 and decaying to 1e-5. The thresholds need to be re-calibrated in terms of the **growth rate γ** [M⁻¹] rather than absolute value, consistent with DEVELOPER_GUIDE §10.2.
 
@@ -466,9 +467,9 @@ A guide to interpreting the live simulation telemetry output from `sim_tracker.p
 
 ---
 
-### 4.7 `docs/v0.6.5_master_dictionary.md`
+### 4.7 `docs/developer_guide/v0.6.5_master_dictionary.md`
 
-**Path:** `docs/v0.6.5_master_dictionary.md`  
+**Path:** `docs/developer_guide/v0.6.5_master_dictionary.md`  
 **Size:** ~500 lines | **Audience:** Developers needing quick-lookup of any CLI flag, parameter, constant, or patch
 
 #### Purpose
@@ -487,9 +488,9 @@ The exhaustive technical reference for every configurable element of GRANITE v0.
 
 ---
 
-### 4.8 `docs/INSTALL.md`
+### 4.8 `docs/getting_started/Installation.md`
 
-**Path:** `docs/INSTALL.md`  
+**Path:** `docs/getting_started/Installation.md`  
 **Size:** ~300 lines | **Audience:** New users installing GRANITE for the first time
 
 #### Purpose
@@ -508,9 +509,9 @@ A-to-Z installation guide for all supported platforms. Provides step-by-step ins
 
 ---
 
-### 4.9 `docs/DEPLOYMENT_AND_PERFORMANCE.md`
+### 4.9 `docs/user_guide/DEPLOYMENT_AND_PERFORMANCE.md`
 
-**Path:** `docs/DEPLOYMENT_AND_PERFORMANCE.md`  
+**Path:** `docs/user_guide/DEPLOYMENT_AND_PERFORMANCE.md`  
 **Size:** ~200 lines | **Audience:** HPC administrators, power users
 
 #### Purpose
@@ -630,7 +631,7 @@ GitHub Actions workflow that runs on every push and PR to `main`. Ensures the te
 - Install dependencies (GCC, OpenMPI, HDF5, libomp-dev, yaml-cpp)
 - CMake configure with `-DGRANITE_ENABLE_OPENMP=ON`
 - Build Release target
-- Run `ctest --output-on-failure` (must show 92 tests passing)
+- Run `ctest --output-on-failure` (must show **107 tests passing** across 20 suites)
 - Run `cppcheck` static analysis
 
 ---
@@ -785,18 +786,24 @@ Unified CLI entry point for all development operations. Abstracts platform diffe
 |---|---|
 | `build --release` | CMake configure + build with -O3 |
 | `build --debug` | CMake configure + build with ASan/UBSan |
-| `build --tests` | Build + run full test suite |
-| `run --benchmark <name>` | Run a named benchmark from benchmarks/ |
+| `build --tests` | Build + run full C++ test suite |
+| `run --benchmark <name>` | Run a named benchmark from `benchmarks/` |
+| `dev` | Build → run → stream output to `granite_analysis.cli.dev_benchmark` live dashboard |
+| `dev --watch` | Like `dev`, but also auto-rebuilds on `src/` file changes |
+| `test` | Run Python analysis package tests via `pytest tests/python -v` |
+| `docs` | Build Sphinx HTML documentation into `docs/_build/html/`. Accepts `--open` to launch in browser |
 | `format` | Run clang-format on all C++ files |
-| `clean` | Remove build/ directory |
-| `setup --all` | Full bootstrap (deps + build + tests) |
+| `clean` | Remove `build/` directory |
 
 ---
 
-### 7.2 `scripts/dev_benchmark.py`
+### 7.2 `granite_analysis.cli.dev_benchmark` _(formerly `scripts/dev_benchmark.py`)_
 
-**Path:** `scripts/dev_benchmark.py`  
+**Path:** `python/granite_analysis/cli/dev_benchmark.py`  
+**Install:** `pip install -e .[dev]`  
 **Size:** ~300 lines | **Audience:** Developers before every commit or PR
+
+> ⚠️ **MIGRATION NOTE:** `scripts/dev_benchmark.py` has been permanently removed. The logic is fully re-implemented in the `granite_analysis` package.
 
 #### Purpose
 Forensic diagnostic runner. Executes the single-puncture benchmark and produces detailed per-step analysis of NaN propagation, constraint growth, and lapse behavior. Must complete in under 5 minutes on development hardware.
@@ -806,18 +813,25 @@ Forensic diagnostic runner. Executes the single-puncture benchmark and produces 
 - Lapse phase classification: Initial collapse → Trumpet forming → Lapse recovering → CRASHED
 - Hamiltonian constraint exponential growth rate γ [M⁻¹] fit
 - Advection CFL monitoring with upwinding threshold warning
-- Log output to `dev_logs/dev_benchmark_<timestamp>.log`
-- Options: `--verbose`, `--timeout <seconds>`
+- Options: `--verbose`, `--timeout <seconds>`, `--json <file>`, `--csv <file>`
+
+#### Usage
+```bash
+# Integrated pipeline (recommended)
+python3 scripts/run_granite.py dev
+
+# Direct invocation on a log file or stdin
+python3 -m granite_analysis.cli.dev_benchmark [logfile] [--json out.json] [--csv out.csv]
+```
 
 ---
 
-### 7.3 `scripts/dev_stability_test.py`
+### 7.3 `granite_analysis.cli.sim_tracker` _(formerly `scripts/dev_stability_test.py`)_
 
-**Path:** `scripts/dev_stability_test.py`  
-**Size:** ~200 lines | **Audience:** Developers running extended stability sweeps
+**Path:** `python/granite_analysis/cli/` _(integrated into sim_tracker runner)_  
+**Install:** `pip install -e ./python[dev]`
 
-#### Purpose
-Automated pass/fail stability testing with physics-grounded criteria. Runs extended simulations and evaluates whether stability targets are met.
+> ⚠️ **MIGRATION NOTE:** `scripts/dev_stability_test.py` has been permanently removed. Extended stability runs are now managed via the `dev` subcommand of `run_granite.py` with custom YAML configurations.
 
 #### Pass/Fail Criteria
 1. α_center stabilizes between 0.1 and 0.4 after initial collapse
@@ -827,8 +841,8 @@ Automated pass/fail stability testing with physics-grounded criteria. Runs exten
 
 #### Usage
 ```bash
-python3 scripts/dev_stability_test.py --t-target 50   # Quick test
-python3 scripts/dev_stability_test.py --t-target 120  # Extended test
+# Run dev pipeline with custom t_final via params.yaml
+python3 scripts/run_granite.py dev  # live build + benchmark + analysis
 ```
 
 ---
@@ -855,10 +869,13 @@ python3 scripts/health_check.py
 
 ---
 
-### 7.5 `scripts/sim_tracker.py`
+### 7.5 `granite_analysis.cli.sim_tracker` _(formerly `scripts/sim_tracker.py`)_
 
-**Path:** `scripts/sim_tracker.py`  
+**Path:** `python/granite_analysis/cli/sim_tracker.py`  
+**Install:** `pip install -e .[dev]`  
 **Size:** ~400 lines | **Audience:** Simulators monitoring live runs
+
+> ⚠️ **MIGRATION NOTE:** `scripts/sim_tracker.py` has been permanently removed. The logic is fully re-implemented in the `granite_analysis` package.
 
 #### Purpose
 Context-aware live dashboard. Wraps the GRANITE binary and provides real-time parsed telemetry with phase classification, exponential growth rate fitting, NaN forensics, and post-run Matplotlib summaries.
@@ -871,10 +888,18 @@ Context-aware live dashboard. Wraps the GRANITE binary and provides real-time pa
 - 8-layer stability summary guard (cannot falsely report "No catastrophic events")
 - Crash-proof float casting via `safe_float()` (handles NaN, inf, partial log lines)
 - Automated Matplotlib constraint and phase summary on run completion
+- JSON and CSV telemetry export
 
 #### Usage
 ```bash
-python3 scripts/sim_tracker.py build/bin/granite_main benchmarks/B2_eq/params.yaml
+# Live log-file mode
+python3 -m granite_analysis.cli.sim_tracker run.log
+
+# Integrated pipeline (build + run + track)
+python3 scripts/run_granite.py dev
+
+# Export telemetry
+python3 -m granite_analysis.cli.sim_tracker run.log --json telemetry.json --csv telemetry.csv
 ```
 
 #### ⚠️ Known Issue
@@ -904,8 +929,8 @@ python3 scripts/run_granite_hpc.py build/bin/granite_main benchmarks/B2_eq/param
 ## 8. `python/granite_analysis/` — Analysis Package
 
 **Path:** `python/granite_analysis/`  
-**Install:** `pip install -e .` from repository root  
-**Audience:** Post-processing scientists
+**Install:** `pip install -e ./python[dev]` (from repository root)  
+**Audience:** Post-processing scientists and all developers (required for telemetry CLI)
 
 #### Modules
 
@@ -995,21 +1020,23 @@ python3 scripts/run_granite_hpc.py build/bin/granite_main benchmarks/B2_eq/param
 ## 13. `tests/` — Test Suite
 
 **Path:** `tests/`  
-**Size:** 92 tests, 100% pass rate | **Audience:** All contributors (must pass before every PR)
+**Size:** 107 tests, 100% pass rate | **Audience:** All contributors (must pass before every PR)
 
 #### Test File Inventory
 
-| File | Suite Name | Tests | Physics Covered |
-|---|---|---|---|
+| `amr/test_amr_basic.cpp` | `AMRSmokeTest` | 5 | AMR hierarchy init, block count, subcycling smoke |
 | `core/test_grid.cpp` | `GridBlockTest`, `GridBlockBufferTest`, `GridBlockFlatLayoutTest` | 22 | GridBlock memory layout, flat allocation, buffer packing, MPI neighbor metadata |
-| `core/test_types.cpp` | `TypesTest` | 3 | NUM_HYDRO_VARS=9, NUM_SPACETIME_VARS=22, type sizes |
-| `spacetime/test_ccz4_flat.cpp` | `CCZ4FlatTest` | 7 | Flat spacetime RHS=0; KO dissipation zero for constants, bounded for gauge wave; selective advection near/far puncture |
-| `spacetime/test_gauge_wave.cpp` | `GaugeWaveTest` | 5 | CCZ4 gauge wave convergence; constraint residuals |
-| `initial_data/test_brill_lindquist.cpp` | `BrillLindquistTest` | 7 | Conformal factor positivity, ψ→1 at infinity, constraint satisfaction |
-| `initial_data/test_polytrope.cpp` | `PolytropeTest` | 3 | TOV solver convergence, M≈1.4 M☉, R≈10 km |
-| `grmhd/test_grmhd_gr.cpp` | `GRMHDGRTest` | 7 | HLLE reduces to SR for flat metric; lapse scaling (C3 fix); MP5 accuracy; Schwarzschild HLLE finiteness |
+| `core/test_types.cpp` | `TypesTest` | 7 | NUM_HYDRO_VARS=9, NUM_SPACETIME_VARS=22, type sizes |
+| `spacetime/test_ccz4_flat.cpp` | `CCZ4FlatTest` | 10 | Flat spacetime RHS=0; KO dissipation zero for constants, bounded for gauge wave; selective advection near/far puncture |
+| `spacetime/test_gauge_wave.cpp` | `GaugeWaveTest` | 4 | CCZ4 gauge wave convergence; constraint residuals |
+| `initial_data/test_brill_lindquist.cpp` | `BrillLindquistTest` | 5 | Conformal factor positivity, ψ→1 at infinity, constraint satisfaction |
+| `initial_data/test_polytrope.cpp` | `PolytropeTest` | 7 | TOV solver convergence, M≈1.4 M☉, R≈10 km |
+| `horizon/test_schwarzschild_horizon.cpp` | `SchwarzschildHorizonTest` | 3 | AH finder on Schwarzschild slicing |
+| `io/test_hdf5_roundtrip.cpp` | `HDF5RoundtripTest` | 3 | HDF5 write + read roundtrip for all variable groups |
+| `radiation/test_m1_diffusion.cpp` | `M1SmokeTest` | 4 | M1 diffusion limit, opacity scaling |
+| `grmhd/test_grmhd_gr.cpp` | `GRMHDGRTest` | 5 | HLLE reduces to SR for flat metric; lapse scaling (C3 fix); MP5 accuracy |
 | `grmhd/test_hlld_ct.cpp` | `HLLDTest`, `CTTest` | 7 | HLLD Sod/Brio-Wu/contact/symmetry; CT ∇·B preservation |
-| `grmhd/test_ppm.cpp` | `PPMTest` | 5 | PPM parabolic recovery, contact sharpness, monotonicity, Sod IC bounds, accuracy vs. PLM |
+| `grmhd/test_ppm.cpp` | `PPMTest` | 5 | PPM parabolic recovery, contact sharpness, monotonicity |
 | `grmhd/test_tabulated_eos.cpp` | `IdealGasLimitTest`, `ThermodynamicsTest`, `InterpolationTest`, `BetaEquilibriumTest` | 20 | Full tabulated EOS: thermodynamics, interpolation, NR temperature inversion, beta equilibrium |
 
 #### Run Commands
@@ -1017,11 +1044,14 @@ python3 scripts/run_granite_hpc.py build/bin/granite_main benchmarks/B2_eq/param
 # All tests (recommended)
 cd build && ctest --output-on-failure
 
-# Specific test suite
+# Python analysis suite
+python3 -m pytest tests/python -v
+
+# Specific C++ suite
 ./build/bin/granite_tests --gtest_filter="GRMHDGRTest.*"
 
 # Expected output
-[ PASSED ] 92 tests.
+[ PASSED ] 107 tests.
 ```
 
 ---
@@ -1030,48 +1060,54 @@ cd build && ctest --output-on-failure
 
 Based on the full audit of all repository documents, the following content is confirmed absent or requires significant update:
 
-### 14.1 Missing Documents (should be created)
+### 14.1 Missing Documents (still outstanding)
 
 | Missing Content | Priority | Notes |
 |---|---|---|
-| **gauge_wave benchmark results** in `BENCHMARKS.md` | HIGH | Configuration exists; run results not published |
-| **GW waveform section** in `BENCHMARKS.md` | MEDIUM | Infrastructure exists; Ψ₄ not active yet |
-| **Updated `diagnostic_handbook.md`** with v0.6.5 behavior | CRITICAL | Current version reflects pre-fix era crashes |
-| **`## [Unreleased]` section** in `CHANGELOG.md` | HIGH | No tracking of in-flight v0.7 work |
-| **Wiki page: Parameter-Reference** | HIGH | Content exists in `v0.6.5_master_dictionary.md` — needs promotion |
-| **Wiki page: Architecture-Overview** | HIGH | Content in DEVELOPER_GUIDE §3–4 — needs wiki promotion |
-| **Wiki page: Physics-Formulations** | MEDIUM | Content in SCIENCE.md §4 — needs wiki promotion |
-| **Jupyter notebook tutorial** in `python/granite_analysis/` | MEDIUM | No worked example for loading checkpoints |
-| **CI runner for `validation_tests.yaml`** | MEDIUM | The YAML spec exists; no test executor |
+| **gauge_wave benchmark results** in `BENCHMARKS.md` | HIGH | Configuration exists; run results not yet published |
+| **GW waveform section** in `BENCHMARKS.md` | MEDIUM | Infrastructure exists; Ψ₄ not active in production runs yet |
+| **Updated `diagnostic_handbook.md`** with v0.6.7 behavior | HIGH | Current version partially reflects pre-fix era; `α_center` AMR bug warning absent |
+| **Jupyter notebook tutorial** in `python/granite_analysis/` | MEDIUM | No worked example for loading checkpoints and plotting constraint norms |
+| **CI runner for `validation_tests.yaml`** | MEDIUM | The YAML spec exists; no automated test executor yet |
 | **`validate.py` script** | MEDIUM | Referenced in DEVELOPER_GUIDE but not implemented |
 
-### 14.2 Content That Requires Update
+### 14.2 Recently Resolved (v0.6.7.1 – v0.6.7.2)
+
+| Previously Missing | Resolved In | Notes |
+|---|---|---|
+| `[Unreleased]` section in `CHANGELOG.md` | v0.6.7.2 | Now tracks v0.7 planned items |
+| Wiki page: Parameter-Reference | v0.6.7.1 | `Parameter-Reference.md` live on wiki |
+| Wiki page: Architecture-Overview | v0.6.7.1 | `Architecture-Overview.md` live on wiki |
+| Wiki page: Physics-Formulations | v0.6.7.1 | `Physics-Formulations.md` live on wiki |
+| `run_granite.py docs` subcommand | v0.6.7.2 | Sphinx build + `--open` flag implemented |
+| `python/requirements.txt` | v0.6.7.2 | Flat dependency file for CI/Docker environments |
+| 25 broken relative links in `docs/` | v0.6.7.2 | Full audit and correction pass completed |
+| C++ engine banner version mismatch | v0.6.7.2 | `src/main.cpp` banner corrected to `0.6.7` |
+| Raw `FileNotFoundError` traceback in CLI | v0.6.7.2 | All three callsites hardened with clean `sys.exit()` messages |
+
+### 14.3 Content That Requires Update
 
 | Document | Issue | Action Required |
 |---|---|---|
-| `diagnostic_handbook.md` | Reflects pre-v0.6.5 crash behavior; missing α_center AMR bug warning; missing healthy B2_eq output format | Full rewrite of §2–5 |
-| `DEVELOPER_GUIDE.md §21` | Debugging flowchart does not mention α_center AMR level 0 limitation | Add warning to debugging flowchart |
-| `DEVELOPER_GUIDE.md §10.4` | Phase labels noted as "known limitation" without planned fix version | Add "Planned: v0.7" |
-| `BENCHMARKS.md §5` | α_center values in tables read from AMR level 0 (coarse) — misleading for puncture physics | Add footnote to all tables |
-| `CHANGELOG.md` | Missing formal entry for `alpha_center` diagnostic bug discovery | Add to v0.6.5 "Known Issues" section |
-| `README.md` | No link to wiki pages | Add wiki URL to documentation table |
-| `docs/user_guide/installation.rst` | .rst format in a non-Sphinx project | Convert to .md |
+| `docs/user_guide/diagnostic_handbook.md` | Reflects pre-v0.6.5 crash behavior; missing `α_center` AMR level 0 bug warning; missing healthy B2_eq output format | Full rewrite of §2–5 |
+| `docs/developer_guide/DEVELOPER_GUIDE.md §21` | Debugging flowchart does not mention `α_center` AMR level 0 limitation | Add warning to debugging flowchart |
+| `docs/user_guide/BENCHMARKS.md §5` | `α_center` values in tables read from AMR level 0 (coarse) — misleading for puncture physics | Add footnote to all tables |
 
-### 14.3 Content That Is Correct and Complete
+### 14.4 Content Confirmed Accurate (v0.6.7.2)
 
-The following documents are confirmed accurate, complete, and production-ready as of v0.6.5:
-
-- `README.md` (with minor gap noted above)
-- `docs/DEVELOPER_GUIDE.md` (with 5 minor gaps noted above)
-- `docs/BENCHMARKS.md` (with 4 gaps noted above)
-- `docs/SCIENCE.md` (with 3 gaps noted above)
-- `CHANGELOG.md` (most comprehensive document in the repo)
-- `docs/INSTALL.md`
+- `README.md` — Quick Start Guide, benchmark tables, roadmap, known limitations register
+- `CHANGELOG.md` — v0.6.7.2 entry current; Unreleased section tracking v0.7 items
+- `docs/developer_guide/DEVELOPER_GUIDE.md` — architecture, physics, numerical methods, coding standards
+- `docs/user_guide/BENCHMARKS.md` — all production run numbers reproducible
+- `docs/theory/SCIENCE.md` — governing equations and B5_star scenario
+- `docs/developer_guide/COMPARISON.md` — feature matrix with citations
+- `docs/getting_started/Installation.md` — all platform install paths
 - `.github/CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`
-- All benchmark YAML configurations (B2_eq, SP, gauge_wave)
+- All benchmark YAML configurations (`B2_eq`, `single_puncture`, `gauge_wave`, `B5_star`)
 - `benchmarks/validation_tests.yaml`
-- All Python scripts (run_granite.py, dev_benchmark.py, sim_tracker.py, health_check.py)
-- All 92 unit tests (100% pass rate)
+- All Python orchestration scripts (`run_granite.py`, `run_granite_hpc.py`, `health_check.py`)
+- All `granite_analysis` package modules (`cli/sim_tracker.py`, `cli/dev_benchmark.py`, `core/`, `utils/`)
+- All 107 C++ unit tests (100% pass rate, 20 suites)
 
 ---
 
@@ -1081,45 +1117,45 @@ Use this table to find the right document for any topic:
 
 | Topic | Primary Document | Secondary Document |
 |---|---|---|
-| Quick start | `README.md` | `docs/INSTALL.md` |
-| Installation | `docs/INSTALL.md` | `README.md §Quick Start` |
-| Architecture overview | `docs/DEVELOPER_GUIDE.md §3` | `README.md §Repository Structure` |
-| CCZ4 physics equations | `docs/SCIENCE.md §4.1` | `docs/DEVELOPER_GUIDE.md §5.1` |
-| GRMHD Valencia equations | `docs/SCIENCE.md §4.3` | `docs/DEVELOPER_GUIDE.md §5.3` |
-| All 22 CCZ4 variables | `docs/DEVELOPER_GUIDE.md §4.3` | `docs/SCIENCE.md §4.1` |
-| All 9 GRMHD variables | `docs/DEVELOPER_GUIDE.md §4.4` | `docs/SCIENCE.md §4.3` |
-| GridBlock memory layout | `docs/DEVELOPER_GUIDE.md §4.1` | `CHANGELOG.md Phase 5 H2` |
-| GRMetric3 interface | `docs/DEVELOPER_GUIDE.md §4.2` | `include/granite/grmhd/grmhd.hpp` |
-| KO dissipation σ=0.1 rule | `docs/DEVELOPER_GUIDE.md §6.5` | `docs/SCIENCE.md §5.2`, `CHANGELOG.md Phase 4D H1` |
-| AMR engine design | `docs/DEVELOPER_GUIDE.md §8` | `CHANGELOG.md v0.6.0` |
-| Bowen-York p_t=0.0840 | `docs/DEVELOPER_GUIDE.md §7.1` | `benchmarks/B2_eq/params.yaml` |
-| Sommerfeld vs. copy BCs | `docs/DEVELOPER_GUIDE.md §9` | `CHANGELOG.md Phase 6` |
-| GW extraction Ψ₄ | `docs/DEVELOPER_GUIDE.md §10.1` | `docs/SCIENCE.md §6.1` |
-| Constraint monitoring | `docs/DEVELOPER_GUIDE.md §10.2` | `docs/diagnostic_handbook.md §4` |
-| NaN forensics | `docs/DEVELOPER_GUIDE.md §21.2` | `docs/diagnostic_handbook.md §5` |
-| Known fixed bugs | `docs/DEVELOPER_GUIDE.md §20` | `CHANGELOG.md` (all phases) |
-| Simulation debugging | `docs/DEVELOPER_GUIDE.md §21` | `docs/diagnostic_handbook.md` |
-| All YAML parameters | `docs/v0.6.5_master_dictionary.md` | `docs/DEVELOPER_GUIDE.md §18` |
-| Benchmark results | `docs/BENCHMARKS.md` | `README.md §Benchmark Results` |
-| Code comparison | `docs/COMPARISON.md` | `README.md §How GRANITE Compares` |
-| B5_star scenario | `docs/SCIENCE.md §3` | `docs/DEVELOPER_GUIDE.md §25` |
-| Physical unit system | `docs/SCIENCE.md §7` | `docs/DEVELOPER_GUIDE.md Appendix A` |
-| Key references | `docs/SCIENCE.md §8` | `docs/DEVELOPER_GUIDE.md Appendix B` |
-| HPC deployment | `docs/DEPLOYMENT_AND_PERFORMANCE.md` | `docs/DEVELOPER_GUIDE.md §19` |
-| Performance profiling | `docs/DEVELOPER_GUIDE.md §19.5` | `docs/DEPLOYMENT_AND_PERFORMANCE.md` |
-| Contributing workflow | `.github/CONTRIBUTING.md` | `docs/DEVELOPER_GUIDE.md §17` |
-| Testing | `docs/DEVELOPER_GUIDE.md §16` | `tests/` |
-| Pre-PR checklist | `docs/DEVELOPER_GUIDE.md §16.4` | `.github/CONTRIBUTING.md` |
-| Adding features | `docs/DEVELOPER_GUIDE.md §17` | `.github/CONTRIBUTING.md` |
+| Quick start | `README.md` | `docs/getting_started/Installation.md` |
+| Installation | `docs/getting_started/Installation.md` | `README.md §Quick Start` |
+| Architecture overview | `docs/developer_guide/DEVELOPER_GUIDE.md §3` | `README.md §Repository Structure` |
+| CCZ4 physics equations | `docs/theory/SCIENCE.md §4.1` | `docs/developer_guide/DEVELOPER_GUIDE.md §5.1` |
+| GRMHD Valencia equations | `docs/theory/SCIENCE.md §4.3` | `docs/developer_guide/DEVELOPER_GUIDE.md §5.3` |
+| All 22 CCZ4 variables | `docs/developer_guide/DEVELOPER_GUIDE.md §4.3` | `docs/theory/SCIENCE.md §4.1` |
+| All 9 GRMHD variables | `docs/developer_guide/DEVELOPER_GUIDE.md §4.4` | `docs/theory/SCIENCE.md §4.3` |
+| GridBlock memory layout | `docs/developer_guide/DEVELOPER_GUIDE.md §4.1` | `CHANGELOG.md Phase 5 H2` |
+| GRMetric3 interface | `docs/developer_guide/DEVELOPER_GUIDE.md §4.2` | `include/granite/grmhd/grmhd.hpp` |
+| KO dissipation σ=0.1 rule | `docs/developer_guide/DEVELOPER_GUIDE.md §6.5` | `docs/theory/SCIENCE.md §5.2`, `CHANGELOG.md Phase 4D H1` |
+| AMR engine design | `docs/developer_guide/DEVELOPER_GUIDE.md §8` | `CHANGELOG.md v0.6.0` |
+| Bowen-York p_t=0.0840 | `docs/developer_guide/DEVELOPER_GUIDE.md §7.1` | `benchmarks/B2_eq/params.yaml` |
+| Sommerfeld vs. copy BCs | `docs/developer_guide/DEVELOPER_GUIDE.md §9` | `CHANGELOG.md Phase 6` |
+| GW extraction Ψ₄ | `docs/developer_guide/DEVELOPER_GUIDE.md §10.1` | `docs/theory/SCIENCE.md §6.1` |
+| Constraint monitoring | `docs/developer_guide/DEVELOPER_GUIDE.md §10.2` | `docs/user_guide/diagnostic_handbook.md §4` |
+| NaN forensics | `docs/developer_guide/DEVELOPER_GUIDE.md §21.2` | `docs/user_guide/diagnostic_handbook.md §5` |
+| Known fixed bugs | `docs/developer_guide/DEVELOPER_GUIDE.md §20` | `CHANGELOG.md` (all phases) |
+| Simulation debugging | `docs/developer_guide/DEVELOPER_GUIDE.md §21` | `docs/user_guide/diagnostic_handbook.md` |
+| All YAML parameters | `docs/developer_guide/v0.6.5_master_dictionary.md` | `docs/developer_guide/DEVELOPER_GUIDE.md §18` |
+| Benchmark results | `docs/user_guide/BENCHMARKS.md` | `README.md §Benchmark Results` |
+| Code comparison | `docs/developer_guide/COMPARISON.md` | `README.md §How GRANITE Compares` |
+| B5_star scenario | `docs/theory/SCIENCE.md §3` | `docs/developer_guide/DEVELOPER_GUIDE.md §25` |
+| Physical unit system | `docs/theory/SCIENCE.md §7` | `docs/developer_guide/DEVELOPER_GUIDE.md Appendix A` |
+| Key references | `docs/theory/SCIENCE.md §8` | `docs/developer_guide/DEVELOPER_GUIDE.md Appendix B` |
+| HPC deployment | `docs/user_guide/DEPLOYMENT_AND_PERFORMANCE.md` | `docs/developer_guide/DEVELOPER_GUIDE.md §19` |
+| Performance profiling | `docs/developer_guide/DEVELOPER_GUIDE.md §19.5` | `docs/user_guide/DEPLOYMENT_AND_PERFORMANCE.md` |
+| Contributing workflow | `.github/CONTRIBUTING.md` | `docs/developer_guide/DEVELOPER_GUIDE.md §17` |
+| Testing | `docs/developer_guide/DEVELOPER_GUIDE.md §16` | `tests/` |
+| Pre-PR checklist | `docs/developer_guide/DEVELOPER_GUIDE.md §16.4` | `.github/CONTRIBUTING.md` |
+| Adding features | `docs/developer_guide/DEVELOPER_GUIDE.md §17` | `.github/CONTRIBUTING.md` |
 | Citing GRANITE | `README.md §Citing GRANITE` | `CITATION.cff` |
-| Roadmap | `README.md §Roadmap` | `docs/DEVELOPER_GUIDE.md §24` |
-| Known limitations | `README.md §Known Limitations` | `docs/DEVELOPER_GUIDE.md §20` |
+| Roadmap | `README.md §Roadmap` | `docs/developer_guide/DEVELOPER_GUIDE.md §24` |
+| Known limitations | `README.md §Known Limitations` | `docs/developer_guide/DEVELOPER_GUIDE.md §20` |
 | Versioning policy | `README.md §Versioning Policy` | `CHANGELOG.md` |
 | Post-processing | `python/granite_analysis/` | `viz/README.md` |
-| Live telemetry | `scripts/sim_tracker.py` | `docs/diagnostic_handbook.md` |
+| Live telemetry | `granite_analysis.cli.sim_tracker` | `docs/user_guide/diagnostic_handbook.md` |
 | Container deployment | `containers/Dockerfile` | `containers/granite.def` |
 
 ---
 
-*GRANITE Documentation Index — v0.6.5 — April 10, 2026*  
+*GRANITE Documentation Index — v0.6.7.2 — April 30, 2026*  
 *Maintained by LiranOG. Update this page whenever a new document is added or an existing document has its scope changed.*
