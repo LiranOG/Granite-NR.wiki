@@ -10,8 +10,8 @@
 | Version | Target | Status | Key Deliverables |
 |---|---|---|---|
 | **v0.6.5** | Q1 2026 | ✅ **Released** | BBH stable t=500M; 4-level AMR; 92 tests; Python dashboard; B2_eq benchmark |
-| **v0.6.7** | Q2 2026 | ✅ **Released** | `granite_analysis` package overhaul; 107 tests (20 suites); identity purge; VORTEX Gold Master |
-| **v0.6.7.2** | Q2 2026 | ✅ **Released** | CLI hardening; 25 broken links fixed; `docs` subcommand; requirements.txt; Quick Start rewrite |
+| **v0.6.7** | Q2 2026 | ✅ **Released** | 107 tests (20 suites); VORTEX Gold Master; identity purge; CI stabilization |
+| **v0.6.7.2** | Q2 2026 | ✅ **Released** | `granite_analysis` package overhaul; CLI hardening; 25 broken links fixed; `docs` subcommand; Quick Start rewrite |
 | **v0.7.0** | Q2 2026 | 🔄 In Progress | GPU CUDA kernels; checkpoint-restart; full dynamic AMR regrid; M1 wired into RK3 |
 | **v0.8.0** | Q3 2026 | 📋 Planned | Tabulated nuclear EOS + reaction network; SXS BBH waveform validation |
 | **v0.9.0** | Q4 2026 | 📋 Planned | Full SXS catalog validation (~60 BBH configs); multi-group M1 radiation; Python steering API |

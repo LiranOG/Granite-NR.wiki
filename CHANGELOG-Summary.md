@@ -7,12 +7,14 @@
 
 ---
 
-## v0.6.7.2 — CLI Hardening & Documentation Integrity (April 30, 2026)
+## v0.6.7.2 — Package Overhaul, CLI Hardening & Documentation Integrity (April 30, 2026)
 
-**Focus:** Post-release hardening of the `granite_analysis` CLI layer and repository-wide link integrity.
+**Focus:** Complete architectural overhaul of the Python analysis layer and post-release hardening.
 
+- ✅ **`granite_analysis` package overhaul:** Monolithic `scripts/sim_tracker.py` and `scripts/dev_benchmark.py` decomposed into a 4-layer typed Python package: `core/models.py` (13 frozen dataclasses), `core/parsers.py` (12 compiled regex patterns), `core/runners.py` (shared telemetry loop), `cli/` (thin argparse entry points). PEP 517 installable via `pip install -e .[dev]`.
+- ✅ Old scripts permanently removed: `scripts/sim_tracker.py`, `scripts/dev_benchmark.py`, `scripts/dev_stability_test.py`
 - ✅ C++ engine version banner corrected from `"0.6.5"` to `"0.6.7"` in `src/main.cpp`
-- ✅ CLI exit hardening: raw `FileNotFoundError` tracebacks replaced with clean `sys.exit()` messages in `sim_tracker`, `dev_benchmark`, and `runners.py`
+- ✅ CLI exit hardening: raw `FileNotFoundError` tracebacks replaced with clean `sys.exit()` messages
 - ✅ `run_granite.py docs` subcommand: Sphinx HTML build with `--open` flag
 - ✅ `python/requirements.txt`: flat dependency manifest for CI/Docker environments
 - ✅ 25 broken relative links fixed across `README.md` and all `docs/` files
@@ -21,15 +23,15 @@
 
 ## v0.6.7 — The Repository Seal (April 27, 2026)
 
-**Focus:** Architectural overhaul of Python tooling, CI stabilization, identity audit, 107-test milestone.
+**Focus:** CI stabilization, identity audit, VORTEX Gold Master, 107-test milestone.
 
-- ✅ **`granite_analysis` package overhaul:** Monolithic `scripts/sim_tracker.py` and `scripts/dev_benchmark.py` decomposed into a 4-layer typed Python package: `core/models.py` (13 frozen dataclasses), `core/parsers.py` (12 compiled regex patterns), `core/runners.py` (shared telemetry loop), `cli/` (thin argparse entry points). PEP 517 installable via `pip install -e .[dev]`.
-- ✅ Old scripts permanently removed: `scripts/sim_tracker.py`, `scripts/dev_benchmark.py`, `scripts/dev_stability_test.py`
 - ✅ C++ smoke tests: 4 new suites (92 → 107 tests) — AMR, horizon finder, M1 radiation, HDF5 roundtrip
+- ✅ VORTEX Gold Master: GW audio sonification, Zen mode, cinematic autopilot, volume controls
 - ✅ Identity purge: "GRANITE Collaboration" → "Liran M. Schwartz" across 37 files
 - ✅ Documentation voice: "We/Our" → "I/The" across 24 passages
 - ✅ Git history recovery after accidental `--force` push (214 commits restored)
 - ✅ `.gitattributes` Linguist override for C++ language dominance
+- ✅ `include/README.md`: C++ header architecture map
 
 ## v0.6.5 — The Stability Update (April 7, 2026)
 
