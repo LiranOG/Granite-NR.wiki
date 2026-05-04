@@ -2,6 +2,9 @@
 
 **GRANITE** (General‑Relativistic Adaptive N‑body Integrated Tool for Extreme Astrophysics) is a high‑performance, open‑source numerical relativity engine designed to simulate the most violent events in the universe: the simultaneous inspiral, tidal disruption, and merger of **multiple supermassive black holes** in the presence of massive stars, magnetic fields, radiation, and neutrino microphysics.
 
+> [!WARNING]
+> **Documentation synchronization notice — v0.6.7.x:** GRANITE-NR recently underwent a repository restructuring and documentation refresh. The Wiki is currently being synchronized with the latest `README.md`, `docs/`, CLI workflows, and benchmark parameter schema. During this transition, some links, examples, or parameter names may temporarily lag behind the current codebase. For runnable commands, prefer the root `README.md`, `docs/getting_started/Installation.md`, and the YAML files under `benchmarks/`. I am actively reviewing and correcting the inconsistencies as part of the current stabilization pass.
+
 ## What makes GRANITE different?
 
 Unlike traditional numerical relativity codes that focus on binary black hole or binary neutron star mergers, GRANITE is built from the ground up for **N‑body supermassive black hole coalescence** (N ≥ 3) with full physics:
