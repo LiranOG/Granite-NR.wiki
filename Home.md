@@ -61,7 +61,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/LiranOG/Granite.git && cd Granite
+git clone https://github.com/LiranOG/Granite-NR.git && cd Granite-NR
 
 # Install dependencies (Ubuntu/WSL2)
 sudo apt update && sudo apt install -y build-essential cmake libhdf5-dev libopenmpi-dev libyaml-cpp-dev
