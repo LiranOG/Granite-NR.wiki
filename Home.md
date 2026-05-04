@@ -99,4 +99,4 @@ For institutional partnership, HPC allocations, or academic collaboration: open 
 ---
 
 *"Simulate the unimaginable."*  
-*GRANITE v0.6.7.2 — April 30, 2026 — LiranOG*
+*GRANITE v0.6.7.2 — MAY 4, 2026 — LiranOG*
