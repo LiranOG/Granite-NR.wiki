@@ -2,9 +2,6 @@
 
 **GRANITE** (General‑Relativistic Adaptive N‑body Integrated Tool for Extreme Astrophysics) is a high‑performance, open‑source numerical relativity engine designed to simulate the most violent events in the universe: the simultaneous inspiral, tidal disruption, and merger of **multiple supermassive black holes** in the presence of massive stars, magnetic fields, radiation, and neutrino microphysics.
 
-> [!NOTE]
-> **Stable baseline for first-time users:** The current `main` branch is under active v0.6.7.x restructuring, including CLI cleanup, Python tooling migration, documentation synchronization, and benchmark-schema updates. If you are not comfortable debugging terminal errors, Python environment issues, or command-integration problems, use the `v0.6.5` tag as the recommended stable baseline. Download the ZIP archive from the `v0.6.5` tag, extract it inside WSL/Linux, and follow the commands documented in that tagged version. For live simulation monitoring, use the legacy `sim_tracker.py` workflow included with `v0.6.5`, which was the most stable telemetry path for that release.
-
 > [!WARNING]
 > **Documentation synchronization notice — v0.6.7.x:** GRANITE-NR recently underwent a repository restructuring and documentation refresh. The Wiki is currently being synchronized with the latest `README.md`, `docs/`, CLI workflows, and benchmark parameter schema. During this transition, some links, examples, or parameter names may temporarily lag behind the current codebase. For runnable commands, prefer the root `README.md`, `docs/getting_started/Installation.md`, and the YAML files under `benchmarks/`. I am actively reviewing and correcting the inconsistencies as part of the current stabilization pass.
 
@@ -57,6 +54,9 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 ---
 
 # Getting started
+
+> [!NOTE]
+> **Recommended stable baseline:** If you are not experienced with resolving WSL, Python, CMake, or CLI integration errors, do not start from the active `main` branch. Use the `v0.6.5` tag instead. It is the stable baseline release intended for clean benchmark runs with the legacy `sim_tracker.py` telemetry workflow. Download the `v0.6.5` ZIP from the repository Tags page, extract it under WSL/Linux, and run the commands documented inside that version.
 
 1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite/blob/main/docs/getting_started/Installation.md) (Linux / WSL2 only).  
 2. Install the Python analysis package: `pip install -e .[dev]`  
