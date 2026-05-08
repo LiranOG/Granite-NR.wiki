@@ -1,6 +1,6 @@
 # 📊 Benchmarks & Validation
 
-**GRANITE v0.6.7.2** | [← Architecture Overview](https://github.com/LiranOG/Granite/wiki/Architecture-Overview) | [CHANGELOG Summary →](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary)
+**GRANITE v0.6.7.2** | [← Architecture Overview](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Architecture-Overview) | [CHANGELOG Summary →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/CHANGELOG-Summary)
 
 >Full data from `docs/BENCHMARKS.md` 
 
@@ -73,7 +73,7 @@ Equal-mass BBH. Two-Punctures. Sommerfeld BCs. p_t = ±0.0840 (d=10M). ko_sigma=
 ## 3. Reproducing These Results
 
 ```bash
-git clone https://github.com/LiranOG/Granite-NR.git && cd Granite-NR
+git clone https://github.com/LiranOG/Granite-NR-NR-NR.git && cd Granite-NR
 python3 scripts/run_granite.py build --release
 python3 scripts/health_check.py
 

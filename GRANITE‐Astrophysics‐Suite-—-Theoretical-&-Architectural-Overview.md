@@ -49,7 +49,7 @@ The total multi-channel energy budget exceeds $10^{65}$ erg — **eleven orders 
 
 The B5_STAR scenario is not hypothetical exotica. Galaxy mergers in the densest nuclei produce precisely the kind of multi-SMBH configurations it describes. The scenario is **astrophysically inevitable** — it simply had never been computed because no analytical framework existed to formulate it and no numerical engine existed to simulate it.
 
-Both were built. The theoretical framework is the [GRANITE Astrophysics Suite](https://github.com/LiranOG/GRANITE-Astrophysics-Suite). The numerical engine is this repository — [GRANITE](https://github.com/LiranOG/Granite).
+Both were built. The theoretical framework is the [GRANITE Astrophysics Suite](https://github.com/LiranOG/GRANITE-Astrophysics-Suite). The numerical engine is this repository — [GRANITE](https://github.com/LiranOG/Granite-NR-NR-NR).
 
 ---
 
@@ -101,7 +101,7 @@ The crown jewel — **VORTEX ETERNITY** — implements 4th-order Hermite predict
 
 **What it proves:** That the GRANITE engine's architecture — CCZ4 spacetime evolution, Valencia GRMHD, M1 radiation transport, block-structured AMR — was not an engineering judgment call but a **requirements specification** derived line-by-line from the documented failure modes of the analytical stack.
 
-**The C++ engine resides at:** [github.com/LiranOG/Granite](https://github.com/LiranOG/Granite) — v0.6.7, 107 tests across 20 suites, 100% pass rate.
+**The C++ engine resides at:** [github.com/LiranOG/Granite-NR-NR-NR](https://github.com/LiranOG/Granite-NR-NR-NR) — v0.6.7, 107 tests across 20 suites, 100% pass rate.
 
 **The Genesis Archive resides at:** [THE GENESIS OF GRANITE](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/blob/main/03_GRANITE_Engine/THE_GENESIS_OF_GRANITE.md) — the founding document of this project.
 
@@ -275,8 +275,8 @@ A monotonically decaying Hamiltonian constraint through 500 M of binary black ho
 | **Analytical Frameworks** | [Suite — `01_Theoretical_Limit/`](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/tree/main/01_Theoretical_Limit) | Solved physics: NRCF, PRISM, SYNAPSE, AUE, NEXUS |
 | **Kinematic Engines** | [Suite — `02_Kinematic_Engines/`](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/tree/main/02_Kinematic_Engines) | 26 interactive HTML/JS proof-of-concept engines |
 | **Genesis Archive** | [Suite — `03_GRANITE_Engine/`](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/tree/main/03_GRANITE_Engine) | Why this C++ engine had to exist |
-| **C++ Engine** | [github.com/LiranOG/Granite](https://github.com/LiranOG/Granite) | This repository — CCZ4 + GRMHD + M1 + AMR |
-| **Architecture Guide** | [`docs/GENESIS_AND_ARCHITECTURE.md`](https://github.com/LiranOG/Granite/blob/main/docs/design/GENESIS_AND_ARCHITECTURE.md) | Developer on-ramp and navigation guide |
+| **C++ Engine** | [github.com/LiranOG/Granite-NR-NR-NR](https://github.com/LiranOG/Granite-NR-NR-NR) | This repository — CCZ4 + GRMHD + M1 + AMR |
+| **Architecture Guide** | [`docs/GENESIS_AND_ARCHITECTURE.md`](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/design/GENESIS_AND_ARCHITECTURE.md) | Developer on-ramp and navigation guide |
 
 ---
 

@@ -1,6 +1,6 @@
 # 🗺️ Roadmap
 
-**GRANITE v0.6.7.2** | [← Physics Formulations](https://github.com/LiranOG/Granite/wiki/Physics-Formulations) | [Scientific Context →](https://github.com/LiranOG/Granite/wiki/Scientific-Context)
+**GRANITE v0.6.7.2** | [← Physics Formulations](https://github.com/LiranOG/Granite-NR-NR/wiki/Physics-Formulations) | [Scientific Context →](https://github.com/LiranOG/Granite-NR-NR/wiki/Scientific-Context)
 
 
 ---
@@ -9,7 +9,7 @@
 
 | Version | Target | Status | Key Deliverables |
 |---|---|---|---|
-| **v0.6.5** | Q1 2026 | ✅ **Released** | BBH stable t=500M; 4-level AMR; 92 tests; Python dashboard; B2_eq benchmark |
+| **v0.6.5** | Q2 2026 | ✅ **Released** | BBH stable t=500M; 4-level AMR; 92 tests; Python dashboard; B2_eq benchmark |
 | **v0.6.7** | Q2 2026 | ✅ **Released** | 107 tests (20 suites); VORTEX Gold Master; identity purge; CI stabilization |
 | **v0.6.7.2** | Q2 2026 | ✅ **Released** | `granite_analysis` package overhaul; CLI hardening; 25 broken links fixed; `docs` subcommand; Quick Start rewrite |
 | **v0.7.0** | Q2 2026 | 🔄 In Progress | GPU CUDA kernels; checkpoint-restart; full dynamic AMR regrid; M1 wired into RK3 |
@@ -61,7 +61,7 @@ v1.0:   Flagship production (~12 levels, ~2 TB RAM, ~5×10⁶ CPU-hours)
 
 ## Known Limitations (v0.6.7.2)
 
-Full table: see [Simulation Health & Debugging: Known Diagnostic Limitations](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging#9-known-diagnostic-limitations)
+Full table: see [Simulation Health & Debugging: Known Diagnostic Limitations](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging#9-known-diagnostic-limitations)
 
 | Limitation | v Version Fix |
 |---|---|

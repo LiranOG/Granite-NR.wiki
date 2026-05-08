@@ -1,8 +1,8 @@
 # 👨‍💻 Developer Guide
 
-**GRANITE v0.6.7.2** | [← CHANGELOG Summary](https://github.com/LiranOG/Granite/wiki/CHANGELOG-Summary) | [Documentation Index & Master Reference →](https://github.com/LiranOG/Granite/wiki/Documentation-Index-&-Master-Reference)
+**GRANITE v0.6.7.2** | [← CHANGELOG Summary](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/CHANGELOG-Summary) | [Documentation Index & Master Reference →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Documentation-Index-&-Master-Reference)
 
-> Condensed developer reference. For the full 52 KB guide see [`docs/developer_guide/DEVELOPER_GUIDE.md`](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
+> Condensed developer reference. For the full 52 KB guide see [`docs/developer_guide/DEVELOPER_GUIDE.md`](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
 
 ---
 

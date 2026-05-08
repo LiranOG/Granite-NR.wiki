@@ -1,6 +1,6 @@
 # 📚 GRANITE — Documentation Index & Master Reference
 
-**GRANITE v0.6.7.2** | [← Developer Guide](https://github.com/LiranOG/Granite/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite/wiki/FAQ)
+**GRANITE v0.6.7.2** | [← Developer Guide](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/FAQ)
 
 
 > **Version:** v0.6.7.2 | **Last updated:** April 30, 2026  
@@ -39,11 +39,11 @@ This page is structured as a **per-file encyclopedia**. For every document in th
 - **Known gaps** — content that is absent, outdated, or requires update
 - **Cross-references** — other documents that cover related material
 
-If you are a **new contributor**, start with [§3.1 README.md](https://github.com/LiranOG/Granite/blob/main/README.md) → [§4.8 Installation.md](https://github.com/LiranOG/Granite/blob/main/docs/getting_started/Installation.md) → [§4.1 DEVELOPER_GUIDE.md](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
+If you are a **new contributor**, start with [§3.1 README.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/README.md) → [§4.8 Installation.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/getting_started/Installation.md) → [§4.1 DEVELOPER_GUIDE.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
 
-If you are a **physicist evaluating GRANITE**, start with [§4.3 SCIENCE.md](https://github.com/LiranOG/Granite/blob/main/docs/theory/SCIENCE.md) → [§4.2 BENCHMARKS.md](https://github.com/LiranOG/Granite/blob/main/docs/user_guide/BENCHMARKS.md) → [§4.4 COMPARISON.md](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/COMPARISON.md).
+If you are a **physicist evaluating GRANITE**, start with [§4.3 SCIENCE.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/theory/SCIENCE.md) → [§4.2 BENCHMARKS.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/user_guide/BENCHMARKS.md) → [§4.4 COMPARISON.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/developer_guide/COMPARISON.md).
 
-If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook.md](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging) and [§4.1 DEVELOPER_GUIDE.md §21](https://github.com/LiranOG/Granite/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
+If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook.md](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Simulation-Health-&-Debugging) and [§4.1 DEVELOPER_GUIDE.md §21](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).
 
 ---
 

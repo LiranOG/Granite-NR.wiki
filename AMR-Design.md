@@ -1,7 +1,7 @@
 # 🗂️ AMR Design
 
 **GRANITE v0.6.7.2** | [← Home](Home) | [Architecture Overview
- →](https://github.com/LiranOG/Granite/wiki/Architecture-Overview)
+ →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Architecture-Overview)
 
 > Technical reference for the Berger-Oliger Adaptive Mesh Refinement implementation.
 
@@ -110,4 +110,4 @@ This prevents duplicate cells and eliminates the MPI deadlock that occurred befo
 
 ---
 
-*See also: [Architecture Overview](Architecture-Overview) | [Parameter Reference](Parameter-Reference) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging)*
+*See also: [Architecture Overview](Architecture-Overview) | [Parameter Reference](Parameter-Reference) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Simulation-Health-&-Debugging)*

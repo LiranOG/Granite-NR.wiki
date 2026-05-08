@@ -1,6 +1,6 @@
 # 🌌 Scientific Context
 
-**GRANITE v0.6.7.2** | [← Roadmap](https://github.com/LiranOG/Granite/wiki/Roadmap) | [Simulation Health & Debugging →](https://github.com/LiranOG/Granite/wiki/Simulation-Health-&-Debugging)
+**GRANITE v0.6.7.2** | [← Roadmap](https://github.com/LiranOG/Granite-NR-NR/wiki/Roadmap) | [Simulation Health & Debugging →](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging)
 
 > The scientific motivation, the astrophysical problem, and GRANITE's place in the NR landscape.
 
@@ -114,4 +114,4 @@ GRANITE uses geometrized units: **G = c = 1**, M_total = 1.
 
 ---
 
-*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite/wiki/Benchmarks-&-Validation) | [Roadmap](Roadmap)*
+*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation) | [Roadmap](Roadmap)*
