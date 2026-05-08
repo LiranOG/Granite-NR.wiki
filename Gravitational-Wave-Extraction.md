@@ -1,6 +1,6 @@
 # 📡 Gravitational Wave Extraction
 
-**GRANITE v0.6.7.2** | [← FAQ](https://github.com/LiranOG/Granite-NR-NR/wiki/FAQ) | [HPC Deployment →](https://github.com/LiranOG/Granite-NR-NR/wiki/HPC-Deployment)
+**GRANITE v0.6.7.2** | [← FAQ](https://github.com/LiranOG/Granite-NR/wiki/FAQ) | [HPC Deployment →](https://github.com/LiranOG/Granite-NR/wiki/HPC-Deployment)
 
 ---
 
@@ -82,6 +82,6 @@ GW extraction infrastructure is implemented in `src/diagnostics/psi4_extraction.
 
 ---
 
-*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation)*
+*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation)*
 
 ---

@@ -1,9 +1,9 @@
 # 📋 CHANGELOG Summary
 
-**GRANITE v0.6.7.2** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Developer-Guide) 
+**GRANITE v0.6.7.2** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) 
 
 
-> High-level version history. For granular bug fix details see the [full CHANGELOG](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/CHANGELOG.md) and [Known Fixed Bugs](Known-Fixed-Bugs).
+> High-level version history. For granular bug fix details see the [full CHANGELOG](https://github.com/LiranOG/Granite-NR/blob/main/CHANGELOG.md) and [Known Fixed Bugs](Known-Fixed-Bugs).
 
 ---
 
@@ -110,6 +110,6 @@
 
 ---
 
-*This summary covers all phases through v0.6.7.2. For complete technical details including all bug IDs, exact line references, and physics derivations: [Full CHANGELOG on GitHub](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/CHANGELOG.md)*
+*This summary covers all phases through v0.6.7.2. For complete technical details including all bug IDs, exact line references, and physics derivations: [Full CHANGELOG on GitHub](https://github.com/LiranOG/Granite-NR/blob/main/CHANGELOG.md)*
 
 ---

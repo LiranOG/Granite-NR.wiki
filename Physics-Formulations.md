@@ -1,6 +1,6 @@
 # ⚛️ Physics Formulations
 
-**GRANITE v0.6.7.2** | [← Parameter Reference](Parameter-Reference)  | [Roadmap →](https://github.com/LiranOG/Granite-NR-NR/wiki/Roadmap)
+**GRANITE v0.6.7.2** | [← Parameter Reference](Parameter-Reference)  | [Roadmap →](https://github.com/LiranOG/Granite-NR/wiki/Roadmap)
 
 > Complete governing equations with references. For implementation details see `docs/DEVELOPER_GUIDE.md §5`.
 
@@ -178,6 +178,6 @@ U^(n+1) = (1/3) U^n + (2/3) [U^(2) + Δt L(U^(2))]
 
 ---
 
-*See also: [Architecture Overview](Architecture-Overview) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation) | [Scientific Context](Scientific-Context)*
+*See also: [Architecture Overview](Architecture-Overview) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Scientific Context](Scientific-Context)*
 
 ---

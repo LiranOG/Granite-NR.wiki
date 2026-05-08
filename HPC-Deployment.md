@@ -1,6 +1,6 @@
 # 🖥️ HPC Deployment
 
-**GRANITE v0.6.7.2** | [← Gravitational Wave Extraction](https://github.com/LiranOG/Granite-NR-NR/wiki/Gravitational-Wave-Extraction) | [Initial Data →](https://github.com/LiranOG/Granite-NR-NR/wiki/Initial-Data)
+**GRANITE v0.6.7.2** | [← Gravitational Wave Extraction](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction) | [Initial Data →](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data)
 
 
 ---
@@ -148,6 +148,6 @@ singularity run --bind /scratch/$USER:/output granite.sif \
 
 ---
 
-*See also: [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation) | [Developer Guide](Developer-Guide)*
+*See also: [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Developer Guide](Developer-Guide)*
 
 ---

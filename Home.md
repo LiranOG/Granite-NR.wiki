@@ -39,25 +39,25 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 
 | If you want to... | Go to |
 |---|---|
-| Install GRANITE | [Installation Guide](https://github.com/LiranOG/Granite-NR-NR/blob/main/docs/getting_started/Installation.md) |
-| Understand the engine architecture | [Architecture Overview](https://github.com/LiranOG/Granite-NR-NR/wiki/Architecture-Overview) |
-| Configure a simulation | [Parameter Reference](https://github.com/LiranOG/Granite-NR-NR/wiki/Parameter-Reference) |
-| Debug a failing simulation | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging) |
-| Understand the physics equations | [Physics Formulations](https://github.com/LiranOG/Granite-NR-NR/wiki/Physics-Formulations) |
-| See benchmark results | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation) |
-| Deploy on HPC | [HPC Deployment](https://github.com/LiranOG/Granite-NR-NR/wiki/HPC-Deployment) |
-| Contribute code | [Developer Guide](https://github.com/LiranOG/Granite-NR-NR/wiki/Developer-Guide) |
-| See what bugs have been fixed | [Known Fixed Bugs](https://github.com/LiranOG/Granite-NR-NR/wiki/Known-Fixed-Bugs) |
-| Understand initial data options | [Initial Data](https://github.com/LiranOG/Granite-NR-NR/wiki/Initial-Data) |
-| Learn about AMR design | [AMR Design](https://github.com/LiranOG/Granite-NR-NR/wiki/AMR-Design) |
-| Understand GW extraction | [GW Extraction](https://github.com/LiranOG/Granite-NR-NR/wiki/Gravitational-Wave-Extraction) |
-| See what's coming next | [Roadmap](https://github.com/LiranOG/Granite-NR-NR/wiki/Roadmap) |
-| Get answers to common questions | [FAQ](https://github.com/LiranOG/Granite-NR-NR/wiki/FAQ) |
-| See the scientific context | [Scientific Context](https://github.com/LiranOG/Granite-NR-NR/wiki/Scientific-Context) |
-| Navigate all documents | [Documentation Index](https://github.com/LiranOG/Granite-NR-NR/wiki/Documentation-Index-&-Master-Reference) |
-| Version history | [CHANGELOG Summary](https://github.com/LiranOG/Granite-NR-NR/wiki/CHANGELOG-Summary) |
-| Explore the interactive WebGL N-body simulator | [VORTEX Engine](https://github.com/LiranOG/Granite-NR-NR/wiki/VORTEX-Simulator) |
-| Learn about the Architecture History of GRANITE & VORTEX | [Theoretical & Architectural Overview](https://github.com/LiranOG/Granite-NR-NR/wiki/GRANITE%E2%80%90Astrophysics%E2%80%90Suite-%E2%80%94-Theoretical-&-Architectural-Overview#-granite-astrophysics-suite--the-definitive-theoretical--architectural-overview) |
+| Install GRANITE | [Installation Guide](https://github.com/LiranOG/Granite-NR/blob/main/docs/getting_started/Installation.md) |
+| Understand the engine architecture | [Architecture Overview](https://github.com/LiranOG/Granite-NR/wiki/Architecture-Overview) |
+| Configure a simulation | [Parameter Reference](https://github.com/LiranOG/Granite-NR/wiki/Parameter-Reference) |
+| Debug a failing simulation | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging) |
+| Understand the physics equations | [Physics Formulations](https://github.com/LiranOG/Granite-NR/wiki/Physics-Formulations) |
+| See benchmark results | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) |
+| Deploy on HPC | [HPC Deployment](https://github.com/LiranOG/Granite-NR/wiki/HPC-Deployment) |
+| Contribute code | [Developer Guide](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) |
+| See what bugs have been fixed | [Known Fixed Bugs](https://github.com/LiranOG/Granite-NR/wiki/Known-Fixed-Bugs) |
+| Understand initial data options | [Initial Data](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data) |
+| Learn about AMR design | [AMR Design](https://github.com/LiranOG/Granite-NR/wiki/AMR-Design) |
+| Understand GW extraction | [GW Extraction](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction) |
+| See what's coming next | [Roadmap](https://github.com/LiranOG/Granite-NR/wiki/Roadmap) |
+| Get answers to common questions | [FAQ](https://github.com/LiranOG/Granite-NR/wiki/FAQ) |
+| See the scientific context | [Scientific Context](https://github.com/LiranOG/Granite-NR/wiki/Scientific-Context) |
+| Navigate all documents | [Documentation Index](https://github.com/LiranOG/Granite-NR/wiki/Documentation-Index-&-Master-Reference) |
+| Version history | [CHANGELOG Summary](https://github.com/LiranOG/Granite-NR/wiki/CHANGELOG-Summary) |
+| Explore the interactive WebGL N-body simulator | [VORTEX Engine](https://github.com/LiranOG/Granite-NR/wiki/VORTEX-Simulator) |
+| Learn about the Architecture History of GRANITE & VORTEX | [Theoretical & Architectural Overview](https://github.com/LiranOG/Granite-NR/wiki/GRANITE%E2%80%90Astrophysics%E2%80%90Suite-%E2%80%94-Theoretical-&-Architectural-Overview#-granite-astrophysics-suite--the-definitive-theoretical--architectural-overview) |
 
 ---
 
@@ -66,7 +66,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 > [!NOTE]
 > **Recommended stable baseline:** If you are not experienced with resolving WSL, Python, CMake, or CLI integration errors, do not start from the active `main` branch. Use the `v0.6.5` tag instead. It is the stable baseline release intended for clean benchmark runs with the legacy `sim_tracker.py` telemetry workflow. Download the `v0.6.5` ZIP from the repository Tags page, extract it under WSL/Linux, and run the commands documented inside that version.
 
-1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite-NR-NR/blob/main/docs/getting_started/Installation.md) (Linux / WSL2 only).  
+1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite-NR/blob/main/docs/getting_started/Installation.md) (Linux / WSL2 only).  
 2. Install the Python analysis package: `pip install -e .[dev]`  
 3. Run the health check: `python3 scripts/health_check.py`  
 4. Launch the single‑puncture benchmark: `python3 scripts/run_granite.py run --benchmark single_puncture`  
@@ -75,7 +75,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/LiranOG/Granite-NR-NR.git && cd Granite-NR
+git clone https://github.com/LiranOG/Granite-NR.git && cd Granite-NR
 
 # Install dependencies (Ubuntu/WSL2)
 sudo apt update && sudo apt install -y build-essential cmake libhdf5-dev libopenmpi-dev libyaml-cpp-dev
@@ -102,7 +102,7 @@ python3 scripts/run_granite.py run --benchmark single_puncture
 
 ## 🤝 Contributing & Partnership
 
-GRANITE welcomes contributions from the scientific and open-source communities. See [Developer Guide](https://github.com/LiranOG/Granite-NR-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md) and [`.github/CONTRIBUTING.md`](https://github.com/LiranOG/Granite-NR-NR/blob/main/.github/CONTRIBUTING.md).
+GRANITE welcomes contributions from the scientific and open-source communities. See [Developer Guide](https://github.com/LiranOG/Granite-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md) and [`.github/CONTRIBUTING.md`](https://github.com/LiranOG/Granite-NR/blob/main/.github/CONTRIBUTING.md).
 
 For institutional partnership, HPC allocations, or academic collaboration: open a GitHub Issue tagged `[partnership]`.
 

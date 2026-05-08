@@ -3,7 +3,7 @@
 
 > **⚠️ Schema sync notice — v0.6.7.x:** The runtime parser in `src/main.cpp` currently accepts these top-level YAML sections: `grid`, `time`, `ccz4`, `io`, `initial_data`, `black_holes`, `amr`. The older conceptual schema keys (`simulation`, `domain`, `dissipation`, `time_integration`, `boundary`, `diagnostics`) are not parsed at runtime. Until the compatibility layer lands, use the YAML files under `benchmarks/` as the canonical runnable examples. See [docs/SOURCE_OF_TRUTH.md](https://github.com/LiranOG/Granite-NR/blob/main/docs/SOURCE_OF_TRUTH.md).
 
-**GRANITE v0.6.7.2** | [← Known Fixed Bugs](https://github.com/LiranOG/Granite-NR-NR/wiki/Known-Fixed-Bugs) | [Physics Formulations →](Physics-Formulations)
+**GRANITE v0.6.7.2** | [← Known Fixed Bugs](https://github.com/LiranOG/Granite-NR/wiki/Known-Fixed-Bugs) | [Physics Formulations →](Physics-Formulations)
 
 > Complete reference for every parameter in `params.yaml`. Each parameter includes type, default value, physical units, valid range, and warnings where applicable.  
 > **This is the single most important page for avoiding simulation failures.**
@@ -698,4 +698,4 @@ The following combinations are **confirmed to produce incorrect results** and mu
 
 ---
 
-*See also: [Architecture Overview](Architecture-Overview) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging) | [Known Fixed Bugs](Known-Fixed-Bugs)*
+*See also: [Architecture Overview](Architecture-Overview) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging) | [Known Fixed Bugs](Known-Fixed-Bugs)*

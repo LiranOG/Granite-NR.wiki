@@ -1,6 +1,6 @@
 # 🐛 Known Fixed Bugs
 
-**GRANITE v0.6.7.2** | [← Initial Data](https://github.com/LiranOG/Granite-NR-NR/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite-NR-NR/wiki/Parameter-Reference)
+**GRANITE v0.6.7.2** | [← Initial Data](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite-NR/wiki/Parameter-Reference)
 
 
 > Authoritative record of all confirmed fixed bugs. **Never re-introduce any item on this list.**  
@@ -270,6 +270,6 @@ The `alpha_center` diagnostic reads the lapse from AMR level 0 (the coarsest gri
 
 ---
 
-*See also: [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging) | [CHANGELOG](https://github.com/LiranOG/Granite-NR-NR/blob/main/CHANGELOG.md) | [Parameter Reference](Parameter-Reference)*
+*See also: [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging) | [CHANGELOG](https://github.com/LiranOG/Granite-NR/blob/main/CHANGELOG.md) | [Parameter Reference](Parameter-Reference)*
 
 ---

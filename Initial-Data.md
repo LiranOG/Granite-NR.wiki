@@ -1,6 +1,6 @@
 # 🔢 Initial Data
 
-**GRANITE v0.6.7.2** | [← HPC Deployment](https://github.com/LiranOG/Granite-NR-NR/wiki/HPC-Deployment) | [Known Fixed Bugs →](https://github.com/LiranOG/Granite-NR-NR/wiki/Known-Fixed-Bugs)
+**GRANITE v0.6.7.2** | [← HPC Deployment](https://github.com/LiranOG/Granite-NR/wiki/HPC-Deployment) | [Known Fixed Bugs →](https://github.com/LiranOG/Granite-NR/wiki/Known-Fixed-Bugs)
 
 
 > Reference for all initial data types: physics background, YAML configuration, and known limitations.
@@ -131,6 +131,6 @@ This was fixed as bug "TOV" — never revert this conversion.
 
 ---
 
-*See also: [Parameter Reference](Parameter-Reference) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation)*
+*See also: [Parameter Reference](Parameter-Reference) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation)*
 
 ---

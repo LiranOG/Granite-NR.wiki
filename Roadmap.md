@@ -1,6 +1,6 @@
 # 🗺️ Roadmap
 
-**GRANITE v0.6.7.2** | [← Physics Formulations](https://github.com/LiranOG/Granite-NR-NR/wiki/Physics-Formulations) | [Scientific Context →](https://github.com/LiranOG/Granite-NR-NR/wiki/Scientific-Context)
+**GRANITE v0.6.7.2** | [← Physics Formulations](https://github.com/LiranOG/Granite-NR/wiki/Physics-Formulations) | [Scientific Context →](https://github.com/LiranOG/Granite-NR/wiki/Scientific-Context)
 
 
 ---
@@ -61,7 +61,7 @@ v1.0:   Flagship production (~12 levels, ~2 TB RAM, ~5×10⁶ CPU-hours)
 
 ## Known Limitations (v0.6.7.2)
 
-Full table: see [Simulation Health & Debugging: Known Diagnostic Limitations](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging#9-known-diagnostic-limitations)
+Full table: see [Simulation Health & Debugging: Known Diagnostic Limitations](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging#9-known-diagnostic-limitations)
 
 | Limitation | v Version Fix |
 |---|---|
