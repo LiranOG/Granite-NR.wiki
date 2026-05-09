@@ -130,7 +130,7 @@ tests/
     ├── test_ppm.cpp         # PPM reconstruction (5 tests)
     └── test_tabulated_eos.cpp # Nuclear EOS full suite (20 tests)
 
-Total: 107 tests across 20 suites, 100% pass rate (GoogleTest)
+Total: 107 tests across 20 suites (105 passed, 2 skipped), GoogleTest v1.14
 ```
 
 ---

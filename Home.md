@@ -19,7 +19,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 ## Current status (Latest Stable Release)
 
 - **Release:** v0.6.8
-- **Test suite:** 107 C++ tests across 20 suites, 100% pass rate (GoogleTest) + Python `pytest` suite
+- **Test suite:** 107 C++ tests across 20 suites (105 passed, 2 skipped) via GoogleTest v1.14 + Python `pytest` suite
 - **Validated benchmarks:** `single_puncture` (Schwarzschild stability), `B2_eq` (equal‑mass binary black hole merger), `gauge_wave` (CCZ4 code validation)
 - **Production‑grade components:** CCZ4 core, GRMHD Valencia formulation, HLLD+CT, tabulated EOS, horizon finder, `granite_analysis` CLI package.
 

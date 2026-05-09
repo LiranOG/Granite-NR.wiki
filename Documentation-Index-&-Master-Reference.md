@@ -631,7 +631,7 @@ GitHub Actions workflow that runs on every push and PR to `main`. Ensures the te
 - Install dependencies (GCC, OpenMPI, HDF5, libomp-dev, yaml-cpp)
 - CMake configure with `-DGRANITE_ENABLE_OPENMP=ON`
 - Build Release target
-- Run `ctest --output-on-failure` (must show **107 tests passing** across 20 suites)
+- Run `ctest --output-on-failure` (must show **105 tests passed, 2 skipped** across 20 suites)
 - Run `cppcheck` static analysis
 
 ---
@@ -1020,7 +1020,7 @@ python3 scripts/run_granite_hpc.py build/bin/granite_main benchmarks/B2_eq/param
 ## 13. `tests/` — Test Suite
 
 **Path:** `tests/`  
-**Size:** 107 tests, 100% pass rate | **Audience:** All contributors (must pass before every PR)
+**Size:** 107 tests (105 passed, 2 skipped) | **Audience:** All contributors (must pass before every PR)
 
 #### Test File Inventory
 
@@ -1051,7 +1051,8 @@ python3 -m pytest tests/python -v
 ./build/bin/granite_tests --gtest_filter="GRMHDGRTest.*"
 
 # Expected output
-[ PASSED ] 107 tests.
+[ PASSED ] 105 tests.
+[  SKIPPED ] 2 tests.
 ```
 
 ---
@@ -1107,7 +1108,7 @@ Based on the full audit of all repository documents, the following content is co
 - `benchmarks/validation_tests.yaml`
 - All Python orchestration scripts (`run_granite.py`, `run_granite_hpc.py`, `health_check.py`)
 - All `granite_analysis` package modules (`cli/sim_tracker.py`, `cli/dev_benchmark.py`, `core/`, `utils/`)
-- All 107 C++ unit tests (100% pass rate, 20 suites)
+- All 107 C++ unit tests (105 passed, 2 skipped, 20 suites)
 
 ---
 
