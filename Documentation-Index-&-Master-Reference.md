@@ -1,4 +1,4 @@
-﻿# 📚 GRANITE — Documentation Index & Master Reference
+# 📚 GRANITE — Documentation Index & Master Reference
 
 **GRANITE v0.6.8** | [← Developer Guide](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite-NR/wiki/FAQ)
 
@@ -1007,13 +1007,17 @@ python3 scripts/run_granite_hpc.py build/bin/granite_main benchmarks/B2_eq/param
 
 | Subdirectory | Key Files | Lines | Physics |
 |---|---|---|---|
-| `spacetime/` | `ccz4_rhs.cpp`, `gauge.cpp`, `constraints.cpp` | ~2000 | CCZ4 RHS (OpenMP), 1+log slicing, Gamma-driver, KO dissipation |
-| `grmhd/` | `reconstruct.cpp`, `riemann.cpp`, `conserved_to_prim.cpp`, `ct.cpp`, `hlld.cpp` | ~1500 | MP5/PPM/PLM, HLLE/HLLD, C2P Newton-Raphson, Constrained Transport |
-| `radiation/` | `m1_closure.cpp`, `leakage.cpp` | ~500 | M1 moment equations (grey), neutrino leakage source terms |
-| `amr/` | `grid_hierarchy.cpp`, `prolongation.cpp`, `restriction.cpp`, `subcycling.cpp` | ~800 | Berger-Oliger AMR, trilinear prolongation, volume-weighted restriction |
-| `initial_data/` | `brill_lindquist.cpp`, `bowen_york.cpp`, `two_punctures.cpp`, `tov_solver.cpp` | ~400 | All initial data generators |
-| `diagnostics/` | `psi4_extraction.cpp`, `ah_finder.cpp`, `constraint_monitor.cpp` | ~300 | Ψ₄, AH finder, ‖H‖₂/‖M‖₂ norms |
-| (root) | `main.cpp` | ~1100 | Engine entry point: YAML, AMR init, RK3 loop, floors, BCs, diagnostics |
+| (root) | `main.cpp` | ~68 | Thin entry point: MPI/PETSc init → parseArgs → setup → run → teardown |
+| `core/` | `cli_parser.cpp`, `simulation_setup.cpp`, `evolution_loop.cpp`, `grid.cpp` | ~900 | CLI, YAML loading, SSP-RK3 loop, Sommerfeld BCs, floors, diagnostics |
+| `spacetime/` | `ccz4.cpp` | ~1158 | CCZ4 RHS (OpenMP), 1+log slicing, Gamma-driver, KO dissipation |
+| `grmhd/` | `grmhd.cpp`, `hlld.cpp`, `tabulated_eos.cpp` | ~2200 | MP5/PPM/PLM, HLLE/HLLD, C2P Newton-Raphson, Constrained Transport, tabulated EOS |
+| `radiation/` | `m1.cpp` | ~416 | M1 moment equations (grey), Eddington closure [built, not wired into RK3] |
+| `neutrino/` | `neutrino.cpp` | ~411 | Hybrid leakage-M1: URCA, pair annihilation, optical depth [built, not wired] |
+| `amr/` | `amr.cpp` | ~722 | Berger-Oliger AMR, trilinear prolongation, volume-weighted restriction |
+| `initial_data/` | `initial_data.cpp` | ~957 | All initial data generators (BL, BY, Two-Punctures, TOV, gauge wave) |
+| `horizon/` | `horizon_finder.cpp` | ~565 | Apparent horizon finder: null expansion θ⁺, flow iteration |
+| `postprocess/` | `postprocess.cpp` | ~649 | Ψ₄ GW extraction, NP tetrad, spin-weighted harmonics, strain integration |
+| `io/` | `hdf5_io.cpp` | ~497 | Parallel HDF5 I/O: grid snapshots, checkpoint write/read |
 
 ---
 
