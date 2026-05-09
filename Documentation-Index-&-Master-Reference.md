@@ -60,7 +60,7 @@ If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook
 | COMPARISON | `docs/developer_guide/` | ~200 | Scientists | v0.6.8 ✅ |
 | FAQ | `docs/user_guide/` | ~200 | Everyone | v0.6.8 ✅ |
 | diagnostic_handbook | `docs/user_guide/` | ~133 | Simulators | **Partially outdated** ⚠️ |
-| v0.6.5_master_dictionary | `docs/developer_guide/` | ~500 | Developers | v0.6.8 ✅ |
+| v0.6.5_master_dictionary | `docs/developer_guide/` | ~500 | Developers | **Partially outdated** ⚠️ |
 | Installation | `docs/getting_started/` | ~300 | Users | v0.6.8 ✅ |
 | DEPLOYMENT_AND_PERFORMANCE | `docs/user_guide/` | ~200 | HPC admins | v0.6.8 ✅ |
 | CONTRIBUTING | `.github/` | ~100 | Contributors | v0.6.8 ✅ |
