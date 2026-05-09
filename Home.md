@@ -1,14 +1,6 @@
-# 🌌 Welcome to the GRANITE Wiki
+﻿# 🌌 Welcome to the GRANITE Wiki
 
-> 📋 **Documentation sync in progress — v0.6.7.x**
-> GRANITE-NR recently underwent a repository restructuring that reorganized the
-> docs/ directory tree and renamed the repository from Granite to Granite-NR.
-> This Wiki is currently being synchronized with the updated README.md, docs/,
-> CLI interface, and benchmark YAML schema. During this transition some links,
-> command examples, or parameter names may temporarily lag behind the current
-> codebase. For runnable commands and reliable paths, prefer the root README.md,
-> docs/getting_started/Installation.md, and the YAML files under enchmarks/
-> until this notice is removed.
+> ✅ **Wiki synchronized with v0.6.8** — all pages aligned with the modular architecture.
 
 **GRANITE** (General‑Relativistic Adaptive N‑body Integrated Tool for Extreme Astrophysics) is a high‑performance, open‑source numerical relativity engine designed to simulate the most violent events in the universe: the simultaneous inspiral, tidal disruption, and merger of **multiple supermassive black holes** in the presence of massive stars, magnetic fields, radiation, and neutrino microphysics.
 
@@ -26,7 +18,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 
 ## Current status (Latest Stable Release)
 
-- **Release:** v0.6.7.2
+- **Release:** v0.6.8
 - **Test suite:** 107 C++ tests across 20 suites, 100% pass rate (GoogleTest) + Python `pytest` suite
 - **Validated benchmarks:** `single_puncture` (Schwarzschild stability), `B2_eq` (equal‑mass binary black hole merger), `gauge_wave` (CCZ4 code validation)
 - **Production‑grade components:** CCZ4 core, GRMHD Valencia formulation, HLLD+CT, tabulated EOS, horizon finder, `granite_analysis` CLI package.
@@ -109,4 +101,4 @@ For institutional partnership, HPC allocations, or academic collaboration: open 
 ---
 
 *"Simulate the unimaginable."*  
-*GRANITE v0.6.7.2 — MAY 4, 2026 — LiranOG*
+*GRANITE v0.6.8 — MAY 9, 2026 — LiranOG*

@@ -1,8 +1,8 @@
-<div align="center">
+﻿<div align="center">
 
 ## 🌌 GRANITE Wiki
 
-**v0.6.7.2** · [Repository](https://github.com/LiranOG/Granite-NR) · [Issues](https://github.com/LiranOG/Granite-NR/issues)
+**v0.6.8** · [Repository](https://github.com/LiranOG/Granite-NR) · [Issues](https://github.com/LiranOG/Granite-NR/issues)
 
 </div>
 

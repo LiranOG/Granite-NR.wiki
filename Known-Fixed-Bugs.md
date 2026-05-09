@@ -1,6 +1,6 @@
-# 🐛 Known Fixed Bugs
+﻿# 🐛 Known Fixed Bugs
 
-**GRANITE v0.6.7.2** | [← Initial Data](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite-NR/wiki/Parameter-Reference)
+**GRANITE v0.6.8** | [← Initial Data](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite-NR/wiki/Parameter-Reference)
 
 
 > Authoritative record of all confirmed fixed bugs. **Never re-introduce any item on this list.**  
@@ -258,7 +258,7 @@ Gauge waves in 1+log slicing propagate at speed c_gauge = √2 ≈ 1.41 M/M. A w
 |---|---|
 | **ID** | alpha_center |
 | **Severity** | MEDIUM — Misleading diagnostic output |
-| **File** | `src/main.cpp` — `alpha_center` diagnostic |
+| **File** | `src/core/evolution_loop.cpp` — `alpha_center` diagnostic |
 | **Status** | Known but NOT YET FIXED — v0.7 target |
 
 **What is wrong:**  

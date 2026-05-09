@@ -1,6 +1,6 @@
-# 🌌 Scientific Context
+﻿# 🌌 Scientific Context
 
-**GRANITE v0.6.7.2** | [← Roadmap](https://github.com/LiranOG/Granite-NR/wiki/Roadmap) | [Simulation Health & Debugging →](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging)
+**GRANITE v0.6.8** | [← Roadmap](https://github.com/LiranOG/Granite-NR/wiki/Roadmap) | [Simulation Health & Debugging →](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging)
 
 > The scientific motivation, the astrophysical problem, and GRANITE's place in the NR landscape.
 

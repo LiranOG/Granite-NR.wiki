@@ -1,9 +1,9 @@
-# 📚 GRANITE — Documentation Index & Master Reference
+﻿# 📚 GRANITE — Documentation Index & Master Reference
 
-**GRANITE v0.6.7.2** | [← Developer Guide](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite-NR/wiki/FAQ)
+**GRANITE v0.6.8** | [← Developer Guide](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite-NR/wiki/FAQ)
 
 
-> **Version:** v0.6.7.2 | **Last updated:** April 30, 2026  
+> **Version:** v0.6.8 | **Last updated:** April 30, 2026  
 > **Purpose:** Exhaustive, per-document inventory of every file in the GRANITE repository. This page is the single authoritative entry point for all documentation, code references, and engineering records. Every document is listed with its full scope, key sections, known gaps, and cross-references.
 
 ---
@@ -51,26 +51,26 @@ If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook
 
 | Document | Location | Lines | Audience | Last-Confirmed Accurate |
 |---|---|---|---|---|
-| README | root | ~620 | Everyone | v0.6.7.2 ✅ |
-| CHANGELOG | root | ~330 | Developers | v0.6.7.2 ✅ |
-| CITATION.cff | root | ~20 | Academics | v0.6.7 ✅ |
-| DEVELOPER_GUIDE | `docs/developer_guide/` | ~1368 | Developers | v0.6.7 ✅ |
-| BENCHMARKS | `docs/user_guide/` | ~313 | Scientists | v0.6.7 ✅ |
-| SCIENCE | `docs/theory/` | ~333 | Scientists | v0.6.7 ✅ |
-| COMPARISON | `docs/developer_guide/` | ~200 | Scientists | v0.6.7 ✅ |
-| FAQ | `docs/user_guide/` | ~200 | Everyone | v0.6.7 ✅ |
+| README | root | ~620 | Everyone | v0.6.8 ✅ |
+| CHANGELOG | root | ~330 | Developers | v0.6.8 ✅ |
+| CITATION.cff | root | ~20 | Academics | v0.6.8 ✅ |
+| DEVELOPER_GUIDE | `docs/developer_guide/` | ~1368 | Developers | v0.6.8 ✅ |
+| BENCHMARKS | `docs/user_guide/` | ~313 | Scientists | v0.6.8 ✅ |
+| SCIENCE | `docs/theory/` | ~333 | Scientists | v0.6.8 ✅ |
+| COMPARISON | `docs/developer_guide/` | ~200 | Scientists | v0.6.8 ✅ |
+| FAQ | `docs/user_guide/` | ~200 | Everyone | v0.6.8 ✅ |
 | diagnostic_handbook | `docs/user_guide/` | ~133 | Simulators | **Partially outdated** ⚠️ |
-| v0.6.5_master_dictionary | `docs/developer_guide/` | ~500 | Developers | v0.6.7 ✅ |
-| Installation | `docs/getting_started/` | ~300 | Users | v0.6.7 ✅ |
-| DEPLOYMENT_AND_PERFORMANCE | `docs/user_guide/` | ~200 | HPC admins | v0.6.7 ✅ |
-| CONTRIBUTING | `.github/` | ~100 | Contributors | v0.6.7 ✅ |
-| CODE_OF_CONDUCT | `.github/` | ~50 | Everyone | v0.6.7 ✅ |
-| SECURITY | `.github/` | ~80 | Security researchers | v0.6.7 ✅ |
-| validation_tests.yaml | `benchmarks/` | ~200 | CI / validators | v0.6.7 ✅ |
-| `granite_analysis.cli.sim_tracker` | `python/granite_analysis/cli/` | ~400 | Simulators | v0.6.7.2 ✅ |
-| `granite_analysis.cli.dev_benchmark` | `python/granite_analysis/cli/` | ~300 | Developers | v0.6.7.2 ✅ |
-| `requirements.txt` | `python/` | ~10 | CI / Docker users | v0.6.7.2 ✅ |
-| `health_check.py` | `scripts/` | ~150 | Users | v0.6.7 ✅ |
+| v0.6.5_master_dictionary | `docs/developer_guide/` | ~500 | Developers | v0.6.8 ✅ |
+| Installation | `docs/getting_started/` | ~300 | Users | v0.6.8 ✅ |
+| DEPLOYMENT_AND_PERFORMANCE | `docs/user_guide/` | ~200 | HPC admins | v0.6.8 ✅ |
+| CONTRIBUTING | `.github/` | ~100 | Contributors | v0.6.8 ✅ |
+| CODE_OF_CONDUCT | `.github/` | ~50 | Everyone | v0.6.8 ✅ |
+| SECURITY | `.github/` | ~80 | Security researchers | v0.6.8 ✅ |
+| validation_tests.yaml | `benchmarks/` | ~200 | CI / validators | v0.6.8 ✅ |
+| `granite_analysis.cli.sim_tracker` | `python/granite_analysis/cli/` | ~400 | Simulators | v0.6.8 ✅ |
+| `granite_analysis.cli.dev_benchmark` | `python/granite_analysis/cli/` | ~300 | Developers | v0.6.8 ✅ |
+| `requirements.txt` | `python/` | ~10 | CI / Docker users | v0.6.8 ✅ |
+| `health_check.py` | `scripts/` | ~150 | Users | v0.6.8 ✅ |
 
 ---
 
@@ -1082,7 +1082,7 @@ Based on the full audit of all repository documents, the following content is co
 | `run_granite.py docs` subcommand | v0.6.7.2 | Sphinx build + `--open` flag implemented |
 | `python/requirements.txt` | v0.6.7.2 | Flat dependency file for CI/Docker environments |
 | 25 broken relative links in `docs/` | v0.6.7.2 | Full audit and correction pass completed |
-| C++ engine banner version mismatch | v0.6.7.2 | `src/main.cpp` banner corrected to `0.6.7` |
+| C++ engine banner version mismatch | v0.6.7.2 | `src/core/cli_parser.cpp` banner corrected to `0.6.8` |
 | Raw `FileNotFoundError` traceback in CLI | v0.6.7.2 | All three callsites hardened with clean `sys.exit()` messages |
 
 ### 14.3 Content That Requires Update
@@ -1093,7 +1093,7 @@ Based on the full audit of all repository documents, the following content is co
 | `docs/developer_guide/DEVELOPER_GUIDE.md §21` | Debugging flowchart does not mention `α_center` AMR level 0 limitation | Add warning to debugging flowchart |
 | `docs/user_guide/BENCHMARKS.md §5` | `α_center` values in tables read from AMR level 0 (coarse) — misleading for puncture physics | Add footnote to all tables |
 
-### 14.4 Content Confirmed Accurate (v0.6.7.2)
+### 14.4 Content Confirmed Accurate (v0.6.8)
 
 - `README.md` — Quick Start Guide, benchmark tables, roadmap, known limitations register
 - `CHANGELOG.md` — v0.6.7.2 entry current; Unreleased section tracking v0.7 items
@@ -1157,5 +1157,5 @@ Use this table to find the right document for any topic:
 
 ---
 
-*GRANITE Documentation Index — v0.6.7.2 — April 30, 2026*  
+*GRANITE Documentation Index — v0.6.8 — May 9, 2026*  
 *Maintained by LiranOG. Update this page whenever a new document is added or an existing document has its scope changed.*

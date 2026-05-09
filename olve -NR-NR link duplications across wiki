@@ -1,475 +1,0 @@
-[1mdiff --git a/AMR-Design.md b/AMR-Design.md[m
-[1mindex ba17ba9..3e752cc 100644[m
-[1m--- a/AMR-Design.md[m
-[1m+++ b/AMR-Design.md[m
-[36m@@ -1,7 +1,7 @@[m
- # 🗂️ AMR Design[m
- [m
- **GRANITE v0.6.7.2** | [← Home](Home) | [Architecture Overview[m
-[31m- →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Architecture-Overview)[m
-[32m+[m[32m →](https://github.com/LiranOG/Granite-NR/wiki/Architecture-Overview)[m[41m[m
- [m
- > Technical reference for the Berger-Oliger Adaptive Mesh Refinement implementation.[m
- [m
-[36m@@ -110,4 +110,4 @@[m [mThis prevents duplicate cells and eliminates the MPI deadlock that occurred befo[m
- [m
- ---[m
- [m
-[31m-*See also: [Architecture Overview](Architecture-Overview) | [Parameter Reference](Parameter-Reference) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Simulation-Health-&-Debugging)*[m
-[32m+[m[32m*See also: [Architecture Overview](Architecture-Overview) | [Parameter Reference](Parameter-Reference) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging)*[m[41m[m
-[1mdiff --git a/Architecture-Overview.md b/Architecture-Overview.md[m
-[1mindex bcad93d..5302f12 100644[m
-[1m--- a/Architecture-Overview.md[m
-[1m+++ b/Architecture-Overview.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 🏗️ Architecture Overview[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← AMR Design](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/AMR-Design) | [Benchmarks & Validation →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Benchmarks-&-Validation)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← AMR Design](https://github.com/LiranOG/Granite-NR/wiki/AMR-Design) | [Benchmarks & Validation →](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation)[m[41m[m
- [m
- > This page documents every layer of the GRANITE engine — from the top-level data flow through each subsystem's internal design, memory layout, and coupling interfaces. Implementation details reference the source directly.[m
- [m
-[1mdiff --git a/Benchmarks-&-Validation.md b/Benchmarks-&-Validation.md[m
-[1mindex a97da0b..c628bed 100644[m
-[1m--- a/Benchmarks-&-Validation.md[m
-[1m+++ b/Benchmarks-&-Validation.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 📊 Benchmarks & Validation[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Architecture Overview](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Architecture-Overview) | [CHANGELOG Summary →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/CHANGELOG-Summary)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Architecture Overview](https://github.com/LiranOG/Granite-NR/wiki/Architecture-Overview) | [CHANGELOG Summary →](https://github.com/LiranOG/Granite-NR/wiki/CHANGELOG-Summary)[m[41m[m
- [m
- >Full data from `docs/BENCHMARKS.md` [m
- [m
-[36m@@ -73,7 +73,7 @@[m [mEqual-mass BBH. Two-Punctures. Sommerfeld BCs. p_t = ±0.0840 (d=10M). ko_sigma=[m
- ## 3. Reproducing These Results[m
- [m
- ```bash[m
-[31m-git clone https://github.com/LiranOG/Granite-NR-NR-NR.git && cd Granite-NR[m
-[32m+[m[32mgit clone https://github.com/LiranOG/Granite-NR.git && cd Granite-NR[m[41m[m
- python3 scripts/run_granite.py build --release[m
- python3 scripts/health_check.py[m
- [m
-[1mdiff --git a/CHANGELOG-Summary.md b/CHANGELOG-Summary.md[m
-[1mindex 26f50c5..3dd0477 100644[m
-[1m--- a/CHANGELOG-Summary.md[m
-[1m+++ b/CHANGELOG-Summary.md[m
-[36m@@ -1,9 +1,9 @@[m
- # 📋 CHANGELOG Summary[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Developer-Guide) [m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide)[m[41m [m
- [m
- [m
-[31m-> High-level version history. For granular bug fix details see the [full CHANGELOG](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/CHANGELOG.md) and [Known Fixed Bugs](Known-Fixed-Bugs).[m
-[32m+[m[32m> High-level version history. For granular bug fix details see the [full CHANGELOG](https://github.com/LiranOG/Granite-NR/blob/main/CHANGELOG.md) and [Known Fixed Bugs](Known-Fixed-Bugs).[m[41m[m
- [m
- ---[m
- [m
-[36m@@ -110,6 +110,6 @@[m
- [m
- ---[m
- [m
-[31m-*This summary covers all phases through v0.6.7.2. For complete technical details including all bug IDs, exact line references, and physics derivations: [Full CHANGELOG on GitHub](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/CHANGELOG.md)*[m
-[32m+[m[32m*This summary covers all phases through v0.6.7.2. For complete technical details including all bug IDs, exact line references, and physics derivations: [Full CHANGELOG on GitHub](https://github.com/LiranOG/Granite-NR/blob/main/CHANGELOG.md)*[m[41m[m
- [m
- ---[m
-[1mdiff --git a/Developer-Guide.md b/Developer-Guide.md[m
-[1mindex e3768a6..b2e7f76 100644[m
-[1m--- a/Developer-Guide.md[m
-[1m+++ b/Developer-Guide.md[m
-[36m@@ -1,8 +1,8 @@[m
- # 👨‍💻 Developer Guide[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← CHANGELOG Summary](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/CHANGELOG-Summary) | [Documentation Index & Master Reference →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Documentation-Index-&-Master-Reference)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← CHANGELOG Summary](https://github.com/LiranOG/Granite-NR/wiki/CHANGELOG-Summary) | [Documentation Index & Master Reference →](https://github.com/LiranOG/Granite-NR/wiki/Documentation-Index-&-Master-Reference)[m[41m[m
- [m
-[31m-> Condensed developer reference. For the full 52 KB guide see [`docs/developer_guide/DEVELOPER_GUIDE.md`](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).[m
-[32m+[m[32m> Condensed developer reference. For the full 52 KB guide see [`docs/developer_guide/DEVELOPER_GUIDE.md`](https://github.com/LiranOG/Granite-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).[m[41m[m
- [m
- ---[m
- [m
-[1mdiff --git a/Documentation-Index-&-Master-Reference.md b/Documentation-Index-&-Master-Reference.md[m
-[1mindex e2d0a93..6006ea7 100644[m
-[1m--- a/Documentation-Index-&-Master-Reference.md[m
-[1m+++ b/Documentation-Index-&-Master-Reference.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 📚 GRANITE — Documentation Index & Master Reference[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Developer Guide](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/FAQ)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Developer Guide](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) | [FAQ →](https://github.com/LiranOG/Granite-NR/wiki/FAQ)[m[41m[m
- [m
- [m
- > **Version:** v0.6.7.2 | **Last updated:** April 30, 2026  [m
-[36m@@ -39,11 +39,11 @@[m [mThis page is structured as a **per-file encyclopedia**. For every document in th[m
- - **Known gaps** — content that is absent, outdated, or requires update[m
- - **Cross-references** — other documents that cover related material[m
- [m
-[31m-If you are a **new contributor**, start with [§3.1 README.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/README.md) → [§4.8 Installation.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/getting_started/Installation.md) → [§4.1 DEVELOPER_GUIDE.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).[m
-[32m+[m[32mIf you are a **new contributor**, start with [§3.1 README.md](https://github.com/LiranOG/Granite-NR/blob/main/README.md) → [§4.8 Installation.md](https://github.com/LiranOG/Granite-NR/blob/main/docs/getting_started/Installation.md) → [§4.1 DEVELOPER_GUIDE.md](https://github.com/LiranOG/Granite-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).[m[41m[m
- [m
-[31m-If you are a **physicist evaluating GRANITE**, start with [§4.3 SCIENCE.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/theory/SCIENCE.md) → [§4.2 BENCHMARKS.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/user_guide/BENCHMARKS.md) → [§4.4 COMPARISON.md](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/developer_guide/COMPARISON.md).[m
-[32m+[m[32mIf you are a **physicist evaluating GRANITE**, start with [§4.3 SCIENCE.md](https://github.com/LiranOG/Granite-NR/blob/main/docs/theory/SCIENCE.md) → [§4.2 BENCHMARKS.md](https://github.com/LiranOG/Granite-NR/blob/main/docs/user_guide/BENCHMARKS.md) → [§4.4 COMPARISON.md](https://github.com/LiranOG/Granite-NR/blob/main/docs/developer_guide/COMPARISON.md).[m[41m[m
- [m
-[31m-If you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook.md](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Simulation-Health-&-Debugging) and [§4.1 DEVELOPER_GUIDE.md §21](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).[m
-[32m+[m[32mIf you are **debugging a simulation**, go directly to [§4.6 diagnostic_handbook.md](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging) and [§4.1 DEVELOPER_GUIDE.md §21](https://github.com/LiranOG/Granite-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md).[m[41m[m
- [m
- ---[m
- [m
-[1mdiff --git a/FAQ.md b/FAQ.md[m
-[1mindex 725041d..7b3bae6 100644[m
-[1m--- a/FAQ.md[m
-[1m+++ b/FAQ.md[m
-[36m@@ -1,6 +1,6 @@[m
- # ❓ Frequently Asked Questions[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Documentation Index & Master Reference](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Documentation-Index-&-Master-Reference) | [Gravitational Wave Extraction →](https://github.com/LiranOG/Granite-NR-NR-NR/wiki/Gravitational-Wave-Extraction)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Documentation Index & Master Reference](https://github.com/LiranOG/Granite-NR/wiki/Documentation-Index-&-Master-Reference) | [Gravitational Wave Extraction →](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction)[m[41m[m
- [m
- ---[m
- [m
-[36m@@ -87,7 +87,7 @@[m [mSecondly, at 64³ base resolution with d=10M separation, the orbital period is T[m
-                Tool for Extreme Astrophysics},[m
-   year      = {2026},[m
-   version   = {v0.6.7},[m
-[31m-  url       = {https://github.com/LiranOG/Granite-NR-NR-NR},[m
-[32m+[m[32m  url       = {https://github.com/LiranOG/Granite-NR},[m[41m[m
-   note      = {CCZ4 + GRMHD + AMR engine for multi-body black hole merger simulations}[m
- }[m
- ```[m
-[1mdiff --git "a/GRANITE\342\200\220Astrophysics\342\200\220Suite-\342\200\224-Theoretical-&-Architectural-Overview.md" "b/GRANITE\342\200\220Astrophysics\342\200\220Suite-\342\200\224-Theoretical-&-Architectural-Overview.md"[m
-[1mindex ce54cb1..e6bd4e8 100644[m
-[1m--- "a/GRANITE\342\200\220Astrophysics\342\200\220Suite-\342\200\224-Theoretical-&-Architectural-Overview.md"[m
-[1m+++ "b/GRANITE\342\200\220Astrophysics\342\200\220Suite-\342\200\224-Theoretical-&-Architectural-Overview.md"[m
-[36m@@ -49,7 +49,7 @@[m [mThe total multi-channel energy budget exceeds $10^{65}$ erg — **eleven orders[m
- [m
- The B5_STAR scenario is not hypothetical exotica. Galaxy mergers in the densest nuclei produce precisely the kind of multi-SMBH configurations it describes. The scenario is **astrophysically inevitable** — it simply had never been computed because no analytical framework existed to formulate it and no numerical engine existed to simulate it.[m
- [m
-[31m-Both were built. The theoretical framework is the [GRANITE Astrophysics Suite](https://github.com/LiranOG/GRANITE-Astrophysics-Suite). The numerical engine is this repository — [GRANITE](https://github.com/LiranOG/Granite-NR-NR-NR).[m
-[32m+[m[32mBoth were built. The theoretical framework is the [GRANITE Astrophysics Suite](https://github.com/LiranOG/GRANITE-Astrophysics-Suite). The numerical engine is this repository — [GRANITE](https://github.com/LiranOG/Granite-NR).[m[41m[m
- [m
- ---[m
- [m
-[36m@@ -101,7 +101,7 @@[m [mThe crown jewel — **VORTEX ETERNITY** — implements 4th-order Hermite predict[m
- [m
- **What it proves:** That the GRANITE engine's architecture — CCZ4 spacetime evolution, Valencia GRMHD, M1 radiation transport, block-structured AMR — was not an engineering judgment call but a **requirements specification** derived line-by-line from the documented failure modes of the analytical stack.[m
- [m
-[31m-**The C++ engine resides at:** [github.com/LiranOG/Granite-NR-NR-NR](https://github.com/LiranOG/Granite-NR-NR-NR) — v0.6.7, 107 tests across 20 suites, 100% pass rate.[m
-[32m+[m[32m**The C++ engine resides at:** [github.com/LiranOG/Granite-NR](https://github.com/LiranOG/Granite-NR) — v0.6.7, 107 tests across 20 suites, 100% pass rate.[m[41m[m
- [m
- **The Genesis Archive resides at:** [THE GENESIS OF GRANITE](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/blob/main/03_GRANITE_Engine/THE_GENESIS_OF_GRANITE.md) — the founding document of this project.[m
- [m
-[36m@@ -275,8 +275,8 @@[m [mA monotonically decaying Hamiltonian constraint through 500 M of binary black ho[m
- | **Analytical Frameworks** | [Suite — `01_Theoretical_Limit/`](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/tree/main/01_Theoretical_Limit) | Solved physics: NRCF, PRISM, SYNAPSE, AUE, NEXUS |[m
- | **Kinematic Engines** | [Suite — `02_Kinematic_Engines/`](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/tree/main/02_Kinematic_Engines) | 26 interactive HTML/JS proof-of-concept engines |[m
- | **Genesis Archive** | [Suite — `03_GRANITE_Engine/`](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/tree/main/03_GRANITE_Engine) | Why this C++ engine had to exist |[m
-[31m-| **C++ Engine** | [github.com/LiranOG/Granite-NR-NR-NR](https://github.com/LiranOG/Granite-NR-NR-NR) | This repository — CCZ4 + GRMHD + M1 + AMR |[m
-[31m-| **Architecture Guide** | [`docs/GENESIS_AND_ARCHITECTURE.md`](https://github.com/LiranOG/Granite-NR-NR-NR/blob/main/docs/design/GENESIS_AND_ARCHITECTURE.md) | Developer on-ramp and navigation guide |[m
-[32m+[m[32m| **C++ Engine** | [github.com/LiranOG/Granite-NR](https://github.com/LiranOG/Granite-NR) | This repository — CCZ4 + GRMHD + M1 + AMR |[m[41m[m
-[32m+[m[32m| **Architecture Guide** | [`docs/GENESIS_AND_ARCHITECTURE.md`](https://github.com/LiranOG/Granite-NR/blob/main/docs/design/GENESIS_AND_ARCHITECTURE.md) | Developer on-ramp and navigation guide |[m[41m[m
- [m
- ---[m
- [m
-[1mdiff --git a/Gravitational-Wave-Extraction.md b/Gravitational-Wave-Extraction.md[m
-[1mindex fd198eb..036f9a7 100644[m
-[1m--- a/Gravitational-Wave-Extraction.md[m
-[1m+++ b/Gravitational-Wave-Extraction.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 📡 Gravitational Wave Extraction[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← FAQ](https://github.com/LiranOG/Granite-NR-NR/wiki/FAQ) | [HPC Deployment →](https://github.com/LiranOG/Granite-NR-NR/wiki/HPC-Deployment)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← FAQ](https://github.com/LiranOG/Granite-NR/wiki/FAQ) | [HPC Deployment →](https://github.com/LiranOG/Granite-NR/wiki/HPC-Deployment)[m[41m[m
- [m
- ---[m
- [m
-[36m@@ -82,6 +82,6 @@[m [mGW extraction infrastructure is implemented in `src/diagnostics/psi4_extraction.[m
- [m
- ---[m
- [m
-[31m-*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation)*[m
-[32m+[m[32m*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation)*[m[41m[m
- [m
- ---[m
-\ No newline at end of file[m
-[1mdiff --git a/HPC-Deployment.md b/HPC-Deployment.md[m
-[1mindex c927614..b6f51cf 100644[m
-[1m--- a/HPC-Deployment.md[m
-[1m+++ b/HPC-Deployment.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 🖥️ HPC Deployment[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Gravitational Wave Extraction](https://github.com/LiranOG/Granite-NR-NR/wiki/Gravitational-Wave-Extraction) | [Initial Data →](https://github.com/LiranOG/Granite-NR-NR/wiki/Initial-Data)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Gravitational Wave Extraction](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction) | [Initial Data →](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data)[m[41m[m
- [m
- [m
- ---[m
-[36m@@ -148,6 +148,6 @@[m [msingularity run --bind /scratch/$USER:/output granite.sif \[m
- [m
- ---[m
- [m
-[31m-*See also: [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation) | [Developer Guide](Developer-Guide)*[m
-[32m+[m[32m*See also: [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Developer Guide](Developer-Guide)*[m[41m[m
- [m
- ---[m
-\ No newline at end of file[m
-[1mdiff --git a/Home.md b/Home.md[m
-[1mindex 565c354..e8d8da5 100644[m
-[1m--- a/Home.md[m
-[1m+++ b/Home.md[m
-[36m@@ -39,25 +39,25 @@[m [mUnlike traditional numerical relativity codes that focus on binary black hole or[m
- [m
- | If you want to... | Go to |[m
- |---|---|[m
-[31m-| Install GRANITE | [Installation Guide](https://github.com/LiranOG/Granite-NR-NR/blob/main/docs/getting_started/Installation.md) |[m
-[31m-| Understand the engine architecture | [Architecture Overview](https://github.com/LiranOG/Granite-NR-NR/wiki/Architecture-Overview) |[m
-[31m-| Configure a simulation | [Parameter Reference](https://github.com/LiranOG/Granite-NR-NR/wiki/Parameter-Reference) |[m
-[31m-| Debug a failing simulation | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging) |[m
-[31m-| Understand the physics equations | [Physics Formulations](https://github.com/LiranOG/Granite-NR-NR/wiki/Physics-Formulations) |[m
-[31m-| See benchmark results | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation) |[m
-[31m-| Deploy on HPC | [HPC Deployment](https://github.com/LiranOG/Granite-NR-NR/wiki/HPC-Deployment) |[m
-[31m-| Contribute code | [Developer Guide](https://github.com/LiranOG/Granite-NR-NR/wiki/Developer-Guide) |[m
-[31m-| See what bugs have been fixed | [Known Fixed Bugs](https://github.com/LiranOG/Granite-NR-NR/wiki/Known-Fixed-Bugs) |[m
-[31m-| Understand initial data options | [Initial Data](https://github.com/LiranOG/Granite-NR-NR/wiki/Initial-Data) |[m
-[31m-| Learn about AMR design | [AMR Design](https://github.com/LiranOG/Granite-NR-NR/wiki/AMR-Design) |[m
-[31m-| Understand GW extraction | [GW Extraction](https://github.com/LiranOG/Granite-NR-NR/wiki/Gravitational-Wave-Extraction) |[m
-[31m-| See what's coming next | [Roadmap](https://github.com/LiranOG/Granite-NR-NR/wiki/Roadmap) |[m
-[31m-| Get answers to common questions | [FAQ](https://github.com/LiranOG/Granite-NR-NR/wiki/FAQ) |[m
-[31m-| See the scientific context | [Scientific Context](https://github.com/LiranOG/Granite-NR-NR/wiki/Scientific-Context) |[m
-[31m-| Navigate all documents | [Documentation Index](https://github.com/LiranOG/Granite-NR-NR/wiki/Documentation-Index-&-Master-Reference) |[m
-[31m-| Version history | [CHANGELOG Summary](https://github.com/LiranOG/Granite-NR-NR/wiki/CHANGELOG-Summary) |[m
-[31m-| Explore the interactive WebGL N-body simulator | [VORTEX Engine](https://github.com/LiranOG/Granite-NR-NR/wiki/VORTEX-Simulator) |[m
-[31m-| Learn about the Architecture History of GRANITE & VORTEX | [Theoretical & Architectural Overview](https://github.com/LiranOG/Granite-NR-NR/wiki/GRANITE%E2%80%90Astrophysics%E2%80%90Suite-%E2%80%94-Theoretical-&-Architectural-Overview#-granite-astrophysics-suite--the-definitive-theoretical--architectural-overview) |[m
-[32m+[m[32m| Install GRANITE | [Installation Guide](https://github.com/LiranOG/Granite-NR/blob/main/docs/getting_started/Installation.md) |[m[41m[m
-[32m+[m[32m| Understand the engine architecture | [Architecture Overview](https://github.com/LiranOG/Granite-NR/wiki/Architecture-Overview) |[m[41m[m
-[32m+[m[32m| Configure a simulation | [Parameter Reference](https://github.com/LiranOG/Granite-NR/wiki/Parameter-Reference) |[m[41m[m
-[32m+[m[32m| Debug a failing simulation | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging) |[m[41m[m
-[32m+[m[32m| Understand the physics equations | [Physics Formulations](https://github.com/LiranOG/Granite-NR/wiki/Physics-Formulations) |[m[41m[m
-[32m+[m[32m| See benchmark results | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) |[m[41m[m
-[32m+[m[32m| Deploy on HPC | [HPC Deployment](https://github.com/LiranOG/Granite-NR/wiki/HPC-Deployment) |[m[41m[m
-[32m+[m[32m| Contribute code | [Developer Guide](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) |[m[41m[m
-[32m+[m[32m| See what bugs have been fixed | [Known Fixed Bugs](https://github.com/LiranOG/Granite-NR/wiki/Known-Fixed-Bugs) |[m[41m[m
-[32m+[m[32m| Understand initial data options | [Initial Data](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data) |[m[41m[m
-[32m+[m[32m| Learn about AMR design | [AMR Design](https://github.com/LiranOG/Granite-NR/wiki/AMR-Design) |[m[41m[m
-[32m+[m[32m| Understand GW extraction | [GW Extraction](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction) |[m[41m[m
-[32m+[m[32m| See what's coming next | [Roadmap](https://github.com/LiranOG/Granite-NR/wiki/Roadmap) |[m[41m[m
-[32m+[m[32m| Get answers to common questions | [FAQ](https://github.com/LiranOG/Granite-NR/wiki/FAQ) |[m[41m[m
-[32m+[m[32m| See the scientific context | [Scientific Context](https://github.com/LiranOG/Granite-NR/wiki/Scientific-Context) |[m[41m[m
-[32m+[m[32m| Navigate all documents | [Documentation Index](https://github.com/LiranOG/Granite-NR/wiki/Documentation-Index-&-Master-Reference) |[m[41m[m
-[32m+[m[32m| Version history | [CHANGELOG Summary](https://github.com/LiranOG/Granite-NR/wiki/CHANGELOG-Summary) |[m[41m[m
-[32m+[m[32m| Explore the interactive WebGL N-body simulator | [VORTEX Engine](https://github.com/LiranOG/Granite-NR/wiki/VORTEX-Simulator) |[m[41m[m
-[32m+[m[32m| Learn about the Architecture History of GRANITE & VORTEX | [Theoretical & Architectural Overview](https://github.com/LiranOG/Granite-NR/wiki/GRANITE%E2%80%90Astrophysics%E2%80%90Suite-%E2%80%94-Theoretical-&-Architectural-Overview#-granite-astrophysics-suite--the-definitive-theoretical--architectural-overview) |[m[41m[m
- [m
- ---[m
- [m
-[36m@@ -66,7 +66,7 @@[m [mUnlike traditional numerical relativity codes that focus on binary black hole or[m
- > [!NOTE][m
- > **Recommended stable baseline:** If you are not experienced with resolving WSL, Python, CMake, or CLI integration errors, do not start from the active `main` branch. Use the `v0.6.5` tag instead. It is the stable baseline release intended for clean benchmark runs with the legacy `sim_tracker.py` telemetry workflow. Download the `v0.6.5` ZIP from the repository Tags page, extract it under WSL/Linux, and run the commands documented inside that version.[m
- [m
-[31m-1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite-NR-NR/blob/main/docs/getting_started/Installation.md) (Linux / WSL2 only).  [m
-[32m+[m[32m1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite-NR/blob/main/docs/getting_started/Installation.md) (Linux / WSL2 only).[m[41m  [m
- 2. Install the Python analysis package: `pip install -e .[dev]`  [m
- 3. Run the health check: `python3 scripts/health_check.py`  [m
- 4. Launch the single‑puncture benchmark: `python3 scripts/run_granite.py run --benchmark single_puncture`  [m
-[36m@@ -75,7 +75,7 @@[m [mUnlike traditional numerical relativity codes that focus on binary black hole or[m
- ## 🚀 Quick Start[m
- [m
- ```bash[m
-[31m-git clone https://github.com/LiranOG/Granite-NR-NR.git && cd Granite-NR[m
-[32m+[m[32mgit clone https://github.com/LiranOG/Granite-NR.git && cd Granite-NR[m[41m[m
- [m
- # Install dependencies (Ubuntu/WSL2)[m
- sudo apt update && sudo apt install -y build-essential cmake libhdf5-dev libopenmpi-dev libyaml-cpp-dev[m
-[36m@@ -102,7 +102,7 @@[m [mpython3 scripts/run_granite.py run --benchmark single_puncture[m
- [m
- ## 🤝 Contributing & Partnership[m
- [m
-[31m-GRANITE welcomes contributions from the scientific and open-source communities. See [Developer Guide](https://github.com/LiranOG/Granite-NR-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md) and [`.github/CONTRIBUTING.md`](https://github.com/LiranOG/Granite-NR-NR/blob/main/.github/CONTRIBUTING.md).[m
-[32m+[m[32mGRANITE welcomes contributions from the scientific and open-source communities. See [Developer Guide](https://github.com/LiranOG/Granite-NR/blob/main/docs/developer_guide/DEVELOPER_GUIDE.md) and [`.github/CONTRIBUTING.md`](https://github.com/LiranOG/Granite-NR/blob/main/.github/CONTRIBUTING.md).[m[41m[m
- [m
- For institutional partnership, HPC allocations, or academic collaboration: open a GitHub Issue tagged `[partnership]`.[m
- [m
-[1mdiff --git a/Initial-Data.md b/Initial-Data.md[m
-[1mindex 9e5d4b5..00eaeaa 100644[m
-[1m--- a/Initial-Data.md[m
-[1m+++ b/Initial-Data.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 🔢 Initial Data[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← HPC Deployment](https://github.com/LiranOG/Granite-NR-NR/wiki/HPC-Deployment) | [Known Fixed Bugs →](https://github.com/LiranOG/Granite-NR-NR/wiki/Known-Fixed-Bugs)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← HPC Deployment](https://github.com/LiranOG/Granite-NR/wiki/HPC-Deployment) | [Known Fixed Bugs →](https://github.com/LiranOG/Granite-NR/wiki/Known-Fixed-Bugs)[m[41m[m
- [m
- [m
- > Reference for all initial data types: physics background, YAML configuration, and known limitations.[m
-[36m@@ -131,6 +131,6 @@[m [mThis was fixed as bug "TOV" — never revert this conversion.[m
- [m
- ---[m
- [m
-[31m-*See also: [Parameter Reference](Parameter-Reference) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation)*[m
-[32m+[m[32m*See also: [Parameter Reference](Parameter-Reference) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation)*[m[41m[m
- [m
- ---[m
-\ No newline at end of file[m
-[1mdiff --git a/Known-Fixed-Bugs.md b/Known-Fixed-Bugs.md[m
-[1mindex 000d5f1..e5ddc2c 100644[m
-[1m--- a/Known-Fixed-Bugs.md[m
-[1m+++ b/Known-Fixed-Bugs.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 🐛 Known Fixed Bugs[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Initial Data](https://github.com/LiranOG/Granite-NR-NR/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite-NR-NR/wiki/Parameter-Reference)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Initial Data](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data) | [Parameter Reference →](https://github.com/LiranOG/Granite-NR/wiki/Parameter-Reference)[m[41m[m
- [m
- [m
- > Authoritative record of all confirmed fixed bugs. **Never re-introduce any item on this list.**  [m
-[36m@@ -270,6 +270,6 @@[m [mThe `alpha_center` diagnostic reads the lapse from AMR level 0 (the coarsest gri[m
- [m
- ---[m
- [m
-[31m-*See also: [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging) | [CHANGELOG](https://github.com/LiranOG/Granite-NR-NR/blob/main/CHANGELOG.md) | [Parameter Reference](Parameter-Reference)*[m
-[32m+[m[32m*See also: [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging) | [CHANGELOG](https://github.com/LiranOG/Granite-NR/blob/main/CHANGELOG.md) | [Parameter Reference](Parameter-Reference)*[m[41m[m
- [m
- ---[m
-\ No newline at end of file[m
-[1mdiff --git a/Parameter-Reference.md b/Parameter-Reference.md[m
-[1mindex 0e234ac..5b9afd2 100644[m
-[1m--- a/Parameter-Reference.md[m
-[1m+++ b/Parameter-Reference.md[m
-[36m@@ -3,7 +3,7 @@[m
- [m
- > **⚠️ Schema sync notice — v0.6.7.x:** The runtime parser in `src/main.cpp` currently accepts these top-level YAML sections: `grid`, `time`, `ccz4`, `io`, `initial_data`, `black_holes`, `amr`. The older conceptual schema keys (`simulation`, `domain`, `dissipation`, `time_integration`, `boundary`, `diagnostics`) are not parsed at runtime. Until the compatibility layer lands, use the YAML files under `benchmarks/` as the canonical runnable examples. See [docs/SOURCE_OF_TRUTH.md](https://github.com/LiranOG/Granite-NR/blob/main/docs/SOURCE_OF_TRUTH.md).[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Known Fixed Bugs](https://github.com/LiranOG/Granite-NR-NR/wiki/Known-Fixed-Bugs) | [Physics Formulations →](Physics-Formulations)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Known Fixed Bugs](https://github.com/LiranOG/Granite-NR/wiki/Known-Fixed-Bugs) | [Physics Formulations →](Physics-Formulations)[m[41m[m
- [m
- > Complete reference for every parameter in `params.yaml`. Each parameter includes type, default value, physical units, valid range, and warnings where applicable.  [m
- > **This is the single most important page for avoiding simulation failures.**[m
-[36m@@ -698,4 +698,4 @@[m [mThe following combinations are **confirmed to produce incorrect results** and mu[m
- [m
- ---[m
- [m
-[31m-*See also: [Architecture Overview](Architecture-Overview) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging) | [Known Fixed Bugs](Known-Fixed-Bugs)*[m
-[32m+[m[32m*See also: [Architecture Overview](Architecture-Overview) | [Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging) | [Known Fixed Bugs](Known-Fixed-Bugs)*[m[41m[m
-[1mdiff --git a/Physics-Formulations.md b/Physics-Formulations.md[m
-[1mindex e715d63..9ad4204 100644[m
-[1m--- a/Physics-Formulations.md[m
-[1m+++ b/Physics-Formulations.md[m
-[36m@@ -1,6 +1,6 @@[m
- # ⚛️ Physics Formulations[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Parameter Reference](Parameter-Reference)  | [Roadmap →](https://github.com/LiranOG/Granite-NR-NR/wiki/Roadmap)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Parameter Reference](Parameter-Reference)  | [Roadmap →](https://github.com/LiranOG/Granite-NR/wiki/Roadmap)[m[41m[m
- [m
- > Complete governing equations with references. For implementation details see `docs/DEVELOPER_GUIDE.md §5`.[m
- [m
-[36m@@ -178,6 +178,6 @@[m [mU^(n+1) = (1/3) U^n + (2/3) [U^(2) + Δt L(U^(2))][m
- [m
- ---[m
- [m
-[31m-*See also: [Architecture Overview](Architecture-Overview) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation) | [Scientific Context](Scientific-Context)*[m
-[32m+[m[32m*See also: [Architecture Overview](Architecture-Overview) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Scientific Context](Scientific-Context)*[m[41m[m
- [m
- ---[m
-\ No newline at end of file[m
-[1mdiff --git a/Roadmap.md b/Roadmap.md[m
-[1mindex 4dad13d..66b0914 100644[m
-[1m--- a/Roadmap.md[m
-[1m+++ b/Roadmap.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 🗺️ Roadmap[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Physics Formulations](https://github.com/LiranOG/Granite-NR-NR/wiki/Physics-Formulations) | [Scientific Context →](https://github.com/LiranOG/Granite-NR-NR/wiki/Scientific-Context)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Physics Formulations](https://github.com/LiranOG/Granite-NR/wiki/Physics-Formulations) | [Scientific Context →](https://github.com/LiranOG/Granite-NR/wiki/Scientific-Context)[m[41m[m
- [m
- [m
- ---[m
-[36m@@ -61,7 +61,7 @@[m [mv1.0:   Flagship production (~12 levels, ~2 TB RAM, ~5×10⁶ CPU-hours)[m
- [m
- ## Known Limitations (v0.6.7.2)[m
- [m
-[31m-Full table: see [Simulation Health & Debugging: Known Diagnostic Limitations](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging#9-known-diagnostic-limitations)[m
-[32m+[m[32mFull table: see [Simulation Health & Debugging: Known Diagnostic Limitations](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging#9-known-diagnostic-limitations)[m[41m[m
- [m
- | Limitation | v Version Fix |[m
- |---|---|[m
-[1mdiff --git a/Scientific-Context.md b/Scientific-Context.md[m
-[1mindex 527edb4..6f07004 100644[m
-[1m--- a/Scientific-Context.md[m
-[1m+++ b/Scientific-Context.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 🌌 Scientific Context[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Roadmap](https://github.com/LiranOG/Granite-NR-NR/wiki/Roadmap) | [Simulation Health & Debugging →](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Roadmap](https://github.com/LiranOG/Granite-NR/wiki/Roadmap) | [Simulation Health & Debugging →](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging)[m[41m[m
- [m
- > The scientific motivation, the astrophysical problem, and GRANITE's place in the NR landscape.[m
- [m
-[36m@@ -114,4 +114,4 @@[m [mGRANITE uses geometrized units: **G = c = 1**, M_total = 1.[m
- [m
- ---[m
- [m
-[31m-*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation) | [Roadmap](Roadmap)*[m
-[32m+[m[32m*See also: [Physics Formulations](Physics-Formulations) | [Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Roadmap](Roadmap)*[m[41m[m
-[1mdiff --git a/Simulation-Health-&-Debugging.md b/Simulation-Health-&-Debugging.md[m
-[1mindex 07799be..97e725c 100644[m
-[1m--- a/Simulation-Health-&-Debugging.md[m
-[1m+++ b/Simulation-Health-&-Debugging.md[m
-[36m@@ -1,6 +1,6 @@[m
- # 🩺 Simulation Health & Debugging[m
- [m
-[31m-**GRANITE v0.6.7.2** | [← Scientific Context](https://github.com/LiranOG/Granite-NR-NR/wiki/Scientific-Context)[m
-[32m+[m[32m**GRANITE v0.6.7.2** | [← Scientific Context](https://github.com/LiranOG/Granite-NR/wiki/Scientific-Context)[m[41m[m
- [m
- > **This page replaces and corrects the outdated `docs/diagnostic_handbook.md`.**  [m
- > All thresholds and descriptions reflect actual v0.6.5 production run behavior.[m
-[1mdiff --git a/VORTEX-Simulator.md b/VORTEX-Simulator.md[m
-[1mindex fe369fa..cde28bc 100644[m
-[1m--- a/VORTEX-Simulator.md[m
-[1m+++ b/VORTEX-Simulator.md[m
-[36m@@ -1,7 +1,7 @@[m
- ### 🌀 VORTEX Simulator[m
- [m
- **VORTEX ETERNITY** | v0.6.7 (Gold Master) | April 15, 2026  [m
-[31m-**Location:** [`viz/vortex_eternity/`](https://github.com/LiranOG/Granite-NR-NR/tree/main/viz/vortex_eternity)[m
-[32m+[m[32m**Location:** [`viz/vortex_eternity/`](https://github.com/LiranOG/Granite-NR/tree/main/viz/vortex_eternity)[m[41m[m
- [m
- > *"Where equations meet eternity — every orbit, every merger, every collapse, rendered in real time."*[m
- [m
-[1mdiff --git a/_Sidebar.md b/_Sidebar.md[m
-[1mindex d099b33..43d7cfe 100644[m
-[1m--- a/_Sidebar.md[m
-[1m+++ b/_Sidebar.md[m
-[36m@@ -2,7 +2,7 @@[m
- [m
- ## 🌌 GRANITE Wiki[m
- [m
-[31m-**v0.6.7.2** · [Repository](https://github.com/LiranOG/Granite-NR-NR) · [Issues](https://github.com/LiranOG/Granite-NR-NR/issues)[m
-[32m+[m[32m**v0.6.7.2** · [Repository](https://github.com/LiranOG/Granite-NR) · [Issues](https://github.com/LiranOG/Granite-NR/issues)[m[41m[m
- [m
- </div>[m
- [m
-[36m@@ -24,11 +24,11 @@[m
- ---[m
- [m
- ### 🖥️ Running Simulations[m
-[31m-- [🩺 Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR-NR/wiki/Simulation-Health-&-Debugging)[m
-[31m-- [📊 Benchmarks & Validation](https://github.com/LiranOG/Granite-NR-NR/wiki/Benchmarks-&-Validation)[m
-[32m+[m[32m- [🩺 Simulation Health & Debugging](https://github.com/LiranOG/Granite-NR/wiki/Simulation-Health-&-Debugging)[m[41m[m
-[32m+[m[32m- [📊 Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation)[m[41m[m
- - [🗂️ AMR Design](AMR-Design)[m
- - [🖥️ HPC Deployment](HPC-Deployment)[m
-[31m-- [🌀 VORTEX Engine](https://github.com/LiranOG/Granite-NR-NR/wiki/VORTEX-Simulator)[m
-[32m+[m[32m- [🌀 VORTEX Engine](https://github.com/LiranOG/Granite-NR/wiki/VORTEX-Simulator)[m[41m[m
- [m
- ---[m
- [m
-[36m@@ -42,8 +42,8 @@[m
- [m
- ### 📚 Reference[m
- - [❓ FAQ](FAQ)[m
-[31m-- [📚 Documentation Index](https://github.com/LiranOG/Granite-NR-NR/wiki/Documentation-Index-&-Master-Reference)[m
-[31m-- [🗂 GRANITE Theoretical & Historical Foundation](https://github.com/LiranOG/Granite-NR-NR/wiki/GRANITE%E2%80%90Astrophysics%E2%80%90Suite-%E2%80%94-Theoretical-&-Architectural-Overview#-granite-astrophysics-suite--the-definitive-theoretical--architectural-overview)[m
-[32m+[m[32m- [📚 Documentation Index](https://github.com/LiranOG/Granite-NR/wiki/Documentation-Index-&-Master-Reference)[m[41m[m
-[32m+[m[32m- [🗂 GRANITE Theoretical & Historical Foundation](https://github.com/LiranOG/Granite-NR/wiki/GRANITE%E2%80%90Astrophysics%E2%80%90Suite-%E2%80%94-Theoretical-&-Architectural-Overview#-granite-astrophysics-suite--the-definitive-theoretical--architectural-overview)[m[41m[m
- [m
- ---[m
- [m

@@ -1,6 +1,6 @@
-# 🩺 Simulation Health & Debugging
+﻿# 🩺 Simulation Health & Debugging
 
-**GRANITE v0.6.7.2** | [← Scientific Context](https://github.com/LiranOG/Granite-NR/wiki/Scientific-Context)
+**GRANITE v0.6.8** | [← Scientific Context](https://github.com/LiranOG/Granite-NR/wiki/Scientific-Context)
 
 > **This page replaces and corrects the outdated `docs/diagnostic_handbook.md`.**  
 > All thresholds and descriptions reflect actual v0.6.5 production run behavior.

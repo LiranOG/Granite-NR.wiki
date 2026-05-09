@@ -1,6 +1,6 @@
-# 📊 Benchmarks & Validation
+﻿# 📊 Benchmarks & Validation
 
-**GRANITE v0.6.7.2** | [← Architecture Overview](https://github.com/LiranOG/Granite-NR/wiki/Architecture-Overview) | [CHANGELOG Summary →](https://github.com/LiranOG/Granite-NR/wiki/CHANGELOG-Summary)
+**GRANITE v0.6.8** | [← Architecture Overview](https://github.com/LiranOG/Granite-NR/wiki/Architecture-Overview) | [CHANGELOG Summary →](https://github.com/LiranOG/Granite-NR/wiki/CHANGELOG-Summary)
 
 >Full data from `docs/BENCHMARKS.md` 
 

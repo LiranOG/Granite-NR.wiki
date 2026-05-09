@@ -1,4 +1,4 @@
-# 🗂 GRANITE-Astrophysics-Suite — The Definitive Theoretical & Architectural Overview
+﻿# 🗂 GRANITE-Astrophysics-Suite — The Definitive Theoretical & Architectural Overview
 
 <div align="center">
 
@@ -101,7 +101,7 @@ The crown jewel — **VORTEX ETERNITY** — implements 4th-order Hermite predict
 
 **What it proves:** That the GRANITE engine's architecture — CCZ4 spacetime evolution, Valencia GRMHD, M1 radiation transport, block-structured AMR — was not an engineering judgment call but a **requirements specification** derived line-by-line from the documented failure modes of the analytical stack.
 
-**The C++ engine resides at:** [github.com/LiranOG/Granite-NR](https://github.com/LiranOG/Granite-NR) — v0.6.7, 107 tests across 20 suites, 100% pass rate.
+**The C++ engine resides at:** [github.com/LiranOG/Granite-NR](https://github.com/LiranOG/Granite-NR) — v0.6.8, 107 tests across 20 suites, 100% pass rate.
 
 **The Genesis Archive resides at:** [THE GENESIS OF GRANITE](https://github.com/LiranOG/GRANITE-Astrophysics-Suite/blob/main/03_GRANITE_Engine/THE_GENESIS_OF_GRANITE.md) — the founding document of this project.
 
@@ -254,7 +254,7 @@ The Compactness Barrier is not a diagnostic. It is not a classification aid. It 
 
 ---
 
-## VI. Validated Engine Output (v0.6.7)
+## VI. Validated Engine Output (v0.6.8)
 
 The GRANITE engine produces the following benchmarks on a single desktop workstation (Intel i5-8400, 6-core, 16 GB DDR4):
 

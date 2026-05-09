@@ -1,6 +1,6 @@
-# ❓ Frequently Asked Questions
+﻿# ❓ Frequently Asked Questions
 
-**GRANITE v0.6.7.2** | [← Documentation Index & Master Reference](https://github.com/LiranOG/Granite-NR/wiki/Documentation-Index-&-Master-Reference) | [Gravitational Wave Extraction →](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction)
+**GRANITE v0.6.8** | [← Documentation Index & Master Reference](https://github.com/LiranOG/Granite-NR/wiki/Documentation-Index-&-Master-Reference) | [Gravitational Wave Extraction →](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction)
 
 ---
 
@@ -86,7 +86,7 @@ Secondly, at 64³ base resolution with d=10M separation, the orbital period is T
   title     = {{GRANITE}: General-Relativistic Adaptive N-body Integrated
                Tool for Extreme Astrophysics},
   year      = {2026},
-  version   = {v0.6.7},
+  version   = {v0.6.8},
   url       = {https://github.com/LiranOG/Granite-NR},
   note      = {CCZ4 + GRMHD + AMR engine for multi-body black hole merger simulations}
 }

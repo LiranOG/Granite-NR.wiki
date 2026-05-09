@@ -1,6 +1,6 @@
-# 🗂️ AMR Design
+﻿# 🗂️ AMR Design
 
-**GRANITE v0.6.7.2** | [← Home](Home) | [Architecture Overview
+**GRANITE v0.6.8** | [← Home](Home) | [Architecture Overview
  →](https://github.com/LiranOG/Granite-NR/wiki/Architecture-Overview)
 
 > Technical reference for the Berger-Oliger Adaptive Mesh Refinement implementation.

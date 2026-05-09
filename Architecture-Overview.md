@@ -1,6 +1,6 @@
-# 🏗️ Architecture Overview
+﻿# 🏗️ Architecture Overview
 
-**GRANITE v0.6.7.2** | [← AMR Design](https://github.com/LiranOG/Granite-NR/wiki/AMR-Design) | [Benchmarks & Validation →](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation)
+**GRANITE v0.6.8** | [← AMR Design](https://github.com/LiranOG/Granite-NR/wiki/AMR-Design) | [Benchmarks & Validation →](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation)
 
 > This page documents every layer of the GRANITE engine — from the top-level data flow through each subsystem's internal design, memory layout, and coupling interfaces. Implementation details reference the source directly.
 
@@ -354,7 +354,7 @@ U^(n+1) = (1/3) U^n + (2/3) [U^(2) + Δt · L(U^(2))]
 For each stage k, `L(U^(k))` is computed as follows:
 
 ```
-Stage k computation (src/main.cpp):
+Stage k computation (src/core/evolution_loop.cpp):
 
 1. syncGhostZones(level)
    ├── MPI_Isend ghost data to ±x, ±y, ±z neighbors (non-blocking)

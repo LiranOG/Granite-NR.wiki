@@ -1,6 +1,6 @@
-# ⚛️ Physics Formulations
+﻿# ⚛️ Physics Formulations
 
-**GRANITE v0.6.7.2** | [← Parameter Reference](Parameter-Reference)  | [Roadmap →](https://github.com/LiranOG/Granite-NR/wiki/Roadmap)
+**GRANITE v0.6.8** | [← Parameter Reference](Parameter-Reference)  | [Roadmap →](https://github.com/LiranOG/Granite-NR/wiki/Roadmap)
 
 > Complete governing equations with references. For implementation details see `docs/DEVELOPER_GUIDE.md §5`.
 

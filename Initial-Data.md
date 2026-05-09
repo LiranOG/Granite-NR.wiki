@@ -1,6 +1,6 @@
-# 🔢 Initial Data
+﻿# 🔢 Initial Data
 
-**GRANITE v0.6.7.2** | [← HPC Deployment](https://github.com/LiranOG/Granite-NR/wiki/HPC-Deployment) | [Known Fixed Bugs →](https://github.com/LiranOG/Granite-NR/wiki/Known-Fixed-Bugs)
+**GRANITE v0.6.8** | [← HPC Deployment](https://github.com/LiranOG/Granite-NR/wiki/HPC-Deployment) | [Known Fixed Bugs →](https://github.com/LiranOG/Granite-NR/wiki/Known-Fixed-Bugs)
 
 
 > Reference for all initial data types: physics background, YAML configuration, and known limitations.

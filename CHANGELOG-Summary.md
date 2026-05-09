@@ -1,6 +1,6 @@
-# 📋 CHANGELOG Summary
+﻿# 📋 CHANGELOG Summary
 
-**GRANITE v0.6.7.2** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) 
+**GRANITE v0.6.8** | [← Benchmarks & Validation](https://github.com/LiranOG/Granite-NR/wiki/Benchmarks-&-Validation) | [Developer Guide →](https://github.com/LiranOG/Granite-NR/wiki/Developer-Guide) 
 
 
 > High-level version history. For granular bug fix details see the [full CHANGELOG](https://github.com/LiranOG/Granite-NR/blob/main/CHANGELOG.md) and [Known Fixed Bugs](Known-Fixed-Bugs).
@@ -13,13 +13,13 @@
 
 - **`granite_analysis` package overhaul:** Monolithic `scripts/sim_tracker.py` and `scripts/dev_benchmark.py` decomposed into a 4-layer typed Python package: `core/models.py` (13 frozen dataclasses), `core/parsers.py` (12 compiled regex patterns), `core/runners.py` (shared telemetry loop), `cli/` (thin argparse entry points). PEP 517 installable via `pip install -e .[dev]`.
 - Old scripts permanently removed: `scripts/sim_tracker.py`, `scripts/dev_benchmark.py`, `scripts/dev_stability_test.py`
-- C++ engine version banner corrected from `"0.6.5"` to `"0.6.7"` in `src/main.cpp`
+- C++ engine version banner corrected from `"0.6.5"` to `"0.6.7"` in `src/core/cli_parser.cpp`
 - CLI exit hardening: raw `FileNotFoundError` tracebacks replaced with clean `sys.exit()` messages
 - `run_granite.py docs` subcommand: Sphinx HTML build with `--open` flag
 - `python/requirements.txt`: flat dependency manifest for CI/Docker environments
 - 25 broken relative links fixed across `README.md` and all `docs/` files
 - Quick Start Guide rewritten for `granite_analysis` package, new Step 7 (HPC/SLURM)
-- Wiki Documentation Index synced to v0.6.7.2
+- Wiki Documentation Index synced to v0.6.8
 
 ## v0.6.7 — The Repository Seal (April 27, 2026)
 

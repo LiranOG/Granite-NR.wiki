@@ -1,6 +1,6 @@
-# 🖥️ HPC Deployment
+﻿# 🖥️ HPC Deployment
 
-**GRANITE v0.6.7.2** | [← Gravitational Wave Extraction](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction) | [Initial Data →](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data)
+**GRANITE v0.6.8** | [← Gravitational Wave Extraction](https://github.com/LiranOG/Granite-NR/wiki/Gravitational-Wave-Extraction) | [Initial Data →](https://github.com/LiranOG/Granite-NR/wiki/Initial-Data)
 
 
 ---
@@ -121,8 +121,8 @@ lfs setstripe -c 16 -S 4M /scratch/$USER/granite_output/
 
 ### Docker
 ```bash
-docker build -f containers/Dockerfile -t granite:v0.6.7 .
-docker run --rm -it -v $(pwd)/output:/output granite:v0.6.7 \
+docker build -f containers/Dockerfile -t granite:v0.6.8 .
+docker run --rm -it -v $(pwd)/output:/output granite:v0.6.8 \
     build/bin/granite_main benchmarks/B2_eq/params.yaml
 ```
 
@@ -139,7 +139,7 @@ singularity run --bind /scratch/$USER:/output granite.sif \
 
 | Phase | Hardware | Configuration | Projected Throughput |
 |---|---|---|---|
-| v0.6.7.2 (current) | i5-8400, GTX 1050 Ti | 64³ CPU | 0.084 M/s |
+| v0.6.8 (current) | i5-8400, GTX 1050 Ti | 64³ CPU | 0.084 M/s |
 | v0.7 GPU kernels | vast.ai H100 SXM | 256³ GPU | ~50 M/s (projected) |
 | v0.8 production | Cluster H100 × 8 | 512³ GPU | ~400 M/s (projected) |
 | v1.0 B5_star | Tier-0 cluster | 12 AMR levels | Exascale-class |
