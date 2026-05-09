@@ -55,7 +55,7 @@ Unlike traditional numerical relativity codes that focus on binary black hole or
 
 # Getting started
 
-> [!NOTE]
+> [!TIP]
 > **Recommended stable baseline:** If you are not experienced with resolving WSL, Python, CMake, or CLI integration errors, do not start from the active `main` branch. Use the `v0.6.5` tag instead. It is the stable baseline release intended for clean benchmark runs with the legacy `sim_tracker.py` telemetry workflow. Download the `v0.6.5` ZIP from the repository Tags page, extract it under WSL/Linux, and run the commands documented inside that version.
 
 1. Follow the [**Installation Guide**](https://github.com/LiranOG/Granite-NR/blob/main/docs/getting_started/Installation.md) (Linux / WSL2 only).  
