@@ -784,9 +784,9 @@ Unified CLI entry point for all development operations. Abstracts platform diffe
 #### Subcommands
 | Subcommand | Action |
 |---|---|
-| `build --release` | CMake configure + build with -O3 |
-| `build --debug` | CMake configure + build with ASan/UBSan |
-| `build --tests` | Build + run full C++ test suite |
+| `build` | CMake configure + build with -O3 (Release is default) |
+| `build --build-type Debug` | CMake configure + build with ASan/UBSan |
+| `test` | Run C++ test suite via CTest (--filter, --timeout) |
 | `run --benchmark <name>` | Run a named benchmark from `benchmarks/` |
 | `dev` | Build → run → stream output to `granite_analysis.cli.dev_benchmark` live dashboard |
 | `dev --watch` | Like `dev`, but also auto-rebuilds on `src/` file changes |

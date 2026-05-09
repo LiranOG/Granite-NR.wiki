@@ -74,7 +74,7 @@ Equal-mass BBH. Two-Punctures. Sommerfeld BCs. p_t = ±0.0840 (d=10M). ko_sigma=
 
 ```bash
 git clone https://github.com/LiranOG/Granite-NR.git && cd Granite-NR
-python3 scripts/run_granite.py build --release
+python3 scripts/run_granite.py build
 python3 scripts/health_check.py
 
 # Single puncture — 64³, t=500M

@@ -37,7 +37,7 @@ python3 scripts/run_granite.py format  # LLVM clang-format, 100-char limit
 ## 2. Pre-PR Checklist
 
 ```
-[ ] Full test suite passes: python3 scripts/run_granite.py build --tests
+[ ] Full test suite passes: python3 scripts/run_granite.py test
 [ ] health_check.py passes
 [ ] Dev pipeline passes in < 5 minutes: python3 scripts/run_granite.py dev
 [ ] granite_analysis package works: python3 -m granite_analysis.cli.dev_benchmark --help
@@ -139,9 +139,9 @@ Total: 107 tests across 20 suites (105 passed, 2 skipped), GoogleTest v1.14
 
 ```bash
 # Development cycle
-python3 scripts/run_granite.py build --release   # Production build
-python3 scripts/run_granite.py build --debug     # Debug + ASan/UBSan
-python3 scripts/run_granite.py build --tests     # Build + run all 107 C++ tests
+python3 scripts/run_granite.py build             # Production build (Release is default)
+python3 scripts/run_granite.py build --build-type Debug  # Debug + ASan/UBSan
+python3 scripts/run_granite.py test              # Run all 107 C++ tests via CTest
 python3 scripts/run_granite.py test              # Run Python analysis tests (pytest)
 python3 scripts/run_granite.py docs              # Build Sphinx HTML docs
 python3 scripts/run_granite.py docs --open       # Build + open in browser
