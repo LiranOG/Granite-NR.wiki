@@ -3,7 +3,7 @@
 **GRANITE v0.6.8** | [← Scientific Context](https://github.com/LiranOG/Granite-NR/wiki/Scientific-Context)
 
 > **This page replaces and corrects the outdated `docs/diagnostic_handbook.md`.**  
-> All thresholds and descriptions reflect actual v0.6.5 production run behavior.
+> All thresholds and descriptions reflect actual v0.6.8 production run behavior.
 
 ---
 
@@ -131,7 +131,7 @@ In a perfect numerical solution: H = 0 everywhere.
 In practice: H ≠ 0 due to truncation error, which we monitor.
 ```
 
-### 4.2 Thresholds — Calibrated to v0.6.5 Production Runs
+### 4.2 Thresholds — Calibrated to v0.6.8 Production Runs
 
 | ‖H‖₂ Value | Growth Rate γ [M⁻¹] | Classification | Action |
 |---|---|---|---|
@@ -246,7 +246,7 @@ Simulation has unexpected behavior
             │
             ├─ AMR blocks stuck at 4?
             │    │
-            │    └─ This is a known v0.6.5 limitation.
+            │    └─ This is a known v0.6.8 limitation.
             │       Dynamic regridding not fully implemented.
             │       Not a bug — planned fix in v0.7.
             │
@@ -346,7 +346,7 @@ Manual checklist:
 
 ## 9. Known Diagnostic Limitations
 
-These limitations are confirmed in v0.6.5 and planned for fix in v0.7:
+These limitations are confirmed in v0.6.8 and planned for fix in v0.7:
 
 | Limitation | Impact | Fix Version |
 |---|---|---|

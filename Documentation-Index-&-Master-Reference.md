@@ -673,7 +673,7 @@ GitHub Actions workflow that runs on every push and PR to `main`. Ensures the te
 #### Purpose
 The standard Schwarzschild stability benchmark. Standard first validation test for any NR code: a single black hole that should remain stable indefinitely.
 
-#### Current Configuration (v0.6.5)
+#### Current Configuration (v0.6.8)
 - Brill-Lindquist initial data, M=1.0 at origin
 - Domain: ±48M, copy boundary conditions
 - nx=64 (standard) or nx=128 (high-resolution variant)
@@ -699,7 +699,7 @@ The standard Schwarzschild stability benchmark. Standard first validation test f
 #### Purpose
 The production equal-mass binary black hole benchmark. Tests the full CCZ4 + AMR pipeline under binary inspiral conditions with Two-Punctures initial data.
 
-#### Current Configuration (v0.6.5)
+#### Current Configuration (v0.6.8)
 - Two-Punctures/Bowen-York: m₁=m₂=0.5, positions [±5, 0, 0], momentum [0, ±0.0840, 0]
 - Domain: ±200M, Sommerfeld boundary conditions
 - 4 AMR levels
@@ -707,7 +707,7 @@ The production equal-mass binary black hole benchmark. Tests the full CCZ4 + AMR
 
 #### ⚠️ Critical Notes
 - The tangential momentum `p_t = ±0.0840` is the quasi-circular value for d=10M equal-mass BBH from PN approximations. Zero tangential momentum produces a head-on collision, not inspiral.
-- The AMR block count is frozen at 4 throughout the run (dynamic regridding limitation in v0.6.5).
+- The AMR block count is frozen at 4 throughout the run (dynamic regridding limitation in v0.6.8).
 - At 64³ base resolution, the finest dx=0.781M is insufficient to resolve the trumpet (expected — not a bug).
 
 ---
@@ -1089,7 +1089,7 @@ Based on the full audit of all repository documents, the following content is co
 
 | Document | Issue | Action Required |
 |---|---|---|
-| `docs/user_guide/diagnostic_handbook.md` | Reflects pre-v0.6.5 crash behavior; missing `α_center` AMR level 0 bug warning; missing healthy B2_eq output format | Full rewrite of §2–5 |
+| `docs/user_guide/diagnostic_handbook.md` | Reflects pre-v0.6.8 crash behavior; missing `α_center` AMR level 0 bug warning; missing healthy B2_eq output format | Full rewrite of §2–5 |
 | `docs/developer_guide/DEVELOPER_GUIDE.md §21` | Debugging flowchart does not mention `α_center` AMR level 0 limitation | Add warning to debugging flowchart |
 | `docs/user_guide/BENCHMARKS.md §5` | `α_center` values in tables read from AMR level 0 (coarse) — misleading for puncture physics | Add footnote to all tables |
 

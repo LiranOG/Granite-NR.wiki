@@ -99,7 +99,7 @@ This prevents duplicate cells and eliminates the MPI deadlock that occurred befo
 
 ---
 
-## 7. Current Limitations (v0.6.5)
+## 7. Current Limitations (v0.6.8)
 
 | Limitation | Impact | Planned Fix |
 |---|---|---|

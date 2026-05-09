@@ -95,7 +95,7 @@ Sound speed is always computed exactly from the EOS — **never** from a hardcod
 
 ---
 
-## 6. Radiation: M1 Moment Closure (Built, Not Active in v0.6.5)
+## 6. Radiation: M1 Moment Closure (Built, Not Active in v0.6.8)
 
 **Energy equation:**
 ```
@@ -114,7 +114,7 @@ P^ij = [(1−ξ)/2] δ^ij E + [(3ξ−1)/2] n^i n^j E
 ξ = ξ(f),  f = |F|/(cE)  (radiation flux factor)
 ```
 
-> ⚠️ **Status:** The M1 module is implemented and tested but is **not called** in the main RK3 evolution loop in v0.6.5. Radiation physics is completely inactive. Planned for v0.7.
+> ⚠️ **Status:** The M1 module is implemented and tested but is **not called** in the main RK3 evolution loop in v0.6.8. Radiation physics is completely inactive. Planned for v0.7.
 
 ---
 

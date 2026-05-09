@@ -317,7 +317,7 @@ struct GRMetric3 {
 │                                                                 │
 │  M1Radiation ─────────────► Source terms ──────────► GRMHD     │
 │     (radiation)            [built, NOT wired         (matter)   │
-│                             in v0.6.5]                          │
+│                             in v0.6.8]                          │
 │                                                                 │
 │  AMRHierarchy ─────────────► GridBlock* ──────────── All        │
 │     (grid mgmt)            (provides patches         subsystems │
@@ -335,7 +335,7 @@ struct GRMetric3 {
 |---|---|---|---|
 | CCZ4 | GRMHD | `GRMetric3` | ONLY interface — no direct CCZ4 var access from GRMHD |
 | GRMHD | CCZ4 | `StressEnergyTensor3` | Source terms in ∂_t K and ∂_t Ã_ij equations |
-| M1 | GRMHD | Source terms | Built but not called in v0.6.5 RK3 loop |
+| M1 | GRMHD | Source terms | Built but not called in v0.6.8 RK3 loop |
 | AMR | All | `GridBlock` hierarchy | All physics operates on `GridBlock*` patches |
 | Diagnostics | Output | Telemetry lines | Parsed by `granite_analysis.cli.sim_tracker` via regex |
 

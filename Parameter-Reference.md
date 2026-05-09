@@ -175,7 +175,7 @@ Description:
   Write a full HDF5 checkpoint every N time steps.
   Checkpoints capture complete CCZ4 + GRMHD state for all AMR levels.
   
-  ⚠️ Warning: loadCheckpoint() is NOT implemented in v0.6.5.
+  ⚠️ Warning: loadCheckpoint() is NOT implemented in v0.6.8.
   Checkpoints are written but cannot be used for restart.
   Reduce checkpoint_every if disk space is a concern.
 ```
@@ -252,7 +252,7 @@ Description:
     L2: dx = 0.375 M
     L3 (finest): dx = 0.1875 M
   
-  ⚠️ Warning: Dynamic regridding is partially implemented in v0.6.5.
+  ⚠️ Warning: Dynamic regridding is partially implemented in v0.6.8.
   Block count is fixed at initialization. Setting levels > 4 with current
   code will create the initial blocks but not refine further at runtime.
   
@@ -598,7 +598,7 @@ Description:
   enabled [bool, default: true]
     Enable/disable GW extraction.
     ⚠️ Note: GW extraction infrastructure exists but Ψ₄ computation
-    is not active in all production runs in v0.6.5. Enable this for
+    is not active in all production runs in v0.6.8. Enable this for
     simulations where GW output is needed.
 
   radii [list[float], default: [50, 100, 150, 200, 300, 500]]
@@ -654,7 +654,7 @@ Description:
     ├── /level_0: {ccz4_vars[nblocks,22,nx,ny,nz], grmhd_vars[nblocks,9,nx,ny,nz]}
     └── /level_1: ...
   
-  ⚠️ Warning: loadCheckpoint() is NOT implemented in v0.6.5.
+  ⚠️ Warning: loadCheckpoint() is NOT implemented in v0.6.8.
   Checkpoints are written but cannot be used to resume a simulation.
   This is a Tier-1 blocker tracked for v0.7.
 ```

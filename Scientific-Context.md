@@ -36,7 +36,7 @@ The physics is governed by four deeply coupled systems:
 | GRChombo | Clean C++17, AMR, BBH/BNS | No M1 radiation, no neutrino leakage |
 | SpECTRE | Spectral accuracy | GRMHD partial, no radiation, massive engineering overhead |
 | AthenaK | Excellent GRMHD, GPU-native | No dynamic spacetime (metric fixed or GRFFE only) |
-| **GRANITE** | All of the above in one framework | Under active development — v0.6.5 validated BBH; full multi-physics v0.7+ |
+| **GRANITE** | All of the above in one framework | Under active development — v0.6.8 validated BBH; full multi-physics v0.7+ |
 
 The fundamental difficulty is not implementing any single piece of physics — it is **coupling them correctly** in a single evolution loop: CCZ4 metric updated at every RK3 stage, GRMHD reading it, radiation coupling to matter, all with AMR tracking moving horizons.
 

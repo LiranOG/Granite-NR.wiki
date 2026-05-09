@@ -75,7 +75,7 @@ Secondly, at 64³ base resolution with d=10M separation, the orbital period is T
 
 ### Q: What hardware do I need to run B5_star?
 
-**A:** ~2 TB RAM minimum, ~5×10⁶ CPU-hours or ~5×10⁵ GPU-hours. This is firmly Tier-0 supercomputer territory (NERSC, ARCHER2, Jülich, BSC). Current v0.6.5 development runs are at 128³ on a desktop (16 GB RAM). GPU porting (v0.7) and cluster validation (v0.8) must be completed first.
+**A:** ~2 TB RAM minimum, ~5×10⁶ CPU-hours or ~5×10⁵ GPU-hours. This is firmly Tier-0 supercomputer territory (NERSC, ARCHER2, Jülich, BSC). Current v0.6.8 development runs are at 128³ on a desktop (16 GB RAM). GPU porting (v0.7) and cluster validation (v0.8) must be completed first.
 
 ### Q: How do I cite GRANITE?
 

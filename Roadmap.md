@@ -13,10 +13,10 @@
 | **v0.6.7** | Q2 2026 | ✅ **Released** | 107 tests (20 suites); VORTEX Gold Master; identity purge; CI stabilization |
 | **v0.6.7.2** | Q2 2026 | ✅ **Released** | `granite_analysis` package overhaul; CLI hardening; 25 broken links fixed; `docs` subcommand; Quick Start rewrite |
 | **v0.6.8** | Q2 2026 | ✅ **Released** | Red Team audit remediation (4 sprints); CMake scoping; Rule-of-Five; namespace modernization; `-ffast-math` removal; AMR race fix; Wiki sync |
-| **v0.7.0** | Q2 2026 | 🔄 In Progress | GPU CUDA kernels; checkpoint-restart; full dynamic AMR regrid; M1 wired into RK3 |
-| **v0.8.0** | Q3 2026 | 📋 Planned | Tabulated nuclear EOS + reaction network; SXS BBH waveform validation |
-| **v0.9.0** | Q4 2026 | 📋 Planned | Full SXS catalog validation (~60 BBH configs); multi-group M1 radiation; Python steering API |
-| **v1.0.0** | Q1 2027 | 🎯 Target | B5_star production run + paper; full community release; all OS support |
+| **v0.7.0** | Q4 2026 | 🔄 In Progress | GPU CUDA kernels; checkpoint-restart; full dynamic AMR regrid; M1 wired into RK3 |
+| **v0.8.0** | Q1 2027 | 📋 Planned | Tabulated nuclear EOS + reaction network; SXS BBH waveform validation |
+| **v0.9.0** | Q2 2027 | 📋 Planned | Full SXS catalog validation (~60 BBH configs); multi-group M1 radiation; Python steering API |
+| **v1.0.0** | Q3 2027 | 🎯 Target | B5_star production run + paper; full community release; all OS support |
 
 ---
 

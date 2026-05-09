@@ -76,7 +76,7 @@ a^{ℓm} = √[(ℓ−m)(ℓ+m+1)] / [ℓ(ℓ+1)]
 
 ---
 
-## 6. Current Status in v0.6.5
+## 6. Current Status in v0.6.8
 
 GW extraction infrastructure is implemented in `src/diagnostics/psi4_extraction.cpp` and `python/granite_analysis/gw.py`. Full activation in production runs is targeted for v0.7.
 
