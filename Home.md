@@ -1,6 +1,6 @@
 ﻿# 🌌 Welcome to the GRANITE Wiki
 
-> ✅ **Wiki synchronized with v0.6.8** — all pages aligned with the modular architecture.
+> ⏸️ **Note:** GRANITE is on a development hiatus from May to August 2026. The Wiki content remains accurate for v0.6.8 (the stable hiatus checkpoint). See the [main repository README](https://github.com/LiranOG/Granite-NR#development-hiatus--may-to-august-2026) for full details.
 
 **GRANITE** (General‑Relativistic Adaptive N‑body Integrated Tool for Extreme Astrophysics) is a high‑performance, open‑source numerical relativity engine designed to simulate the most violent events in the universe: the simultaneous inspiral, tidal disruption, and merger of **multiple supermassive black holes** in the presence of massive stars, magnetic fields, radiation, and neutrino microphysics.
 
